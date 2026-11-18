@@ -3,7 +3,7 @@ title: "创造之书 (Book of Creation)"
 description: "创造之书 —— 理解创造、辨认卡点、分钟级急救与四维修炼；原稿的打分表与六型定型已撤除，改为不计分的处境辨认"
 category: "创造之书 > 总览"
 tags: ["创造", "创造力", "book-of-creation", "boc"]
-last_updated: "2026-09"
+last_updated: "2026-11-18"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "10min"
@@ -17,6 +17,8 @@ intent_queries:
 
 > 现代职场人的创造重建指南。
 > 一句话总纲：创造是可被理解、可练习、可系统化重建的能力，这本书教你接住它、诊断它、重建它。
+
+阶段3的六主题（收入、照护、权力不对等、暴力关系、歧视、无障碍）已于2026-11-18 扩写进[第五章](Ch05_创造审计.md)5.2、[第七章](Ch07_创造场景剧本.md)处境分支与[第二十二章](Ch22_创造的阴影与求助.md)22.7，落点为委托与议价的权力不对等、就业歧视与求助条件，新增系列台账条目 [S34](../SOURCES_SCIENCE.md#s34)、[S35](../SOURCES_SCIENCE.md#s35)；本轮只动已修订章，未修订章留待阶段2。
 
 ---
 
