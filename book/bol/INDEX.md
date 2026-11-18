@@ -3,7 +3,7 @@ title: "孤独之书 (Book of Loneliness)"
 description: "孤独之书 —— 理解孤独、学会独处、建立连接、与孤独共处的认知、思路、方法与建议；原稿的「转化力」命名与六型定型已撤除"
 category: "孤独之书 > 总览"
 tags: ["loneliness", "solitude", "connection", "belonging", "book-of-loneliness"]
-last_updated: "2026-09-24"
+last_updated: "2026-11-17"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "10min"
@@ -18,7 +18,7 @@ intent_queries:
 > 给现代职场人的孤独读本。
 > 一句话总纲：孤独是信号，不是缺陷。它在说「我需要连接」，有时也在说「我需要学会独处」；这本书陪你听懂它、回应它、与它共处。
 >
-> 本书已按[系列来源与可信度说明](../EVIDENCE_GUIDE.md)完成全部二十三章与两份附录的实质重写，逐条撤除记录与已知缺口见[Sonus 修订记录](SONUS_RECOMMENDATIONS.md)。各章中带作者与年份的断言，请回到台账确认其核验层级。
+> 本书已按[系列来源与可信度说明](../EVIDENCE_GUIDE.md)完成全部二十三章与两份附录的实质重写，逐条撤除记录与已知缺口见[Sonus 修订记录](SONUS_RECOMMENDATIONS.md)。各章中带作者与年份的断言，请回到台账确认其核验层级。阶段3的「暴力关系与权力不对等」已于2026-11-17 扩写进[第十八章](Ch18_Loneliness_In_Relationships.md)18.7、[第十九章](Ch19_Workplace_Loneliness.md)19.5、[第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.5与[婚后孤独附录](Appendix_Loneliness_In_Marriage.md)A.4，新增官方来源台账条目 [S31—S33](../SOURCES_SCIENCE.md#s31)。
 
 ---
 
@@ -120,7 +120,7 @@ intent_queries:
 | 15 | [归属与意义](Ch15_Belonging_And_Meaning.md) | 「有人陪仍然空」不能自己认领；撤除「解药」与集中营的生存比较；三条途径只保留取向归属，不推出任何效果；归属只划界，做法在第二十章 |
 | 16 | [智慧传统的孤独观](Ch16_Wisdom_Of_Loneliness.md) | 按台账规则引原典：四条已核验篇章各带版本、借用命题与不能推出什么；四段文本里与原稿定性相反之处如实保留 |
 | 17 | [丧失与哀伤](Ch17_Loss_And_Grief.md) | 撤除五阶段与成长期待；麻木与松一口气的许可、不被承认的哀伤；需要评估时不给月数；并用17.7把哀伤与孤独分开 |
-| 18 | [亲密关系中的孤独](Ch18_Loneliness_In_Relationships.md) | 先分清哪些不属于本章，再走三步路线；承受不是义务，边界与离开不是失败 |
+| 18 | [亲密关系中的孤独](Ch18_Loneliness_In_Relationships.md) | 先分清哪些不属于本章，再走三步路线；承受不是义务，边界与离开不是失败；18.7第二种含伤害样子对照、WHO定义与反家暴法、保护令制度指引 |
 | 19 | [职场孤独](Ch19_Workplace_Loneliness.md) | 先分清哪些是处境问题：排挤、欺凌与歧视走外部渠道；再谈新到一处、位置越高越没人可说、远程与轮班三种画面，每种含现实前提与停止条件 |
 | 20 | [社群与部落](Ch20_Community_And_Tribe.md) | 把「部落」从一份标准降回一个比喻；归属长在结构里，五条方向各带现实前提与停止条件，并认出一个社群什么时候在伤害你 |
 

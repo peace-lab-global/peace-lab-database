@@ -3,7 +3,7 @@ title: "孤独难受时，先做什么 (Loneliness First Aid)"
 description: "孤独之书 · 急救篇 —— 先分诊再缓解：危机信号处置、无人可联系时的替代路径、十项可独立选择的尝试，每项含停止条件与不适用情形"
 category: "孤独之书 > 第三部 急救 > 孤独急救箱"
 tags: ["loneliness-relief", "crisis-triage", "acute-techniques", "connection-tools", "stop-conditions"]
-last_updated: "2026-09-24"
+last_updated: "2026-11-17"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "18min"
@@ -34,7 +34,7 @@ intent_queries:
 | 觉得活着没有意义、不想醒来、在安排后事 | **12356** |
 | 已经很久无法进食、睡眠、工作或照顾自己 | 精神科或临床心理专业评估 |
 | 伴随幻觉、被监视感、思维混乱 | 精神科急诊或 **120** |
-| 处于暴力、控制或被限制自由的处境 | **110**；离开该处境优先于任何情绪调节 |
+| 处于暴力、控制或被限制自由的处境（含经常性谩骂、恐吓等精神侵害，见[第十八章](Ch18_Loneliness_In_Relationships.md)18.7） | **110**；离开该处境优先于任何情绪调节 |
 
 三条限定必须一起读。
 
