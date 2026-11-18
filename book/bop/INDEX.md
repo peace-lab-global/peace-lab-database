@@ -3,7 +3,7 @@ title: "平静之书 (Book of Peace)"
 description: "在不确定、冲突和损失之中，保有感受、判断与选择的余地"
 category: "平静之书 > 总览"
 tags: ["peace", "calm", "workplace-wellbeing", "self-regulation", "book-of-peace"]
-last_updated: "2026-09-23"
+last_updated: "2026-11-18"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "10min"
@@ -18,6 +18,8 @@ intent_queries:
 > 在不确定、冲突和损失之中，仍能感受、判断，并选择怎样生活。
 
 这是本书对平静的工作定义，也是贯穿全书的编写立场。它不是科学界统一的定义，不是要求读者随时保持清醒的标准，更不是一项新的绩效任务。〔证1〕
+
+阶段3的六主题（收入、照护、权力不对等、暴力关系、歧视、无障碍）已于2026-11-18 扩写进[第七章](Ch07_Workplace_Playbook.md)7.5与7.6、[第十五章](Ch15_Values_And_Boundaries.md)15.3、[第十八章](Ch18_Meaning_And_Work.md)18.5、[第十九章](Ch19_Relationships_Peace.md)19.4与[第二十二章](Ch22_When_To_Seek_Help.md)22.4，复用系列台账条目 [S31—S35](../SOURCES_SCIENCE.md#s31)。
 
 ## 写给无法轻易退出压力的人
 
