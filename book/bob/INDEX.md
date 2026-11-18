@@ -3,7 +3,7 @@ title: "身体之书 (Book of Body)"
 description: "身体之书 —— 听见、接纳、养护、表达身体的认知、方法与系统；先分清哪些不适需要就医，哪些来自工时与照护处境"
 category: "身体之书 > 总览"
 tags: ["body", "book-of-body", "somatic", "health", "wellbeing"]
-last_updated: "2026-09"
+last_updated: "2026-11-18"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "10min"
@@ -18,6 +18,7 @@ intent_queries:
 > 现代职场人的身体重建指南。
 > 一句话总纲：**身体不是工具，是家。如何与身体相处，是可以被理解、被练习、被系统化重建的能力。**
 
+阶段3的六主题（收入、照护、权力不对等、暴力关系、歧视、无障碍）已于2026-11-18 扩写进[第五章](Ch05_身体审计.md)立场段、[第六章](Ch06_身体急救箱.md)活动量段与[第二十二章](Ch22_身体的阴影与求助.md)22.5，落点为无障碍、残障歧视与求助条件，新增系列台账条目 [S35](../SOURCES_SCIENCE.md#s35)与 [S38](../SOURCES_SCIENCE.md#s38)；本轮只动已修订章（第三、五、六、十二章之外的未修订章留待阶段2）。
 ---
 
 ## 这本书是什么
