@@ -3,7 +3,7 @@ title: "时间之书 (Book of Time)"
 description: "时间之书 —— 理解时间、记录时间、与时间共处的认知、思路、方法与建议；原稿的四类记账、打分表与六型定型已撤除"
 category: "时间之书 > 总览"
 tags: ["时间", "book-of-bot", "time", "awareness", "routine"]
-last_updated: "2026-09-24"
+last_updated: "2026-11-18"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "10min"
@@ -17,6 +17,8 @@ intent_queries:
 
 > 现代职场人的时间重建指南。
 > 一句话总纲：与时间相处是一种可被理解、被练习、被系统化重建的能力。这本书教你看清时间去哪了、拿回方向、深度投入、与不可控的部分共处。
+
+阶段3的六主题（收入、照护、权力不对等、暴力关系、歧视、无障碍）已于2026-11-18 扩写进[第六章](Ch06_时间急救箱.md)6.1、6.2与6.13、[第十章](Ch10_规划与目标.md)章首说明、[第二十二章](Ch22_时间的阴影与求助.md)22.5与[第五章](Ch05_时间审计.md)5.1，新增系列台账条目 [S34](../SOURCES_SCIENCE.md#s34)、[S35](../SOURCES_SCIENCE.md#s35)与 [S36](../SOURCES_SCIENCE.md#s36)。
 
 ---
 
