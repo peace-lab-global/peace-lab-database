@@ -7,7 +7,7 @@ tags:
   - "worksheets"
   - "support"
   - "book-of-loneliness"
-last_updated: "2026-09-24"
+last_updated: "2026-11-18"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "9min"
@@ -61,6 +61,7 @@ intent_queries:
 | 线上联系很多，仍然空 | [第十二章](Ch12_Digital_Loneliness.md) |
 | 想做点什么，把注意力挪开 | [第十三章](Ch13_Loneliness_And_Creativity.md)、[第六章](Ch06_Loneliness_First_Aid.md)6.7 |
 | 孤独来自岗位安排、轮班或远程结构 | [第十九章](Ch19_Workplace_Loneliness.md)、[《力量之书》第十九章](../bos/Ch19_Assertiveness_And_Negotiation.md)；这是处境，不是能力 |
+| 没钱、走不开、到不了，练不了 | [第六章](Ch06_Loneliness_First_Aid.md)6.3；这不是练习失败，也不是不想做 |
 | 想在不打卡的前提下试一段时间 | [第二十三章](Ch23_Loneliness_28_Day_Program.md) |
 
 ## 术语表
@@ -137,7 +138,7 @@ intent_queries:
 
 ## 依据与可信度
 
-核验日期：2026-09-24。取证层级见[系列科学来源台账](../SOURCES_SCIENCE.md)与[系列实践来源台账](../SOURCES_PRACTICE.md)。本附录的表格与短卡均为使用工具，没有独立疗效验证。
+核验日期：2026-09-24；2026-11-18 增补一行导航（无新增证号，沿用本表〔证1〕）。取证层级见[系列科学来源台账](../SOURCES_SCIENCE.md)与[系列实践来源台账](../SOURCES_PRACTICE.md)。本附录的表格与短卡均为使用工具，没有独立疗效验证。
 
 | 编号 | 性质与来源 | 可信度与边界 |
 |---|---|---|
