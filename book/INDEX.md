@@ -3,7 +3,7 @@ title: "七书系列 | Book Series Index"
 description: "Peace Lab 七本主题书的系列入口：各书定位、成熟度、证据标注状态与共用的编写规范"
 category: "书籍 > 系列总览"
 tags: ["book-series", "index", "evidence", "editorial-standard"]
-last_updated: "2026-11-18"
+last_updated: "2026-11-19"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "6min"
@@ -43,7 +43,7 @@ intent_queries:
 |---|---|---|
 | 0 | 系列入口与根索引描述同步 | 已完成 |
 | 1 | 六书急救章与求助章的安全分诊、停止条件 | 进行中 |
-| 2 | 系列级来源台账；清除机制断言与误引；全章证据标注 | 进行中：bop/bol/bot/bom 全部完成（bom 于2026-11-18 收官至23/23），boc 9/23、bob 4/23、bos 4/23 章 |
+| 2 | 系列级来源台账；清除机制断言与误引；全章证据标注 | 进行中：bop/bol/bot/bom/boc 全部完成（bom 2026-11-18、boc 2026-11-19 收官至23/23），bob 4/23、bos 4/23 章 |
 | 3 | 结构性约束与伦理边界（收入、照护、权力不对等、暴力关系、歧视、无障碍） | 进行中：bol、bop、bot、bom 六主题全书完成（2026-11-17/18，S31—S38）；bos、bob、boc 已修订章完成；三本修订中书的未修订章随阶段2推进 |
 | 4 | 去模板化、贯穿叙事、薄章扩写 | 待开始 |
 | 5 | 全书只读验收 | 待开始 |
