@@ -3,7 +3,7 @@ title: "力量之书 (Book of Power)"
 description: "力量之书 —— 现代职场人的力量提升指南，汇聚关于稳定、行动、影响、恢复的认知、思路、方法与建议"
 category: "力量之书 > 总览"
 tags: ["power", "strength", "agency", "execution", "book-of-power"]
-last_updated: "2026-09-24"
+last_updated: "2026-11-18"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "10min"
@@ -17,6 +17,8 @@ intent_queries:
 
 > 现代职场人的力量提升指南。
 > 一句话总纲：力量是站得住、做得成、影响得到人、修复得了自己的能力，可以被理解、被训练、被系统化重建。它包含你对不可改变之事的回应，不包含你对本不该承受之事的沉默。
+
+阶段3的六主题（收入、照护、权力不对等、暴力关系、歧视、无障碍）已于2026-11-18 扩写进[第五章](Ch05_Power_Audit.md)5.2、[第六章](Ch06_Power_First_Aid.md)6.2与[第二十二章](Ch22_The_Shadow_Of_Power.md)22.1，落点为拒绝的代价（合同与权力）、工时约束与暴力求助分流，新增系列台账条目 [S31](../SOURCES_SCIENCE.md#s31)、[S32](../SOURCES_SCIENCE.md#s32)、[S35](../SOURCES_SCIENCE.md#s35)、[S36](../SOURCES_SCIENCE.md#s36)与 [S37](../SOURCES_SCIENCE.md#s37)；本轮只动已修订章（第一、五、六、二十二章），未修订章留待阶段2。
 
 ---
 
