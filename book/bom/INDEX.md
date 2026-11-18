@@ -3,7 +3,7 @@ title: "意义之书 (Book of Meaning)"
 description: "意义之书 —— 理解意义、辨认空虚、分钟级急救与四维修炼（澄清/叙事/连接/日常）；原稿的「超越力」「日常力」缺失判定与六型定型已撤除"
 category: "意义之书 > 总览"
 tags: ["meaning", "purpose", "book-of-meaning", "self-transcendence"]
-last_updated: "2026-09"
+last_updated: "2026-11-18"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "10min"
@@ -17,6 +17,8 @@ intent_queries:
 
 > 现代职场人的意义重建指南。
 > 一句话总纲：意义感是能力，它可以被理解、被练习、被系统化重建。
+
+阶段3的六主题（收入、照护、权力不对等、暴力关系、歧视、无障碍）已于2026-11-18 扩写进[第五章](Ch05_意义审计.md)5.1、5.2与5.4、[第六章](Ch06_意义急救箱.md)6.2与[第二十二章](Ch22_意义的阴影与求助.md)22.5，落点为暴力分流、权力安排、收入条件与求助障碍，新增系列台账条目 [S31](../SOURCES_SCIENCE.md#s31)、[S32](../SOURCES_SCIENCE.md#s32)、[S34](../SOURCES_SCIENCE.md#s34)、[S35](../SOURCES_SCIENCE.md#s35)、[S36](../SOURCES_SCIENCE.md#s36)与 [S37](../SOURCES_SCIENCE.md#s37)；本轮只动已修订章（第五、六、二十二章），未修订章留待阶段2。
 
 ---
 
