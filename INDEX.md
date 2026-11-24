@@ -6,10 +6,14 @@
 
 ### 📚 七书系列 (Book Series)
 
-> 七本主题书，各 23 章 + 附录，可独立阅读。平静、孤独、时间、意义、创造五书已完成本轮修订；力量之书（8/23 章）与身体之书（4/23 章）为初稿，修订进行中。
+> 七本主题书，各 23 章 + 附录，可独立阅读。六本姊妹篇正依据 138 章逐章评估进行 P0—P2 全面改进；《平静之书》作为编写基线不纳入本轮评分。
 
 - [七书系列入口（各书定位、成熟度与修订进度）](book/INDEX.md)
+- [六书逐章评估与整改路线](book/audits/SIX_BOOK_AUDIT.md)
+- [六书全面改进执行标准](book/audits/REVISION_STANDARD.md)
+- [当前改进进度](book/audits/REVISION_STATUS.md)
 - [系列来源与可信度说明](book/EVIDENCE_GUIDE.md) — 标注读法、可信度分级与共同边界
+- [六书系列约束](book/SERIES_CONSTRAINTS.md) — 危机号码、任务契约、废止机制与稳定术语
 
 ### 📖 平静之书 (Book of Peace)
 
@@ -25,52 +29,53 @@
 
 ### 💪 力量之书 (Book of Power)
 
-> 承受、行动、影响与恢复四维；关系中的主张与边界。**初稿，修订进行中（8/23 章已修订）：未修订章尚无证据标注，部分谈判话术与机制说明待核验。**
+> 判断、行动、影响与恢复四维；关系中的主张与边界。**全面改进中：逐章补安全、取证、任务契约与差异场景。**
 
 - [力量之书首页（四维模型与三种读法）](book/bos/INDEX.md)
-- [力量急救箱](book/bos/Ch06_Power_First_Aid.md) — 十个找回状态的技术
-- [力量审计（四维自检）](book/bos/Ch05_Power_Audit.md) — 定位你的力量短板
-- [28 天力量建设](book/bos/Ch23_Power_28_Day_Program.md) — 四周落地路径
-- [一页纸速查](book/bos/Appendix_Quick_Reference.md) — 急救卡 / 场景索引 / 术语词典
+- [状态很差时，先做什么](book/bos/Ch06_Power_First_Aid.md) — 先分诊与判断处境，再选可调整的尝试
+- [四维自我观察](book/bos/Ch05_Power_Audit.md) — 不计分、不设阈值，定位值得先处理的问题
+- [28 天力量建设](book/bos/Ch23_Power_28_Day_Program.md) — 可跳周、可停止的四周试行路径
+- [随身卡与练习记录](book/bos/Appendix_Quick_Reference.md) — 急救卡 / 场景索引 / 术语词典
 
 ### 🌙 孤独之书 (Book of Loneliness)
 
-> 理解、独处、连接、转化四维；婚姻、职场与数字生活中的孤独。每章附〔证N〕标注与「依据与可信度」表，并配独立来源台账。**已完成本轮修订。**
+> 理解、独处、连接、共处；婚姻、职场与数字生活中的孤独。每章附〔证N〕标注与「依据与可信度」表。**全面改进中。**
 
 - [孤独之书首页（四维模型与三种读法）](book/bol/INDEX.md)
-- [孤独急救箱](book/bol/Ch06_Loneliness_First_Aid.md) — 十个分钟级缓解技术
-- [孤独审计（四维自检）](book/bol/Ch05_Loneliness_Audit.md) — 定位你的孤独类型
-- [28 天孤独转化](book/bol/Ch23_Loneliness_28_Day_Program.md) — 四周落地路径
-- [一页纸速查](book/bol/Appendix_Quick_Reference.md) — 急救卡 / 场景索引 / 术语词典
+- [孤独急救](book/bol/Ch06_Loneliness_First_Aid.md) — 先排除危机与处境问题，再选可选动作
+- [孤独审计](book/bol/Ch05_Loneliness_Audit.md) — 不计分的四维观察与六种常见情形
+- [四周试行：理解、独处、连接、共处](book/bol/Ch23_Loneliness_28_Day_Program.md) — 可跳周、可停止的四周路径
+- [随身卡与练习记录](book/bol/Appendix_Quick_Reference.md) — 急救卡 / 场景索引 / 术语词典
 - [附录小册子：婚后孤独](book/bol/Appendix_Loneliness_In_Marriage.md) — 两个人的孤独：六种形态、信号自检、三步行动手册
 
 ### 🎯 意义之书 (Book of Meaning)
 
-> 价值澄清、叙事重建、苦难与超越。每章附〔证N〕标注与「依据与可信度」表，并配独立来源台账。**已完成本轮修订。**
+> 价值澄清、叙事重建、苦难与超越。每章附〔证N〕标注与「依据与可信度」表。**全面改进中。**
 
 - [意义之书首页](book/bom/INDEX.md)
-- [一页纸速查](book/bom/Appendix_Quick_Reference.md)
+- [随身卡与练习记录](book/bom/Appendix_Quick_Reference.md)
 
 ### 🧘 身体之书 (Book of Body)
 
-> 感知、接纳、养护、表达；与身体症状的关系。**初稿，修订进行中（4/23 章已修订）：未修订章尚无证据标注；出现急性躯体症状请先就医，不要用书中练习排除疾病。**
+> 感知、接纳、养护、表达；与身体症状的关系。**全面改进中：出现急性躯体症状请先就医，不用书中练习排除疾病。**
 
 - [身体之书首页](book/bob/INDEX.md)
-- [一页纸速查](book/bob/Appendix_Quick_Reference.md)
+- [身体难受时，先做什么](book/bob/Ch06_身体急救箱.md) — 先医疗分诊，再选舒适层面的尝试
+- [随身卡与练习记录](book/bob/Appendix_Quick_Reference.md)
 
 ### 🎨 创造之书 (Book of Creation)
 
-> 感知输入、想象、执行完成与分享反馈。每章附〔证N〕标注与「依据与可信度」表，并配独立来源台账。**已完成本轮修订。**
+> 感知输入、想象、执行完成与分享反馈。每章附〔证N〕标注与「依据与可信度」表。**全面改进中。**
 
 - [创造之书首页](book/boc/INDEX.md)
-- [一页纸速查](book/boc/Appendix_Quick_Reference.md)
+- [随身卡与练习记录](book/boc/Appendix_Quick_Reference.md)
 
 ### ⏳ 时间之书 (Book of Time)
 
-> 当下、规划、耐心、衰老与死亡。每章附〔证N〕标注与「依据与可信度」表，并配独立来源台账。**已完成本轮修订。**
+> 当下、规划、耐心、衰老与死亡。每章附〔证N〕标注与「依据与可信度」表。**全面改进中。**
 
 - [时间之书首页](book/bot/INDEX.md)
-- [一页纸速查](book/bot/Appendix_Quick_Reference.md)
+- [随身卡与练习记录](book/bot/Appendix_Quick_Reference.md)
 
 ### 学习路径 (Learning Paths)
 
