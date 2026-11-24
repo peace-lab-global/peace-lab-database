@@ -3,7 +3,7 @@ title: "力量之书 (Book of Power)"
 description: "力量之书 —— 现代职场人的力量提升指南，汇聚关于稳定、行动、影响、恢复的认知、思路、方法与建议"
 category: "力量之书 > 总览"
 tags: ["power", "strength", "agency", "execution", "book-of-power"]
-last_updated: "2026-11-18"
+last_updated: "2026-11-24"
 difficulty: "beginner"
 reading_level: "beginner"
 estimated_read_time: "10min"
@@ -88,7 +88,7 @@ intent_queries:
 | 章 | 标题 | 一句话 |
 |:--|:--|:--|
 | 1 | [力量是什么](Ch01_What_Is_Power.md) | 力量不是控制，是稳定 × 行动 × 影响 × 恢复 |
-| 2 | [力量去哪儿了](Ch02_Why_We_Feel_Powerless.md) | 无力感的五个结构性来源，以及为什么不是你的错 |
+| 2 | [力量去哪儿了](Ch02_Why_We_Feel_Powerless.md) | 无力感的五个常见来源、真实／处境／习得之分，以及为什么无力不等于人格缺陷 |
 | 3 | [力量的生理学](Ch03_The_Physiology_Of_Power.md) | 胜负生理、压力即能量、姿态信号与神经可塑性 |
 | 4 | [力量的七个迷思](Ch04_Myths_Of_Power.md) | 拆掉那些让你"用力过猛却越来越弱"的错误信念 |
 
@@ -103,7 +103,7 @@ intent_queries:
 | 章 | 标题 | 一句话 |
 |:--|:--|:--|
 | 6 | [力量急救箱](Ch06_Power_First_Aid.md) | 先分诊、先判断处境，再看七个找回状态的动作 |
-| 7 | [职场力量剧本](Ch07_Power_Playbook.md) | 谈判要价、拒绝、被挑战、发言：八套具体剧本 |
+| 7 | [职场力量剧本](Ch07_Power_Playbook.md) | 谈判要价、拒绝、被挑战、发言：八套具体剧本；任务本身不合理时走处境判断不走话术 |
 | 8 | [夜晚蓄能与晨间布阵](Ch08_Recharge_And_Morning_Setup.md) | 力量的后勤：一晚恢复 + 晨间第一击的安排 |
 
 ### 第四部 · 修炼：训练力量
@@ -113,7 +113,7 @@ intent_queries:
 | 9 | [身体力量](Ch09_Physical_Power.md) | 力量训练、能量管理、充电与放电的平衡 |
 | 10 | [行动力量](Ch10_Action_And_Execution.md) | 微启动、拆解、决策力：把「想做」变成「做成」 |
 | 11 | [专注力量](Ch11_Focus_And_Deep_Work.md) | 深度工作与心流：力量的最小单位是专注 |
-| 12 | [心智力量](Ch12_Mental_Toughness.md) | 思维模式、韧性、自我效能：力量的内核程序（属理论框架，非已证机制） |
+| 12 | [心智力量](Ch12_Mental_Toughness.md) | 思维模式、解释风格与自我效能的观察与改写；持续两周以上先评估（属理论框架，非已证机制） |
 | 13 | [情绪力量](Ch13_Emotional_Power.md) | 不失控的镇静、有选择的愤怒：情绪是燃料不是障碍 |
 | 14 | [表达与气场](Ch14_Voice_And_Presence.md) | 结构化表达、气场、叙事：力量要能被听到 |
 
@@ -123,7 +123,7 @@ intent_queries:
 |:--|:--|:--|
 | 15 | [价值与使命](Ch15_Values_And_Mission.md) | 力量必须有方向：为什么而战决定你能走多远 |
 | 16 | [智慧传统的力量观](Ch16_Wisdom_Of_Power.md) | 斯多葛的坚、道家的柔、儒家的担、兵家的势 |
-| 17 | [坚韧与反弹](Ch17_Resilience_And_Bounce_Back.md) | 挫折后从受害者到建设者的叙事转写 |
+| 17 | [坚韧与反弹](Ch17_Resilience_And_Bounce_Back.md) | 挫折后的归因整理、创伤后成长的证据边界与身份弹性 |
 | 18 | [影响与领导](Ch18_Influence_And_Leadership.md) | 影响力的伦理与领导力的气血：与人合作的力量 |
 | 19 | [关系中的力量](Ch19_Assertiveness_And_Negotiation.md) | 坚定而不攻击：边界、谈判、冲突中直立行走 |
 | 20 | [环境与杠杆](Ch20_Environment_And_Leverage.md) | 让自己站在风口：工具、网络、复利与资源 |
