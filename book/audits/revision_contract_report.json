@@ -1,0 +1,1112 @@
+{
+  "valid": true,
+  "chapters": 138,
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "path": "book/bob/Ch01_身体是什么.md",
+      "book_code": "bob",
+      "chapter": 1,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch02_身体去哪儿了.md",
+      "book_code": "bob",
+      "chapter": 2,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch03_身体的生理学.md",
+      "book_code": "bob",
+      "chapter": 3,
+      "contract_labels": 11,
+      "evidence_count": 15,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch04_身体的七个迷思.md",
+      "book_code": "bob",
+      "chapter": 4,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch05_身体审计.md",
+      "book_code": "bob",
+      "chapter": 5,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch06_身体急救箱.md",
+      "book_code": "bob",
+      "chapter": 6,
+      "contract_labels": 11,
+      "evidence_count": 16,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch07_身体场景剧本.md",
+      "book_code": "bob",
+      "chapter": 7,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch08_疲惫与疼痛的身体.md",
+      "book_code": "bob",
+      "chapter": 8,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch09_身体感知.md",
+      "book_code": "bob",
+      "chapter": 9,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch10_身体接纳.md",
+      "book_code": "bob",
+      "chapter": 10,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch11_身体养护.md",
+      "book_code": "bob",
+      "chapter": 11,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch12_身体表达.md",
+      "book_code": "bob",
+      "chapter": 12,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch13_身体与情绪.md",
+      "book_code": "bob",
+      "chapter": 13,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch14_身体与创伤.md",
+      "book_code": "bob",
+      "chapter": 14,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch15_身体与衰老.md",
+      "book_code": "bob",
+      "chapter": 15,
+      "contract_labels": 11,
+      "evidence_count": 3,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch16_智慧传统的身体观.md",
+      "book_code": "bob",
+      "chapter": 16,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch17_疾病与身体.md",
+      "book_code": "bob",
+      "chapter": 17,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch18_身体与性.md",
+      "book_code": "bob",
+      "chapter": 18,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch19_日常的身体.md",
+      "book_code": "bob",
+      "chapter": 19,
+      "contract_labels": 11,
+      "evidence_count": 3,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch20_身体的伦理.md",
+      "book_code": "bob",
+      "chapter": 20,
+      "contract_labels": 11,
+      "evidence_count": 3,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch21_个人身体系统.md",
+      "book_code": "bob",
+      "chapter": 21,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch22_身体的阴影与求助.md",
+      "book_code": "bob",
+      "chapter": 22,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bob/Ch23_28_天身体重建.md",
+      "book_code": "bob",
+      "chapter": 23,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch01_创造是什么.md",
+      "book_code": "boc",
+      "chapter": 1,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch02_创造去哪儿了.md",
+      "book_code": "boc",
+      "chapter": 2,
+      "contract_labels": 11,
+      "evidence_count": 3,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch03_创造的生理学.md",
+      "book_code": "boc",
+      "chapter": 3,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch04_创造的七个迷思.md",
+      "book_code": "boc",
+      "chapter": 4,
+      "contract_labels": 11,
+      "evidence_count": 13,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch05_创造审计.md",
+      "book_code": "boc",
+      "chapter": 5,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch06_创造急救箱.md",
+      "book_code": "boc",
+      "chapter": 6,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch07_创造场景剧本.md",
+      "book_code": "boc",
+      "chapter": 7,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch08_创作瓶颈与拖延.md",
+      "book_code": "boc",
+      "chapter": 8,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch09_感知与输入.md",
+      "book_code": "boc",
+      "chapter": 9,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch10_想象与联想.md",
+      "book_code": "boc",
+      "chapter": 10,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch11_执行与完成.md",
+      "book_code": "boc",
+      "chapter": 11,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch12_分享与反馈.md",
+      "book_code": "boc",
+      "chapter": 12,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch13_创造与心流.md",
+      "book_code": "boc",
+      "chapter": 13,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch14_创造与孤独.md",
+      "book_code": "boc",
+      "chapter": 14,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch15_创造与日常.md",
+      "book_code": "boc",
+      "chapter": 15,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch16_智慧传统的创造观.md",
+      "book_code": "boc",
+      "chapter": 16,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch17_失败与创造.md",
+      "book_code": "boc",
+      "chapter": 17,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch18_创造与职业.md",
+      "book_code": "boc",
+      "chapter": 18,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch19_日常的创造.md",
+      "book_code": "boc",
+      "chapter": 19,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch20_创造的伦理.md",
+      "book_code": "boc",
+      "chapter": 20,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch21_个人创造系统.md",
+      "book_code": "boc",
+      "chapter": 21,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch22_创造的阴影与求助.md",
+      "book_code": "boc",
+      "chapter": 22,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/boc/Ch23_28_天创造建设.md",
+      "book_code": "boc",
+      "chapter": 23,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch01_What_Is_Loneliness.md",
+      "book_code": "bol",
+      "chapter": 1,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch02_Why_Loneliness_Hurts.md",
+      "book_code": "bol",
+      "chapter": 2,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch03_The_Physiology_Of_Loneliness.md",
+      "book_code": "bol",
+      "chapter": 3,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch04_Myths_Of_Loneliness.md",
+      "book_code": "bol",
+      "chapter": 4,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch05_Loneliness_Audit.md",
+      "book_code": "bol",
+      "chapter": 5,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch06_Loneliness_First_Aid.md",
+      "book_code": "bol",
+      "chapter": 6,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch07_Loneliness_Playbook.md",
+      "book_code": "bol",
+      "chapter": 7,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch08_Night_And_Weekend.md",
+      "book_code": "bol",
+      "chapter": 8,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch09_The_Art_Of_Solitude.md",
+      "book_code": "bol",
+      "chapter": 9,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch10_The_Art_Of_Connection.md",
+      "book_code": "bol",
+      "chapter": 10,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch11_Self_Companionship.md",
+      "book_code": "bol",
+      "chapter": 11,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch12_Digital_Loneliness.md",
+      "book_code": "bol",
+      "chapter": 12,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch13_Loneliness_And_Creativity.md",
+      "book_code": "bol",
+      "chapter": 13,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch14_Transforming_Loneliness.md",
+      "book_code": "bol",
+      "chapter": 14,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch15_Belonging_And_Meaning.md",
+      "book_code": "bol",
+      "chapter": 15,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch16_Wisdom_Of_Loneliness.md",
+      "book_code": "bol",
+      "chapter": 16,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch17_Loss_And_Grief.md",
+      "book_code": "bol",
+      "chapter": 17,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch18_Loneliness_In_Relationships.md",
+      "book_code": "bol",
+      "chapter": 18,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch19_Workplace_Loneliness.md",
+      "book_code": "bol",
+      "chapter": 19,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch20_Community_And_Tribe.md",
+      "book_code": "bol",
+      "chapter": 20,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch21_Personal_Loneliness_System.md",
+      "book_code": "bol",
+      "chapter": 21,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch22_The_Shadow_Of_Loneliness.md",
+      "book_code": "bol",
+      "chapter": 22,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bol/Ch23_Loneliness_28_Day_Program.md",
+      "book_code": "bol",
+      "chapter": 23,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch01_意义是什么.md",
+      "book_code": "bom",
+      "chapter": 1,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch02_意义去哪儿了.md",
+      "book_code": "bom",
+      "chapter": 2,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch03_意义的生理学.md",
+      "book_code": "bom",
+      "chapter": 3,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch04_意义的七个迷思.md",
+      "book_code": "bom",
+      "chapter": 4,
+      "contract_labels": 11,
+      "evidence_count": 1,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch05_意义审计.md",
+      "book_code": "bom",
+      "chapter": 5,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch06_意义急救箱.md",
+      "book_code": "bom",
+      "chapter": 6,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch07_意义场景剧本.md",
+      "book_code": "bom",
+      "chapter": 7,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch08_周日傍晚与深夜的意义.md",
+      "book_code": "bom",
+      "chapter": 8,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch09_价值澄清.md",
+      "book_code": "bom",
+      "chapter": 9,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch10_使命陈述.md",
+      "book_code": "bom",
+      "chapter": 10,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch11_叙事重建.md",
+      "book_code": "bom",
+      "chapter": 11,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch12_工作重构.md",
+      "book_code": "bom",
+      "chapter": 12,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch13_心流与投入.md",
+      "book_code": "bom",
+      "chapter": 13,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch14_服务与贡献.md",
+      "book_code": "bom",
+      "chapter": 14,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch15_超越与连接.md",
+      "book_code": "bom",
+      "chapter": 15,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch16_智慧传统的意义观.md",
+      "book_code": "bom",
+      "chapter": 16,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch17_死亡与遗产.md",
+      "book_code": "bom",
+      "chapter": 17,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch18_苦难与意义.md",
+      "book_code": "bom",
+      "chapter": 18,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch19_日常的意义.md",
+      "book_code": "bom",
+      "chapter": 19,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch20_意义的伦理.md",
+      "book_code": "bom",
+      "chapter": 20,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch21_个人意义系统.md",
+      "book_code": "bom",
+      "chapter": 21,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch22_意义的阴影与求助.md",
+      "book_code": "bom",
+      "chapter": 22,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bom/Ch23_28_天意义建设.md",
+      "book_code": "bom",
+      "chapter": 23,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch01_What_Is_Power.md",
+      "book_code": "bos",
+      "chapter": 1,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch02_Why_We_Feel_Powerless.md",
+      "book_code": "bos",
+      "chapter": 2,
+      "contract_labels": 11,
+      "evidence_count": 13,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch03_The_Physiology_Of_Power.md",
+      "book_code": "bos",
+      "chapter": 3,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch04_Myths_Of_Power.md",
+      "book_code": "bos",
+      "chapter": 4,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch05_Power_Audit.md",
+      "book_code": "bos",
+      "chapter": 5,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch06_Power_First_Aid.md",
+      "book_code": "bos",
+      "chapter": 6,
+      "contract_labels": 11,
+      "evidence_count": 13,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch07_Power_Playbook.md",
+      "book_code": "bos",
+      "chapter": 7,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch08_Recharge_And_Morning_Setup.md",
+      "book_code": "bos",
+      "chapter": 8,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch09_Physical_Power.md",
+      "book_code": "bos",
+      "chapter": 9,
+      "contract_labels": 11,
+      "evidence_count": 7,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch10_Action_And_Execution.md",
+      "book_code": "bos",
+      "chapter": 10,
+      "contract_labels": 11,
+      "evidence_count": 4,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch11_Focus_And_Deep_Work.md",
+      "book_code": "bos",
+      "chapter": 11,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch12_Mental_Toughness.md",
+      "book_code": "bos",
+      "chapter": 12,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch13_Emotional_Power.md",
+      "book_code": "bos",
+      "chapter": 13,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch14_Voice_And_Presence.md",
+      "book_code": "bos",
+      "chapter": 14,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch15_Values_And_Mission.md",
+      "book_code": "bos",
+      "chapter": 15,
+      "contract_labels": 11,
+      "evidence_count": 3,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch16_Wisdom_Of_Power.md",
+      "book_code": "bos",
+      "chapter": 16,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch17_Resilience_And_Bounce_Back.md",
+      "book_code": "bos",
+      "chapter": 17,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch18_Influence_And_Leadership.md",
+      "book_code": "bos",
+      "chapter": 18,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch19_Assertiveness_And_Negotiation.md",
+      "book_code": "bos",
+      "chapter": 19,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch20_Environment_And_Leverage.md",
+      "book_code": "bos",
+      "chapter": 20,
+      "contract_labels": 11,
+      "evidence_count": 6,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch21_Personal_Power_System.md",
+      "book_code": "bos",
+      "chapter": 21,
+      "contract_labels": 11,
+      "evidence_count": 5,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch22_The_Shadow_Of_Power.md",
+      "book_code": "bos",
+      "chapter": 22,
+      "contract_labels": 11,
+      "evidence_count": 13,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bos/Ch23_Power_28_Day_Program.md",
+      "book_code": "bos",
+      "chapter": 23,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch01_时间是什么.md",
+      "book_code": "bot",
+      "chapter": 1,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch02_时间去哪儿了.md",
+      "book_code": "bot",
+      "chapter": 2,
+      "contract_labels": 11,
+      "evidence_count": 16,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch03_时间的生理学.md",
+      "book_code": "bot",
+      "chapter": 3,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch04_时间的七个迷思.md",
+      "book_code": "bot",
+      "chapter": 4,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch05_时间审计.md",
+      "book_code": "bot",
+      "chapter": 5,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch06_时间急救箱.md",
+      "book_code": "bot",
+      "chapter": 6,
+      "contract_labels": 11,
+      "evidence_count": 8,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch07_时间场景剧本.md",
+      "book_code": "bot",
+      "chapter": 7,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch08_忙碌与空虚的时间.md",
+      "book_code": "bot",
+      "chapter": 8,
+      "contract_labels": 11,
+      "evidence_count": 13,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch09_当下与正念.md",
+      "book_code": "bot",
+      "chapter": 9,
+      "contract_labels": 11,
+      "evidence_count": 15,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch10_规划与目标.md",
+      "book_code": "bot",
+      "chapter": 10,
+      "contract_labels": 11,
+      "evidence_count": 14,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch11_耐心与等待.md",
+      "book_code": "bot",
+      "chapter": 11,
+      "contract_labels": 11,
+      "evidence_count": 14,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch12_复利与积累.md",
+      "book_code": "bot",
+      "chapter": 12,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch13_时间与心流.md",
+      "book_code": "bot",
+      "chapter": 13,
+      "contract_labels": 11,
+      "evidence_count": 15,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch14_时间与衰老.md",
+      "book_code": "bot",
+      "chapter": 14,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch15_时间与死亡.md",
+      "book_code": "bot",
+      "chapter": 15,
+      "contract_labels": 11,
+      "evidence_count": 13,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch16_智慧传统的时间观.md",
+      "book_code": "bot",
+      "chapter": 16,
+      "contract_labels": 11,
+      "evidence_count": 15,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch17_时间与遗产.md",
+      "book_code": "bot",
+      "chapter": 17,
+      "contract_labels": 11,
+      "evidence_count": 16,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch18_时间与日常.md",
+      "book_code": "bot",
+      "chapter": 18,
+      "contract_labels": 11,
+      "evidence_count": 9,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch19_日常的时间.md",
+      "book_code": "bot",
+      "chapter": 19,
+      "contract_labels": 11,
+      "evidence_count": 13,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch20_时间的伦理.md",
+      "book_code": "bot",
+      "chapter": 20,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch21_个人时间系统.md",
+      "book_code": "bot",
+      "chapter": 21,
+      "contract_labels": 11,
+      "evidence_count": 11,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch22_时间的阴影与求助.md",
+      "book_code": "bot",
+      "chapter": 22,
+      "contract_labels": 11,
+      "evidence_count": 12,
+      "long_paragraphs": 0
+    },
+    {
+      "path": "book/bot/Ch23_28_天时间重建.md",
+      "book_code": "bot",
+      "chapter": 23,
+      "contract_labels": 11,
+      "evidence_count": 10,
+      "long_paragraphs": 0
+    }
+  ]
+}

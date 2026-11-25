@@ -1,0 +1,76 @@
+{
+  "book_code": "bos",
+  "chapters_modified": [
+    "book/bos/Ch01_What_Is_Power.md",
+    "book/bos/Ch02_Why_We_Feel_Powerless.md",
+    "book/bos/Ch03_The_Physiology_Of_Power.md",
+    "book/bos/Ch04_Myths_Of_Power.md",
+    "book/bos/Ch05_Power_Audit.md",
+    "book/bos/Ch06_Power_First_Aid.md",
+    "book/bos/Ch07_Power_Playbook.md",
+    "book/bos/Ch08_Recharge_And_Morning_Setup.md",
+    "book/bos/Ch09_Physical_Power.md",
+    "book/bos/Ch10_Action_And_Execution.md",
+    "book/bos/Ch11_Focus_And_Deep_Work.md",
+    "book/bos/Ch12_Mental_Toughness.md",
+    "book/bos/Ch13_Emotional_Power.md",
+    "book/bos/Ch14_Voice_And_Presence.md",
+    "book/bos/Ch15_Values_And_Mission.md",
+    "book/bos/Ch16_Wisdom_Of_Power.md",
+    "book/bos/Ch17_Resilience_And_Bounce_Back.md",
+    "book/bos/Ch18_Influence_And_Leadership.md",
+    "book/bos/Ch19_Assertiveness_And_Negotiation.md",
+    "book/bos/Ch20_Environment_And_Leverage.md",
+    "book/bos/Ch21_Personal_Power_System.md",
+    "book/bos/Ch22_The_Shadow_Of_Power.md",
+    "book/bos/Ch23_Power_28_Day_Program.md"
+  ],
+  "p0": [
+    "23章导语后均已加入严格十一项使用本章契约，概念章不强迫练习。",
+    "Ch03、09、13、19、20、21、23的指定机制、安全筛查、暴力与权力代价、杠杆倍数、评分分型问题已实质处理。",
+    "23章实质结论按正文首次出现重排证号，并与依据与可信度表一一闭合；原15章References已全部替换。",
+    "无来源机制、疗效、精确剂量和人群比较已降级为Sonus、经验描述或撤除，未虚构文献。",
+    "Ch08、09、13、14、23对第六章动作统一引用6.4—6.10。"
+  ],
+  "p1": [
+    "统一稳定力与判断—行动—影响—恢复，保留不把忍受不合理工作当力量的伦理红线。",
+    "章节编辑史移入SONUS；日期统一为2026-11-24，阅读时长按最终文本量校准。",
+    "指定8章已补任务适配决策表或如果／下一步／停止或转介表。",
+    "主表均有表题、读法与窄屏单列版；正文无装饰emoji、ASCII双引号、标题跳级或表格列数错误。",
+    "INDEX与附录已同步23章现标题、阅读路径、使用契约、安全入口和废止机制。"
+  ],
+  "p2": [
+    "已补照护、轮班、低收入多职、残障、神经多样性、组织歧视、暴力关系、非标准雇佣与财务风险承受差异。",
+    "未默认稳定晨间、可离线、可拒绝或可投资；相关章节提供替代、暂停和外部求助路径。"
+  ],
+  "remaining": [
+    "未做真人心理健康与劳动关系专业审读、目标读者试读、移动端与辅助技术端到端检查、智能体端到端检查。",
+    "12356及其他热线未实际拨测，实时可用性仍标为未核实，且不替代急救。",
+    "仅书目、摘要或未核读材料仍不足以承担机制、剂量、人群比较与疗效结论；本轮以降级或撤除处理，不声称完成外部核验。"
+  ],
+  "checks": {
+    "contract": true,
+    "evidence": true,
+    "links": true,
+    "format": true
+  },
+  "main_review": {
+    "status": "passed",
+    "corrections": [
+      "书外共享导航与证据说明已由主审同步，移除原剩余项中的旧8/23状态。",
+      "复核 Ch03 赢者效应、姿势复制史与神经记账清理，确认旧机制只作争议或撤除。",
+      "复核 Ch20/21/23，确认无依据杠杆倍数、旧打分与人格分型未回流。"
+    ],
+    "contract_errors": 0,
+    "contract_warnings": 0
+  },
+  "notes": "实际修改23章及book/bos/INDEX.md、Appendix_Quick_Reference.md、SONUS_RECOMMENDATIONS.md。只读Python自检覆盖十一标签、证号首次出现顺序与表格集合、本地链接和锚点、标题层级、表格列数、长段长句、emoji、ASCII引号、禁用旧句及指定决策结构，全部通过。未运行audit_six_books.py，未修改master_scores.json或其他书，未提交git。机器检查不等于临床验证或真人试读。",
+  "validation": {
+    "e2e": "24/24项中本书4/4项通过；主审复核通过",
+    "accessibility_static": "0错误；章级警告见accessibility_report.json",
+    "human_trial": "未做",
+    "assistive_technology": "未做",
+    "mobile_device": "未做",
+    "hotline_dial_test": "未做"
+  }
+}
