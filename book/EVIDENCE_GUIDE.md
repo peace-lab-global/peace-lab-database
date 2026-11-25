@@ -3,7 +3,7 @@ title: "系列来源与可信度说明"
 description: "七书共用的证据标注规范：怎样读标注、五种可信度、来源类型与结论性质、初稿与成稿的差别、全系列共同边界"
 category: "书籍 > 编写说明"
 tags: ["evidence", "sources", "confidence", "editorial-standard", "book-series"]
-last_updated: "2026-11-24"
+last_updated: "2026-11-25"
 difficulty: "intermediate"
 reading_level: "intermediate"
 estimated_read_time: "9min"
@@ -24,9 +24,9 @@ intent_queries:
 | 书 | 状态 | 读者应当怎样对待 |
 |---|---|---|
 | [平静之书](bop/INDEX.md) | 编写基线，不纳入六书评分 | 可参照其证据与安全体例，但不把基线状态当作六书改进完成 |
-| [身体](bob/INDEX.md)、[创造](boc/INDEX.md)、[孤独](bol/INDEX.md)、[意义](bom/INDEX.md)、[力量](bos/INDEX.md)、[时间](bot/INDEX.md) | 依据 138 章评估进行 P0—P2 全面改进 | 以每章 `使用本章` 的适用、停止与转介和章末依据表为准；动态进度见[改进进度](audits/REVISION_STATUS.md) |
+| [身体](bob/INDEX.md)、[创造](boc/INDEX.md)、[孤独](bol/INDEX.md)、[意义](bom/INDEX.md)、[力量](bos/INDEX.md)、[时间](bot/INDEX.md) | P0—P2 编辑改进完成；真实使用验证门待做 | 以每章 `使用本章` 的适用、停止与转介和章末依据表为准；验收见[完成报告](audits/REVISION_COMPLETION.md) |
 
-改进期间不要仅凭“已修订”标记判断质量。未完成机器校验或真人试读的章节，不应被截取为无分诊、无任务契约的智能体行动指南。不要据无来源的机制解释或精确数字调整医疗、法律或重大职业决定。
+编辑改进完成不等于已经通过真人试读、专业审读、辅助技术、移动端或智能体端到端测试。未完成这些验证前，不应把六书称为已获“最高标准”认证，也不应据无来源的机制解释或精确数字调整医疗、法律或重大职业决定。
 
 ## 怎样阅读标注
 
