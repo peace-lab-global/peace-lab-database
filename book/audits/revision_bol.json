@@ -69,7 +69,7 @@
   },
   "validation": {
     "e2e": "24/24项中本书4/4项通过；主审复核通过",
-    "accessibility_static": "0错误；章级警告见accessibility_report.json",
+    "accessibility_static": "0错误、0警告；168个内容表已补表题/读法，6个围栏已标text",
     "human_trial": "未做",
     "assistive_technology": "未做",
     "mobile_device": "未做",

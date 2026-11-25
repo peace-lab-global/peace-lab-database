@@ -86,7 +86,7 @@
   "notes": "前执行器触发150轮上限；主体由前执行器完成，主审已规范标签、恢复Ch23普通文件并重写；本次完成P1收尾。机器检查只扫描bot并写临时审计目录，未修改共享审计报告；未提交git。",
   "validation": {
     "e2e": "24/24项中本书4/4项通过；主审复核通过",
-    "accessibility_static": "0错误；章级警告见accessibility_report.json",
+    "accessibility_static": "0错误、0警告；168个内容表已补表题/读法，6个围栏已标text",
     "human_trial": "未做",
     "assistive_technology": "未做",
     "mobile_device": "未做",

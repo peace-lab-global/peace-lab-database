@@ -71,7 +71,7 @@
   "notes": "初稿完成，等待只读自检后更新检查结果。执行器后续触发150轮上限；主审已实际核验23章、统一契约标签、规范化表格并复查点名风险章，当前0错误0警告。未做真人、读屏、移动端、智能体端到端或热线拨测。",
   "validation": {
     "e2e": "24/24项中本书4/4项通过；主审复核通过",
-    "accessibility_static": "0错误；章级警告见accessibility_report.json",
+    "accessibility_static": "0错误、0警告；168个内容表已补表题/读法，6个围栏已标text",
     "human_trial": "未做",
     "assistive_technology": "未做",
     "mobile_device": "未做",

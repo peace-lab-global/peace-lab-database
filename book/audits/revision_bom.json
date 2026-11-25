@@ -64,7 +64,7 @@
   "notes": "执行器触发150轮上限后未生成清单；本清单由主审根据当前23章实际文件、点名风险章抽查和revision_contract_report.json重建。未修改其他书或共享台账，未提交git。",
   "validation": {
     "e2e": "24/24项中本书4/4项通过；主审复核通过",
-    "accessibility_static": "0错误；章级警告见accessibility_report.json",
+    "accessibility_static": "0错误、0警告；168个内容表已补表题/读法，6个围栏已标text",
     "human_trial": "未做",
     "assistive_technology": "未做",
     "mobile_device": "未做",

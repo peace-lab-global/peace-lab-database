@@ -2,91 +2,7 @@
   "valid": true,
   "chapters": 138,
   "errors": [],
-  "warnings": [
-    "book/bob/Ch03_身体的生理学.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch05_身体审计.md: 1 unlabeled fenced blocks",
-    "book/bob/Ch05_身体审计.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch06_身体急救箱.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch07_身体场景剧本.md: 3 tables without nearby title or reading guide",
-    "book/bob/Ch08_疲惫与疼痛的身体.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch09_身体感知.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch10_身体接纳.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch11_身体养护.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch15_身体与衰老.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch16_智慧传统的身体观.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch21_个人身体系统.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch22_身体的阴影与求助.md: 1 tables without nearby title or reading guide",
-    "book/bob/Ch23_28_天身体重建.md: 1 tables without nearby title or reading guide",
-    "book/boc/Ch05_创造审计.md: 1 unlabeled fenced blocks",
-    "book/bol/Ch01_What_Is_Loneliness.md: 1 tables without nearby title or reading guide",
-    "book/bol/Ch03_The_Physiology_Of_Loneliness.md: 1 tables without nearby title or reading guide",
-    "book/bol/Ch04_Myths_Of_Loneliness.md: 2 tables without nearby title or reading guide",
-    "book/bol/Ch05_Loneliness_Audit.md: 1 unlabeled fenced blocks",
-    "book/bol/Ch05_Loneliness_Audit.md: 5 tables without nearby title or reading guide",
-    "book/bol/Ch06_Loneliness_First_Aid.md: 5 tables without nearby title or reading guide",
-    "book/bol/Ch07_Loneliness_Playbook.md: 2 tables without nearby title or reading guide",
-    "book/bol/Ch08_Night_And_Weekend.md: 3 tables without nearby title or reading guide",
-    "book/bol/Ch09_The_Art_Of_Solitude.md: 5 tables without nearby title or reading guide",
-    "book/bol/Ch10_The_Art_Of_Connection.md: 3 tables without nearby title or reading guide",
-    "book/bol/Ch11_Self_Companionship.md: 5 tables without nearby title or reading guide",
-    "book/bol/Ch12_Digital_Loneliness.md: 5 tables without nearby title or reading guide",
-    "book/bol/Ch13_Loneliness_And_Creativity.md: 3 tables without nearby title or reading guide",
-    "book/bol/Ch14_Transforming_Loneliness.md: 3 tables without nearby title or reading guide",
-    "book/bol/Ch15_Belonging_And_Meaning.md: 3 tables without nearby title or reading guide",
-    "book/bol/Ch16_Wisdom_Of_Loneliness.md: 3 tables without nearby title or reading guide",
-    "book/bol/Ch17_Loss_And_Grief.md: 3 tables without nearby title or reading guide",
-    "book/bol/Ch18_Loneliness_In_Relationships.md: 4 tables without nearby title or reading guide",
-    "book/bol/Ch19_Workplace_Loneliness.md: 1 tables without nearby title or reading guide",
-    "book/bol/Ch20_Community_And_Tribe.md: 3 tables without nearby title or reading guide",
-    "book/bol/Ch21_Personal_Loneliness_System.md: 4 tables without nearby title or reading guide",
-    "book/bol/Ch23_Loneliness_28_Day_Program.md: 5 tables without nearby title or reading guide",
-    "book/bom/Ch03_意义的生理学.md: 1 tables without nearby title or reading guide",
-    "book/bom/Ch05_意义审计.md: 1 unlabeled fenced blocks",
-    "book/bom/Ch06_意义急救箱.md: 1 tables without nearby title or reading guide",
-    "book/bom/Ch14_服务与贡献.md: 1 tables without nearby title or reading guide",
-    "book/bom/Ch17_死亡与遗产.md: 1 tables without nearby title or reading guide",
-    "book/bom/Ch18_苦难与意义.md: 3 tables without nearby title or reading guide",
-    "book/bom/Ch19_日常的意义.md: 1 tables without nearby title or reading guide",
-    "book/bom/Ch21_个人意义系统.md: 1 tables without nearby title or reading guide",
-    "book/bom/Ch23_28_天意义建设.md: 4 tables without nearby title or reading guide",
-    "book/bos/Ch03_The_Physiology_Of_Power.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch05_Power_Audit.md: 1 unlabeled fenced blocks",
-    "book/bos/Ch05_Power_Audit.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch08_Recharge_And_Morning_Setup.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch09_Physical_Power.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch10_Action_And_Execution.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch11_Focus_And_Deep_Work.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch13_Emotional_Power.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch16_Wisdom_Of_Power.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch18_Influence_And_Leadership.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch20_Environment_And_Leverage.md: 2 tables without nearby title or reading guide",
-    "book/bos/Ch21_Personal_Power_System.md: 2 tables without nearby title or reading guide",
-    "book/bos/Ch22_The_Shadow_Of_Power.md: 1 tables without nearby title or reading guide",
-    "book/bos/Ch23_Power_28_Day_Program.md: 5 tables without nearby title or reading guide",
-    "book/bot/Ch01_时间是什么.md: 3 tables without nearby title or reading guide",
-    "book/bot/Ch02_时间去哪儿了.md: 3 tables without nearby title or reading guide",
-    "book/bot/Ch03_时间的生理学.md: 2 tables without nearby title or reading guide",
-    "book/bot/Ch04_时间的七个迷思.md: 2 tables without nearby title or reading guide",
-    "book/bot/Ch05_时间审计.md: 1 unlabeled fenced blocks",
-    "book/bot/Ch05_时间审计.md: 6 tables without nearby title or reading guide",
-    "book/bot/Ch06_时间急救箱.md: 3 tables without nearby title or reading guide",
-    "book/bot/Ch07_时间场景剧本.md: 4 tables without nearby title or reading guide",
-    "book/bot/Ch08_忙碌与空虚的时间.md: 3 tables without nearby title or reading guide",
-    "book/bot/Ch09_当下与正念.md: 1 tables without nearby title or reading guide",
-    "book/bot/Ch10_规划与目标.md: 5 tables without nearby title or reading guide",
-    "book/bot/Ch11_耐心与等待.md: 2 tables without nearby title or reading guide",
-    "book/bot/Ch12_复利与积累.md: 8 tables without nearby title or reading guide",
-    "book/bot/Ch13_时间与心流.md: 4 tables without nearby title or reading guide",
-    "book/bot/Ch14_时间与衰老.md: 4 tables without nearby title or reading guide",
-    "book/bot/Ch15_时间与死亡.md: 2 tables without nearby title or reading guide",
-    "book/bot/Ch16_智慧传统的时间观.md: 3 tables without nearby title or reading guide",
-    "book/bot/Ch17_时间与遗产.md: 3 tables without nearby title or reading guide",
-    "book/bot/Ch18_时间与日常.md: 1 tables without nearby title or reading guide",
-    "book/bot/Ch19_日常的时间.md: 3 tables without nearby title or reading guide",
-    "book/bot/Ch20_时间的伦理.md: 3 tables without nearby title or reading guide",
-    "book/bot/Ch21_个人时间系统.md: 4 tables without nearby title or reading guide",
-    "book/bot/Ch23_28_天时间重建.md: 1 tables without nearby title or reading guide"
-  ],
+  "warnings": [],
   "rows": [
     {
       "path": "book/bob/Ch01_身体是什么.md",
@@ -124,7 +40,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -147,10 +63,10 @@
       "heading_skips": 0,
       "images": 0,
       "empty_alt": 0,
-      "unlabeled_fences": 1,
+      "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -163,7 +79,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -176,7 +92,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -189,7 +105,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -202,7 +118,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -215,7 +131,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -228,7 +144,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -280,7 +196,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -293,7 +209,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -358,7 +274,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -371,7 +287,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -384,7 +300,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -446,7 +362,7 @@
       "heading_skips": 0,
       "images": 0,
       "empty_alt": 0,
-      "unlabeled_fences": 1,
+      "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
       "tables_without_guide": 0,
@@ -696,7 +612,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -722,7 +638,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -735,7 +651,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 2,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -745,10 +661,10 @@
       "heading_skips": 0,
       "images": 0,
       "empty_alt": 0,
-      "unlabeled_fences": 1,
+      "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 5,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -761,7 +677,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 5,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -774,7 +690,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 2,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -787,7 +703,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -800,7 +716,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 5,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -813,7 +729,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -826,7 +742,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 5,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -839,7 +755,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 5,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -852,7 +768,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -865,7 +781,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -878,7 +794,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -891,7 +807,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -904,7 +820,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -917,7 +833,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 4,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -930,7 +846,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -943,7 +859,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -956,7 +872,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 4,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -982,7 +898,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 5,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1021,7 +937,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1044,7 +960,7 @@
       "heading_skips": 0,
       "images": 0,
       "empty_alt": 0,
-      "unlabeled_fences": 1,
+      "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
       "tables_without_guide": 0,
@@ -1060,7 +976,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1164,7 +1080,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1203,7 +1119,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1216,7 +1132,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1229,7 +1145,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1255,7 +1171,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1281,7 +1197,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 4,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1320,7 +1236,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1343,10 +1259,10 @@
       "heading_skips": 0,
       "images": 0,
       "empty_alt": 0,
-      "unlabeled_fences": 1,
+      "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1385,7 +1301,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1398,7 +1314,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1411,7 +1327,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1424,7 +1340,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1450,7 +1366,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1489,7 +1405,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1515,7 +1431,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1541,7 +1457,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 2,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1554,7 +1470,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 2,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1567,7 +1483,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1580,7 +1496,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 5,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1593,7 +1509,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1606,7 +1522,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1619,7 +1535,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 2,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1632,7 +1548,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 2,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1642,10 +1558,10 @@
       "heading_skips": 0,
       "images": 0,
       "empty_alt": 0,
-      "unlabeled_fences": 1,
+      "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 6,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1658,7 +1574,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1671,7 +1587,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 4,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1684,7 +1600,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1697,7 +1613,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1710,7 +1626,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 5,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1723,7 +1639,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 2,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1736,7 +1652,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 8,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1749,7 +1665,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 4,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1762,7 +1678,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 4,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1775,7 +1691,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 2,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1788,7 +1704,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1801,7 +1717,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1814,7 +1730,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1827,7 +1743,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1840,7 +1756,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 3,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1853,7 +1769,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 4,
+      "tables_without_guide": 0,
       "generic_links": 0
     },
     {
@@ -1879,7 +1795,7 @@
       "unlabeled_fences": 0,
       "ascii_box_lines": 0,
       "wide_tables_without_narrow_text": 0,
-      "tables_without_guide": 1,
+      "tables_without_guide": 0,
       "generic_links": 0
     }
   ]

@@ -69,7 +69,7 @@
   "notes": "实际修改23章及INDEX、Appendix_Quick_Reference、SONUS_RECOMMENDATIONS，并写本记录；未提交git。python3只读自检通过：十一标签、证据首现连号与表闭合、第6/22章三号码及未拨测、本地链接与锚点、标题层级、表格列数、正文格式及长段阈值均无错误。未运行audit_six_books.py，未修改master_scores.json，未生成其他审计报告。未做真人专业审读、读者试读或热线逐一拨测；传统原典版本原文与译者核验缺口已在正文降级披露。本轮起始源快照为a5f6b31e3dab2f86ecc7df31e43ddbb7fbcce1ebed71db08f0074811d8780342，Git HEAD为a3c4ca98；主审复核与表格规范化见main_review。",
   "validation": {
     "e2e": "24/24项中本书4/4项通过；主审复核通过",
-    "accessibility_static": "0错误；章级警告见accessibility_report.json",
+    "accessibility_static": "0错误、0警告；168个内容表已补表题/读法，6个围栏已标text",
     "human_trial": "未做",
     "assistive_technology": "未做",
     "mobile_device": "未做",

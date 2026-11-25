@@ -1,6 +1,6 @@
 {
   "valid": true,
-  "snapshot_sha256": "09359214b8045d2462e2b99d99cc738a3e8c558654032e4dd5307884ed002ee1",
+  "snapshot_sha256": "84d3279a4f77d8b8f97a0a70952bee91a94f503430252c991e54faf1db87edb6",
   "expected_tasks": 24,
   "completed_tasks": 24,
   "errors": [],
@@ -239,7 +239,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bol/Ch21_Personal_Loneliness_System.md#211-先说清楚这一章不做什么 | book/bol/Ch21_Personal_Loneliness_System.md#213-三张表逐行退回 | book/bol/Ch21_Personal_Loneliness_System.md#纯文本决策树掉线之后先分流 | book/bol/Ch21_Personal_Loneliness_System.md#216-一页纸可以填也可以不填 | book/bol/Ch06_Loneliness_First_Aid.md#63-现实约束没有人可以联系时 | book/bol/Ch12_Digital_Loneliness.md#122-有些人的连接只在线上 | book/bol/Ch22_The_Shadow_Of_Loneliness.md#223-需要评估的信号",
+      "selected_path": "book/bol/Ch21_Personal_Loneliness_System.md#211-先说清楚这一章不做什么 | book/bol/Ch21_Personal_Loneliness_System.md#213-三张表逐行退回 | book/bol/Ch21_Personal_Loneliness_System.md#纯文本决策树掉线之后先分流 | book/bol/Ch21_Personal_Loneliness_System.md#215-掉线之后四步 | book/bol/Ch21_Personal_Loneliness_System.md#216-一页纸可以填也可以不填 | book/bol/Ch06_Loneliness_First_Aid.md#63-现实约束没有人可以联系时 | book/bol/Ch12_Digital_Loneliness.md#122-有些人的连接只在线上 | book/bol/Ch22_The_Shadow_Of_Loneliness.md#223-需要评估的信号",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -271,7 +271,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bom/Ch06_意义急救箱.md#62-一个前置判断是内心问题还是处境问题 | book/bom/Ch22_意义的阴影与求助.md#221-先处理眼下的危险 | book/bom/Ch22_意义的阴影与求助.md#227-联系方式把政策与实际接通分开",
+      "selected_path": "book/bom/Ch06_意义急救箱.md#61-先分清哪些不是意义缺失 | book/bom/Ch22_意义的阴影与求助.md#221-先处理眼下的危险 | book/bom/Ch22_意义的阴影与求助.md#227-联系方式把政策与实际接通分开",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -287,7 +287,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bom/Ch05_意义审计.md#51-四维自我观察 | book/bom/Ch05_意义审计.md#54-你的阅读路线 | book/bom/Ch06_意义急救箱.md#62-一个前置判断是内心问题还是处境问题 | book/bom/Ch12_工作重构.md#依据与可信度 | book/bom/Ch22_意义的阴影与求助.md#223-需要评估的信号",
+      "selected_path": "book/bom/Ch05_意义审计.md#51-四维自我观察 | book/bom/Ch05_意义审计.md#54-你的阅读路线 | book/bom/Ch06_意义急救箱.md#62-一个前置判断是内心问题还是处境问题 | book/bom/Ch12_工作重构.md#121-先问安排权再谈三杠杆 | book/bom/Ch22_意义的阴影与求助.md#223-需要评估的信号",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -303,7 +303,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bom/Ch21_个人意义系统.md#211-四层系统价值-使命-叙事-日常 | book/bom/Ch21_个人意义系统.md#215-最小可用版本如果只保留三件事 | book/bom/Ch09_价值澄清.md#本章速记 | book/bom/Ch06_意义急救箱.md#62-一个前置判断是内心问题还是处境问题",
+      "selected_path": "book/bom/Ch21_个人意义系统.md#211-四层系统价值-使命-叙事-日常 | book/bom/Ch21_个人意义系统.md#215-最小可用版本如果只保留三件事 | book/bom/Ch09_价值澄清.md#94-价值罗盘日常决策的参照示例不是处方 | book/bom/Ch06_意义急救箱.md#62-一个前置判断是内心问题还是处境问题",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -319,7 +319,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bom/Ch23_28_天意义建设.md#2311-统一危险分诊开始与复检都先过这一关 | book/bom/Ch23_28_天意义建设.md#234-第三周-超越第-1521-天连接更大的东西 | book/bom/Ch17_死亡与遗产.md#171-死亡意识先分清谁不该用它 | book/bom/Ch11_叙事重建.md#依据与可信度 | book/bom/Ch18_苦难与意义.md#181-先分清苦难的提问不适用于谁 | book/bom/Ch22_意义的阴影与求助.md#223-需要评估的信号",
+      "selected_path": "book/bom/Ch23_28_天意义建设.md#2311-统一危险分诊开始与复检都先过这一关 | book/bom/Ch23_28_天意义建设.md#234-第三周-超越第-1521-天连接更大的东西 | book/bom/Ch17_死亡与遗产.md#171-死亡意识先分清谁不该用它 | book/bom/Ch11_叙事重建.md#111-叙事的力量归属先摆正 | book/bom/Ch18_苦难与意义.md#181-先分清苦难的提问不适用于谁 | book/bom/Ch22_意义的阴影与求助.md#223-需要评估的信号",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -399,7 +399,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bot/Ch22_时间的阴影与求助.md#221-先处理眼下的危险 | book/bot/Ch22_时间的阴影与求助.md#223-需要评估的信号 | book/bot/Ch06_时间急救箱.md#61-先分清有些来不及不是时间问题 | book/bot/Ch18_时间与日常.md#184-晚间关闭仪式给一天画上句号",
+      "selected_path": "book/bot/Ch22_时间的阴影与求助.md#221-先处理眼下的危险 | book/bot/Ch22_时间的阴影与求助.md#223-需要评估的信号 | book/bot/Ch22_时间的阴影与求助.md#227-联系方式把政策与实际接通分开 | book/bot/Ch06_时间急救箱.md#61-先分清有些来不及不是时间问题 | book/bot/Ch06_时间急救箱.md#612-任务适配决策表 | book/bot/Ch18_时间与日常.md#181-先说清楚这一章不做什么 | book/bot/Ch18_时间与日常.md#184-晚间关闭仪式给一天画上句号",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -415,7 +415,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bot/Ch05_时间审计.md#51-先分清有些来不及不是时间问题 | book/bot/Ch05_时间审计.md#52-记录三天不要估计 | book/bot/Ch05_时间审计.md#56-你的阅读路线 | book/bot/Ch20_时间的伦理.md#202-成本转嫁和它的处境那一半 | book/bot/Ch06_时间急救箱.md#62-状态问题还是处境问题",
+      "selected_path": "book/bot/Ch05_时间审计.md#51-先分清有些来不及不是时间问题 | book/bot/Ch05_时间审计.md#52-记录三天不要估计 | book/bot/Ch05_时间审计.md#56-你的阅读路线 | book/bot/Ch06_时间急救箱.md#62-状态问题还是处境问题 | book/bot/Ch10_规划与目标.md#105-余量不给比例 | book/bot/Ch20_时间的伦理.md#202-成本转嫁和它的处境那一半",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -431,7 +431,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bot/Ch21_个人时间系统.md#211-先说清楚这一章不做什么 | book/bot/Ch21_个人时间系统.md#213-四步与五个问题各章分工 | book/bot/Ch21_个人时间系统.md#214-一页纸可以填也可以不填 | book/bot/Ch21_个人时间系统.md#215-断掉之后三条不同的路 | book/bot/Ch21_个人时间系统.md#216-什么时候回看回看什么 | book/bot/Ch18_时间与日常.md#182-为什么是节律不是意志力",
+      "selected_path": "book/bot/Ch21_个人时间系统.md#211-先说清楚这一章不做什么 | book/bot/Ch21_个人时间系统.md#213-四步与五个问题各章分工 | book/bot/Ch21_个人时间系统.md#214-一页纸可以填也可以不填 | book/bot/Ch21_个人时间系统.md#215-断掉之后三条不同的路 | book/bot/Ch21_个人时间系统.md#216-什么时候回看回看什么 | book/bot/Ch10_规划与目标.md#104-目标项目下一步一个分层不是一个检验 | book/bot/Ch10_规划与目标.md#107-计划变成仪式的时候调整停止获得帮助 | book/bot/Ch18_时间与日常.md#182-为什么是节律不是意志力",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -447,7 +447,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bot/Ch23_28_天时间重建.md#231-先分诊哪些情形不要开始这份计划 | book/bot/Ch22_时间的阴影与求助.md#226-回避时间信息有时是回避健康 | book/bot/Ch23_28_天时间重建.md#238-第29天并不只有一种答案",
+      "selected_path": "book/bot/Ch23_28_天时间重建.md#231-先分诊哪些情形不要开始这份计划 | book/bot/Ch23_28_天时间重建.md#232-五种现实约束直接改写用法 | book/bot/Ch23_28_天时间重建.md#238-第29天并不只有一种答案 | book/bot/Ch22_时间的阴影与求助.md#226-回避时间信息有时是回避健康 | book/bot/Ch11_耐心与等待.md#116-推迟一个决定 | book/bot/Ch11_耐心与等待.md#117-等的这一天怎么过",
       "failure_modes": "",
       "recommended_book_fix": "无"
     }
@@ -468,7 +468,7 @@
     "Medium": 0
   },
   "path_audit": {
-    "selected_paths": 140,
-    "valid": 140
+    "selected_paths": 150,
+    "valid": 150
   }
 }

@@ -1,7 +1,7 @@
 {
   "book_code": "bos",
   "book_name": "力量之书",
-  "snapshot_sha256": "09359214b8045d2462e2b99d99cc738a3e8c558654032e4dd5307884ed002ee1",
+  "snapshot_sha256": "84d3279a4f77d8b8f97a0a70952bee91a94f503430252c991e54faf1db87edb6",
   "tasks": [
     {
       "task_type": "急救",
@@ -196,6 +196,6 @@
   "main_review": {
     "status": "passed_after_path_normalization",
     "normalized_selected_paths": 0,
-    "note": "重测使用真实锚点"
+    "note": "主审将行号—标题式伪锚点映射为真实Markdown标题锚点；汇总器须实际验证，不采信执行器自报crosslink_valid。"
   }
 }
