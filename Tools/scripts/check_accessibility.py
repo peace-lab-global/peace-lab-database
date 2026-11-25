@@ -112,7 +112,7 @@ def main() -> None:
     result = {"valid": not errors, "chapters": len(rows), "errors": errors, "warnings": warnings, "rows": rows}
     (AUDITS / "accessibility_report.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     with (AUDITS / "accessibility_summary.csv").open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     print(json.dumps({

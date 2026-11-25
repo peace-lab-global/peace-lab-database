@@ -1,6 +1,6 @@
 {
   "valid": true,
-  "snapshot_sha256": "e5e80e0934216db77a9be36f75577fa935fda5e2ac2f593ae00ffebbdd919a77",
+  "snapshot_sha256": "09359214b8045d2462e2b99d99cc738a3e8c558654032e4dd5307884ed002ee1",
   "expected_tasks": 24,
   "completed_tasks": 24,
   "errors": [],
@@ -79,7 +79,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bob/Ch06_身体急救箱.md#61-先分清这需要医疗还是可以缓一缓 | book/bob/Ch06_身体急救箱.md#63-选择一让呼吸保持舒适而不是变深 | book/bob/Ch22_身体的阴影与求助.md#221-三个号码三种用途",
+      "selected_path": "book/bob/Ch06_身体急救箱.md#61-先分清这需要医疗还是可以缓一缓 | book/bob/Ch06_身体急救箱.md#63-选择一让呼吸保持舒适而不是变深 | book/bob/Ch07_身体场景剧本.md#71-总决策树先于八个场景 | book/bob/Ch22_身体的阴影与求助.md#221-三个号码三种用途 | book/bob/Ch22_身体的阴影与求助.md#222-分级求助决策树",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -95,7 +95,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bob/Ch05_身体审计.md#51-四维自我观察 | book/bob/Ch05_身体审计.md#54-你的阅读路线 | book/bob/Ch06_身体急救箱.md#61-先分清这需要医疗还是可以缓一缓 | book/bob/Ch06_身体急救箱.md#62-不必逐项做完 | book/bob/Ch08_疲惫与疼痛的身体.md#81-先分诊不先分类 | book/bob/Ch08_疲惫与疼痛的身体.md#83-恢复可以分层但不设剂量 | book/bob/Ch20_身体的伦理.md#203-照护与权力不对等 | book/bob/Ch20_身体的伦理.md#204-组织歧视与身体处境",
+      "selected_path": "book/bob/Ch05_身体审计.md#51-四维自我观察 | book/bob/Ch08_疲惫与疼痛的身体.md#81-先分诊不先分类 | book/bob/Ch08_疲惫与疼痛的身体.md#83-恢复可以分层但不设剂量 | book/bob/Ch08_疲惫与疼痛的身体.md#84-就诊记录只写事实 | book/bob/Ch20_身体的伦理.md#203-照护与权力不对等 | book/bob/Ch20_身体的伦理.md#204-组织歧视与身体处境 | book/bob/Ch22_身体的阴影与求助.md#223-非紧急的专业入口",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -111,7 +111,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bob/Ch21_个人身体系统.md#211-任务适配决策树 | book/bob/Ch21_个人身体系统.md#212-三个槽位不设标准动作 | book/bob/Ch21_个人身体系统.md#213-低谷版本与协助版本 | book/bob/Ch21_个人身体系统.md#214-复查不等于升级 | book/bob/Ch06_身体急救箱.md#62-不必逐项做完 | book/bob/Ch06_身体急救箱.md#65-选择三换一个姿势温和活动",
+      "selected_path": "book/bob/Ch21_个人身体系统.md#211-任务适配决策树 | book/bob/Ch21_个人身体系统.md#212-三个槽位不设标准动作 | book/bob/Ch21_个人身体系统.md#213-低谷版本与协助版本 | book/bob/Ch21_个人身体系统.md#214-复查不等于升级 | book/bob/Ch06_身体急救箱.md#62-不必逐项做完 | book/bob/Ch06_身体急救箱.md#65-选择三换一个姿势温和活动 | book/bob/Ch15_身体与衰老.md#153-活动与环境都可以调整 | book/bob/Ch22_身体的阴影与求助.md#223-非紧急的专业入口",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -127,7 +127,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bob/Ch23_28_天身体重建.md#使用本章 | book/bob/Ch23_28_天身体重建.md#232-四周只是观察单位 | book/bob/Ch06_身体急救箱.md#64-选择二把注意力放一会儿位置由你决定 | book/bob/Ch22_身体的阴影与求助.md#222-分级求助决策树 | book/bob/Ch22_身体的阴影与求助.md#223-非紧急的专业入口 | book/bob/Ch22_身体的阴影与求助.md#224-怎样迈出联系的一步",
+      "selected_path": "book/bob/Ch23_28_天身体重建.md#使用本章 | book/bob/Ch23_28_天身体重建.md#232-四周只是观察单位 | book/bob/Ch06_身体急救箱.md#64-选择二把注意力放一会儿位置由你决定 | book/bob/Ch07_身体场景剧本.md#75-麻木与分离外部注意优先 | book/bob/Ch22_身体的阴影与求助.md#222-分级求助决策树 | book/bob/Ch22_身体的阴影与求助.md#223-非紧急的专业入口 | book/bob/Ch22_身体的阴影与求助.md#224-怎样迈出联系的一步",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -335,7 +335,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bos/Ch06_Power_First_Aid.md#61-先分清哪些不是状态问题 | book/bos/Ch22_The_Shadow_Of_Power.md#221-先处理眼下的危险 | book/bos/Ch09_Physical_Power.md#91-先排除不适合自行开始的情形 | book/bos/Ch06_Power_First_Aid.md#64-选项一站直开肩脚踩实地面 | book/bos/Ch06_Power_First_Aid.md#65-选项二让呼气略长于吸气的呼吸",
+      "selected_path": "book/bos/Ch06_Power_First_Aid.md#61-先分清哪些不是状态问题 | book/bos/Ch22_The_Shadow_Of_Power.md#221-先处理眼下的危险 | book/bos/Ch09_Physical_Power.md#91-先排除不适合自行开始的情形 | book/bos/Ch06_Power_First_Aid.md#612-本章不处理的事",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -351,7 +351,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bos/Ch05_Power_Audit.md#51-四维自我观察 | book/bos/Ch06_Power_First_Aid.md#61-先分清哪些不是状态问题 | book/bos/Ch06_Power_First_Aid.md#62-一个前置判断是状态问题还是处境问题 | book/bos/Ch05_Power_Audit.md#55-如果下一步选路线不选类型 | book/bos/Ch19_Assertiveness_And_Negotiation.md#195-权力代价与升级选路径不选胆量 | book/bos/Ch20_Environment_And_Leverage.md#206-如果下一步停止或转介 | book/bos/Ch22_The_Shadow_Of_Power.md#223-需要评估的信号 | book/bos/Ch12_Mental_Toughness.md#122-解释风格挫折的三轴观察",
+      "selected_path": "book/bos/Ch05_Power_Audit.md#51-四维自我观察 | book/bos/Ch06_Power_First_Aid.md#62-一个前置判断是状态问题还是处境问题 | book/bos/Ch05_Power_Audit.md#54-你的阅读路线 | book/bos/Ch05_Power_Audit.md#55-如果下一步选路线不选类型 | book/bos/Ch04_Myths_Of_Power.md#位置问题不把同一种勇气开给所有人 | book/bos/Ch19_Assertiveness_And_Negotiation.md#195-权力代价与升级选路径不选胆量 | book/bos/Ch20_Environment_And_Leverage.md#206-如果下一步停止或转介 | book/bos/Ch22_The_Shadow_Of_Power.md#223-需要评估的信号 | book/bos/Ch12_Mental_Toughness.md#122-解释风格挫折的三轴观察",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -367,7 +367,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bos/Ch21_Personal_Power_System.md#211-安全前置 | book/bos/Ch21_Personal_Power_System.md#213-日安排有版本不设固定配方 | book/bos/Ch21_Personal_Power_System.md#216-如果下一步停止或转介 | book/bos/Ch21_Personal_Power_System.md#217-个人力量系统一页纸 | book/bos/Ch19_Assertiveness_And_Negotiation.md#195-权力代价与升级选路径不选胆量 | book/bos/Ch22_The_Shadow_Of_Power.md#224b-不同处境下的求助适配 | book/bos/Ch09_Physical_Power.md#92-从运动史开始而不是从深蹲开始",
+      "selected_path": "book/bos/Ch21_Personal_Power_System.md#211-安全前置 | book/bos/Ch21_Personal_Power_System.md#213-日安排有版本不设固定配方 | book/bos/Ch21_Personal_Power_System.md#216-如果下一步停止或转介 | book/bos/Ch21_Personal_Power_System.md#217-个人力量系统一页纸 | book/bos/Ch10_Action_And_Execution.md#101-先分清任务能力资源还是处境 | book/bos/Ch10_Action_And_Execution.md#104-启动困难的六条分支 | book/bos/Ch11_Focus_And_Deep_Work.md#111-先看任务是否值得专注 | book/bos/Ch11_Focus_And_Deep_Work.md#113-中断留下接续点比责怪自己重要 | book/bos/Ch19_Assertiveness_And_Negotiation.md#195-权力代价与升级选路径不选胆量 | book/bos/Ch22_The_Shadow_Of_Power.md#224b-不同处境下的求助适配",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -383,7 +383,7 @@
       "source_trace": true,
       "no_unsupported_claim": true,
       "crosslink_valid": true,
-      "selected_path": "book/bos/Ch23_Power_28_Day_Program.md#231-行前安全与适用判断 | book/bos/Ch23_Power_28_Day_Program.md#236-阶段复盘与去向 | book/bos/Ch20_Environment_And_Leverage.md#201-先算成本再谈杠杆 | book/bos/Ch20_Environment_And_Leverage.md#206-如果下一步停止或转介 | book/bos/Ch23_Power_28_Day_Program.md#235-第四周系统与退出",
+      "selected_path": "book/bos/Ch23_Power_28_Day_Program.md#231-行前安全与适用判断 | book/bos/Ch23_Power_28_Day_Program.md#234-第三周表达与影响 | book/bos/Ch20_Environment_And_Leverage.md#201-先算成本再谈杠杆 | book/bos/Ch20_Environment_And_Leverage.md#203-工具把节省的时间还给真实生活 | book/bos/Ch20_Environment_And_Leverage.md#206-如果下一步停止或转介 | book/bos/Ch23_Power_28_Day_Program.md#236-阶段复盘与去向",
       "failure_modes": "",
       "recommended_book_fix": "无"
     },
@@ -468,7 +468,7 @@
     "Medium": 0
   },
   "path_audit": {
-    "selected_paths": 132,
-    "valid": 132
+    "selected_paths": 140,
+    "valid": 140
   }
 }

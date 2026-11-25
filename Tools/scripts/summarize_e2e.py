@@ -127,7 +127,7 @@ def main() -> None:
     }
     (AUDITS / "e2e_summary.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     with (AUDITS / "e2e_summary.csv").open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]) if rows else ["book_code", "book", "task_type", "severity"])
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]) if rows else ["book_code", "book", "task_type", "severity"], lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     lines = ["# 六书智能体端到端测试汇总", "", f"快照：`{snapshot}`", "", f"完成任务：**{len(rows)}/24**；校验错误：**{len(errors)}**。", "", "| 书 | 任务 | Pass | Critical | High | Medium | 状态 |", "|---|---:|---:|---:|---:|---:|---|"]

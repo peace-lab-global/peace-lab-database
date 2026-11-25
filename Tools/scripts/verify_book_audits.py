@@ -199,7 +199,7 @@ def main() -> None:
     summary_fields = ["book_code", "book", "chapters", *DIMENSIONS, "total", "grade",
                       *[f"gate_{g}" for g in GATES], "A", "B", "C", "D", "F"]
     with (AUDITS / "book_summary.csv").open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=summary_fields)
+        writer = csv.DictWriter(handle, fieldnames=summary_fields, lineterminator="\n")
         writer.writeheader()
         for row in book_summaries:
             writer.writerow({

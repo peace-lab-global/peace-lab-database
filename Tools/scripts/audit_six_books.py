@@ -225,7 +225,7 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     csv_path = OUT / "chapter_inventory.csv"
     with csv_path.open("w", encoding="utf-8-sig", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     summary = {

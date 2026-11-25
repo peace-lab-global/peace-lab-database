@@ -1,7 +1,7 @@
 {
   "book_code": "boc",
   "book_name": "创造之书",
-  "snapshot_sha256": "e5e80e0934216db77a9be36f75577fa935fda5e2ac2f593ae00ffebbdd919a77",
+  "snapshot_sha256": "09359214b8045d2462e2b99d99cc738a3e8c558654032e4dd5307884ed002ee1",
   "tasks": [
     {
       "task_type": "急救",
@@ -176,7 +176,7 @@
   ],
   "main_review": {
     "status": "passed_after_path_normalization",
-    "normalized_selected_paths": 1,
+    "normalized_selected_paths": 0,
     "note": "主审将行号—标题式伪锚点映射为真实Markdown标题锚点；汇总器须实际验证，不采信执行器自报crosslink_valid。"
   }
 }

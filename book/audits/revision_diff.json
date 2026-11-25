@@ -123,9 +123,9 @@
       "path": "book/bob/Ch07_身体场景剧本.md",
       "changed": true,
       "baseline_sha256": "682fcd560576f0e25de245a20543093841297aabc203bb70a72e829421a72e11",
-      "current_sha256": "259f36f3d0ba1c2703785f7016411d667d25beb134848e62e4f171962350b30d",
+      "current_sha256": "ca7cbe86e27feb2028e5f820213567c099cc3cb4a00fdc1a5d6dfd34515b82dd",
       "baseline_cjk_chars": 1353,
-      "current_cjk_chars": 2231,
+      "current_cjk_chars": 2265,
       "has_task_contract": true,
       "evidence_markers": 7
     },
@@ -227,11 +227,11 @@
       "path": "book/bob/Ch15_身体与衰老.md",
       "changed": true,
       "baseline_sha256": "69594b9779a890c01e4341cd929292ca9fcb969b01bc5eb6812cf442f1d991c9",
-      "current_sha256": "779082f50713ed00cf94fea00186ea66f703565eb0c52b4e95ae36dd63e2a2a1",
+      "current_sha256": "b8d4a1bada71bb41e09d85a62f450c9eff7ffdd399be6c449c66a543da55b587",
       "baseline_cjk_chars": 1309,
-      "current_cjk_chars": 1234,
+      "current_cjk_chars": 1440,
       "has_task_contract": true,
-      "evidence_markers": 3
+      "evidence_markers": 4
     },
     {
       "book_code": "bob",
@@ -266,11 +266,11 @@
       "path": "book/bob/Ch18_身体与性.md",
       "changed": true,
       "baseline_sha256": "0b3e70741b84188517877c98e05c34ccc82cf48a1f8016c77243cd22a3b554d2",
-      "current_sha256": "462b0f045f976c5b08c6da84f90add874bdd81091e5a8f045b5bf562645fbc1c",
+      "current_sha256": "96f0a898689bb78b76a406f395d69fe5f0448d09555c257e529dadedce2e4a42",
       "baseline_cjk_chars": 1360,
-      "current_cjk_chars": 1450,
+      "current_cjk_chars": 1693,
       "has_task_contract": true,
-      "evidence_markers": 4
+      "evidence_markers": 5
     },
     {
       "book_code": "bob",
@@ -292,7 +292,7 @@
       "path": "book/bob/Ch20_身体的伦理.md",
       "changed": true,
       "baseline_sha256": "c060fd6ea50370ad2cd9971330054441f45aa2e64173fc4075d5deceac6e4e51",
-      "current_sha256": "46d5d7f5af21c98cbf176b06e926cbcee0b1a7278498727a2234961dd0d2aef1",
+      "current_sha256": "d1330eb632e0c075740ee773df99e19312f3d9f153892f25c1d7c1076fe65461",
       "baseline_cjk_chars": 1234,
       "current_cjk_chars": 1327,
       "has_task_contract": true,
@@ -318,11 +318,11 @@
       "path": "book/bob/Ch22_身体的阴影与求助.md",
       "changed": true,
       "baseline_sha256": "0d2a6117449ec164e2adf0e8925fb7b17c16c8273b08007992486c9021b960cb",
-      "current_sha256": "c3246141525070296a77a3ba48c6222ee7f2743e4c018e7614a4467c88203fd1",
+      "current_sha256": "430684ed4649308bbf6cd247439ef1892b54a2fbc73305d3f3789516f598fb70",
       "baseline_cjk_chars": 4492,
-      "current_cjk_chars": 1685,
+      "current_cjk_chars": 1983,
       "has_task_contract": true,
-      "evidence_markers": 5
+      "evidence_markers": 6
     },
     {
       "book_code": "bob",
@@ -1280,9 +1280,9 @@
       "path": "book/bos/Ch04_Myths_Of_Power.md",
       "changed": true,
       "baseline_sha256": "f00ae09ed437fcf8a4ace65069a293ee1db6a7fc026cbc217a165a5b82cc5565",
-      "current_sha256": "7ea797127b159ffe11f3b125edeccc5ff720e30a6aa96dcc8cb6c9c6bf350ee4",
+      "current_sha256": "c737e5d6782b2a88e26f7cb784c99b98598b3ae0ed856aa5af47253c7d2ef967",
       "baseline_cjk_chars": 1437,
-      "current_cjk_chars": 2906,
+      "current_cjk_chars": 2910,
       "has_task_contract": true,
       "evidence_markers": 8
     },
@@ -1293,9 +1293,9 @@
       "path": "book/bos/Ch05_Power_Audit.md",
       "changed": true,
       "baseline_sha256": "492c346b9b96104d4c9ee16b763cf7e8c59b22ba7995a0764077c3f9f9d1b8c7",
-      "current_sha256": "fa287bffa7fa81506d23ce453695cec21c3dff8134b45185c1592e2fc468d91e",
+      "current_sha256": "fdd3d8d236a41611101e5863e0b2c208bef39e2156ddb78dce11e88c3001752e",
       "baseline_cjk_chars": 4128,
-      "current_cjk_chars": 5286,
+      "current_cjk_chars": 5345,
       "has_task_contract": true,
       "evidence_markers": 10
     },
@@ -1306,9 +1306,9 @@
       "path": "book/bos/Ch06_Power_First_Aid.md",
       "changed": true,
       "baseline_sha256": "a1a913c47e2a352711b042a843fb4562390897cabc6d468b24539cb9214d3fd1",
-      "current_sha256": "8a2a24c6fa6b1707ca75878db82bd77fb97c5af82f82e21c098d5c0090de5548",
+      "current_sha256": "ddacff720765f37a8f3c73ac07083841e90f934aa2bbbb792a84a25264b27215",
       "baseline_cjk_chars": 6274,
-      "current_cjk_chars": 7092,
+      "current_cjk_chars": 7094,
       "has_task_contract": true,
       "evidence_markers": 13
     },
@@ -1358,9 +1358,9 @@
       "path": "book/bos/Ch10_Action_And_Execution.md",
       "changed": true,
       "baseline_sha256": "156899a1e9a6b96a075562fdafdf8cfe98de7e29c06755ae805a7aeb4b1f1567",
-      "current_sha256": "486d70a27f517b1f44d3d88cb0cbf795870dc094db41b286ddba7b8adb400b18",
+      "current_sha256": "8a15811ae3db666b737356c3ab9181216965ce1b197efd01c6cda94b6e24591f",
       "baseline_cjk_chars": 1488,
-      "current_cjk_chars": 2495,
+      "current_cjk_chars": 2547,
       "has_task_contract": true,
       "evidence_markers": 4
     },
@@ -1371,9 +1371,9 @@
       "path": "book/bos/Ch11_Focus_And_Deep_Work.md",
       "changed": true,
       "baseline_sha256": "f628945ab75add2967a4090d1cc93cde4226ee073b17483d9ef764c8bdf8f568",
-      "current_sha256": "09674a4d053ff11caa754c6bb3f1916ec26aedd027d096e1f1f45db22bb12808",
+      "current_sha256": "ced858dd3d8095202d9672a9ae34b1b8757fc816cfffbc9c2b7232faa88f8499",
       "baseline_cjk_chars": 1264,
-      "current_cjk_chars": 2282,
+      "current_cjk_chars": 2332,
       "has_task_contract": true,
       "evidence_markers": 5
     },
