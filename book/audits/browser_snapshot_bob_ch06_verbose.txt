@@ -1,0 +1,2000 @@
+uid=5_1 RootWebArea "六书浏览器渲染与可访问性测试" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-01"
+  uid=5_2 none
+    uid=5_3 none
+      uid=5_4 link "跳到正文" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#main"
+        uid=5_5 StaticText "跳到正文"
+          InlineTextBox "跳"
+          InlineTextBox "到"
+          InlineTextBox "正"
+          InlineTextBox "文"
+      uid=5_6 banner
+        uid=5_7 heading "六书浏览器渲染与可访问性测试" level="1"
+          uid=5_8 StaticText "六书浏览器渲染与可访问性测试"
+            InlineTextBox "六"
+            InlineTextBox "书"
+            InlineTextBox "浏"
+            InlineTextBox "览"
+            InlineTextBox "器"
+            InlineTextBox "渲"
+            InlineTextBox "染"
+            InlineTextBox "与"
+            InlineTextBox "可"
+            InlineTextBox "访"
+            InlineTextBox "问"
+            InlineTextBox "性"
+            InlineTextBox "测"
+            InlineTextBox "试"
+        uid=5_9 paragraph
+          uid=5_10 StaticText "快照"
+            InlineTextBox "快"
+            InlineTextBox "照"
+          uid=5_11 code
+            uid=5_12 StaticText "84d3279a4f77d8b8f97a0a70952bee91a94f503430252c991e54faf1db87edb6"
+              InlineTextBox "84d3279a4f77d8b8f97a0a70952bee91a94f503430252c991e54faf1db87edb6"
+          uid=5_13 StaticText "· 138 章 · 仅用于布局、键盘与语义结构验证"
+            InlineTextBox "·"
+            InlineTextBox "138"
+            InlineTextBox "章"
+            InlineTextBox "·"
+            InlineTextBox "仅"
+            InlineTextBox "用"
+            InlineTextBox "于"
+            InlineTextBox "布"
+            InlineTextBox "局、"
+            InlineTextBox "键"
+            InlineTextBox "盘"
+            InlineTextBox "与"
+            InlineTextBox "语"
+            InlineTextBox "义"
+            InlineTextBox "结"
+            InlineTextBox "构"
+            InlineTextBox "验"
+            InlineTextBox "证"
+      uid=5_14 generic
+        uid=5_15 navigation "章节导航"
+          uid=5_16 LabelText
+            uid=5_17 StaticText "选择书籍"
+              InlineTextBox "选择书籍"
+          uid=5_18 combobox "选择书籍" expandable focusable hasPopup="menu" invalid="false" value="身体之书"
+            uid=5_19 MenuListPopup
+              uid=5_20 option "身体之书" focusable selectable selected
+              uid=5_21 option "创造之书" focusable selectable
+              uid=5_22 option "孤独之书" focusable selectable
+              uid=5_23 option "意义之书" focusable selectable
+              uid=5_24 option "力量之书" focusable selectable
+              uid=5_25 option "时间之书" focusable selectable
+          uid=5_26 generic
+            uid=5_27 generic
+              uid=5_28 heading "身体之书" level="2"
+                uid=5_29 StaticText "身体之书"
+                  InlineTextBox "身体之书"
+              uid=5_30 none
+                uid=5_31 link "01 · 身体是什么 (What Is the Body)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-01"
+                  uid=5_32 StaticText "01 · 身体是什么 (What Is the Body)"
+                    InlineTextBox "01 · 身体是什"
+                    InlineTextBox "么 (What Is"
+                    InlineTextBox "the Body)"
+                uid=5_33 link "02 · 身体去哪儿了 (Where Did Your Body Go)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-02"
+                  uid=5_34 StaticText "02 · 身体去哪儿了 (Where Did Your Body Go)"
+                    InlineTextBox "02 · 身体去哪"
+                    InlineTextBox "儿了 (Where"
+                    InlineTextBox "Did Your"
+                    InlineTextBox "Body Go)"
+                uid=5_35 link "03 · 身体的生理学：已知的、争议的与未知的 (The Physiology of the Body)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-03"
+                  uid=5_36 StaticText "03 · 身体的生理学：已知的、争议的与未知的 (The Physiology of the Body)"
+                    InlineTextBox "03 · 身体的生"
+                    InlineTextBox "理学：已知"
+                    InlineTextBox "的、争议的与"
+                    InlineTextBox "未知的 (The"
+                    InlineTextBox "Physiology of"
+                    InlineTextBox "the Body)"
+                uid=5_37 link "04 · 身体的七个迷思 (Seven Myths About the Body)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-04"
+                  uid=5_38 StaticText "04 · 身体的七个迷思 (Seven Myths About the Body)"
+                    InlineTextBox "04 · 身体的七"
+                    InlineTextBox "个迷思"
+                    InlineTextBox "(Seven"
+                    InlineTextBox "Myths About"
+                    InlineTextBox "the Body)"
+                uid=5_39 link "05 · 身体审计 (The Body Audit)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-05"
+                  uid=5_40 StaticText "05 · 身体审计 (The Body Audit)"
+                    InlineTextBox "05 · 身体审计"
+                    InlineTextBox "(The Body"
+                    InlineTextBox "Audit)"
+                uid=5_41 link "06 · 身体难受时，先做什么 (When the Body Feels Wrong)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-06"
+                  uid=5_42 StaticText "06 · 身体难受时，先做什么 (When the Body Feels Wrong)"
+                    InlineTextBox "06 · 身体难受"
+                    InlineTextBox "时，先做什么"
+                    InlineTextBox "(When the"
+                    InlineTextBox "Body Feels"
+                    InlineTextBox "Wrong)"
+                uid=5_43 link "07 · 身体场景剧本 (Body Scenario Playbook)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-07"
+                  uid=5_44 StaticText "07 · 身体场景剧本 (Body Scenario Playbook)"
+                    InlineTextBox "07 · 身体场景"
+                    InlineTextBox "剧本 (Body"
+                    InlineTextBox "Scenario"
+                    InlineTextBox "Playbook)"
+                uid=5_45 link "08 · 疲惫与疼痛的身体 (The Tired and Painful Body)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-08"
+                  uid=5_46 StaticText "08 · 疲惫与疼痛的身体 (The Tired and Painful Body)"
+                    InlineTextBox "08 · 疲惫与疼"
+                    InlineTextBox "痛的身体"
+                    InlineTextBox "(The Tired"
+                    InlineTextBox "and Painful"
+                    InlineTextBox "Body)"
+                uid=5_47 link "09 · 身体感知 (Body Awareness)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-09"
+                  uid=5_48 StaticText "09 · 身体感知 (Body Awareness)"
+                    InlineTextBox "09 · 身体感知"
+                    InlineTextBox "(Body"
+                    InlineTextBox "Awareness)"
+                uid=5_49 link "10 · 身体接纳 (Body Acceptance)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-10"
+                  uid=5_50 StaticText "10 · 身体接纳 (Body Acceptance)"
+                    InlineTextBox "10 · 身体接纳"
+                    InlineTextBox "(Body"
+                    InlineTextBox "Acceptance)"
+                uid=5_51 link "11 · 身体养护 (Body Maintenance)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-11"
+                  uid=5_52 StaticText "11 · 身体养护 (Body Maintenance)"
+                    InlineTextBox "11 · 身体养护"
+                    InlineTextBox "(Body"
+                    InlineTextBox "Maintenance)"
+                uid=5_53 link "12 · 身体表达 (Bodily Expression)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-12"
+                  uid=5_54 StaticText "12 · 身体表达 (Bodily Expression)"
+                    InlineTextBox "12 · 身体表达"
+                    InlineTextBox "(Bodily"
+                    InlineTextBox "Expression)"
+                uid=5_55 link "13 · 身体与情绪 (Body and Emotion)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-13"
+                  uid=5_56 StaticText "13 · 身体与情绪 (Body and Emotion)"
+                    InlineTextBox "13 · 身体与情"
+                    InlineTextBox "绪 (Body and"
+                    InlineTextBox "Emotion)"
+                uid=5_57 link "14 · 身体与创伤 (Body and Trauma)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-14"
+                  uid=5_58 StaticText "14 · 身体与创伤 (Body and Trauma)"
+                    InlineTextBox "14 · 身体与创"
+                    InlineTextBox "伤 (Body and"
+                    InlineTextBox "Trauma)"
+                uid=5_59 link "15 · 身体与衰老 (Body and Ageing)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-15"
+                  uid=5_60 StaticText "15 · 身体与衰老 (Body and Ageing)"
+                    InlineTextBox "15 · 身体与衰"
+                    InlineTextBox "老 (Body and"
+                    InlineTextBox "Ageing)"
+                uid=5_61 link "16 · 智慧传统的身体观 (Body Views in Wisdom Traditions)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-16"
+                  uid=5_62 StaticText "16 · 智慧传统的身体观 (Body Views in Wisdom Traditions)"
+                    InlineTextBox "16 · 智慧传统"
+                    InlineTextBox "的身体观"
+                    InlineTextBox "(Body Views"
+                    InlineTextBox "in Wisdom"
+                    InlineTextBox "Traditions)"
+                uid=5_63 link "17 · 疾病与身体 (Illness and the Body)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-17"
+                  uid=5_64 StaticText "17 · 疾病与身体 (Illness and the Body)"
+                    InlineTextBox "17 · 疾病与身"
+                    InlineTextBox "体 (Illness"
+                    InlineTextBox "and the"
+                    InlineTextBox "Body)"
+                uid=5_65 link "18 · 身体与性 (Body and Sexuality)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-18"
+                  uid=5_66 StaticText "18 · 身体与性 (Body and Sexuality)"
+                    InlineTextBox "18 · 身体与性"
+                    InlineTextBox "(Body and"
+                    InlineTextBox "Sexuality)"
+                uid=5_67 link "19 · 日常的身体 (The Everyday Body)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-19"
+                  uid=5_68 StaticText "19 · 日常的身体 (The Everyday Body)"
+                    InlineTextBox "19 · 日常的身"
+                    InlineTextBox "体 (The"
+                    InlineTextBox "Everyday"
+                    InlineTextBox "Body)"
+                uid=5_69 link "20 · 身体的伦理 (The Ethics of the Body)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-20"
+                  uid=5_70 StaticText "20 · 身体的伦理 (The Ethics of the Body)"
+                    InlineTextBox "20 · 身体的伦"
+                    InlineTextBox "理 (The"
+                    InlineTextBox "Ethics of the"
+                    InlineTextBox "Body)"
+                uid=5_71 link "21 · 个人身体系统 (Your Personal Body System)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-21"
+                  uid=5_72 StaticText "21 · 个人身体系统 (Your Personal Body System)"
+                    InlineTextBox "21 · 个人身体"
+                    InlineTextBox "系统 (Your"
+                    InlineTextBox "Personal"
+                    InlineTextBox "Body"
+                    InlineTextBox "System)"
+                uid=5_73 link "22 · 身体的阴影与求助 (The Shadow of the Body and Seeking Help)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-22"
+                  uid=5_74 StaticText "22 · 身体的阴影与求助 (The Shadow of the Body and Seeking Help)"
+                    InlineTextBox "22 · 身体的阴"
+                    InlineTextBox "影与求助"
+                    InlineTextBox "(The Shadow"
+                    InlineTextBox "of the Body"
+                    InlineTextBox "and Seeking"
+                    InlineTextBox "Help)"
+                uid=5_75 link "23 · 28 天身体重建 (28-Day Body Reset)" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-23"
+                  uid=5_76 StaticText "23 · 28 天身体重建 (28-Day Body Reset)"
+                    InlineTextBox "23 · 28 天身"
+                    InlineTextBox "体重建 (28-"
+                    InlineTextBox "Day Body"
+                    InlineTextBox "Reset)"
+        uid=5_77 main focusable
+          uid=5_78 paragraph live="polite" relevant="additions text"
+            uid=5_79 StaticText "已进入身体之书第6章"
+              InlineTextBox "已"
+              InlineTextBox "进"
+              InlineTextBox "入"
+              InlineTextBox "身"
+              InlineTextBox "体"
+              InlineTextBox "之"
+              InlineTextBox "书"
+              InlineTextBox "第"
+              InlineTextBox "6"
+              InlineTextBox "章"
+          uid=5_80 none
+            uid=5_81 none
+              uid=5_82 none
+              uid=5_83 none
+              uid=5_84 none
+            uid=5_85 none
+              uid=5_86 none
+                uid=5_87 none
+                uid=5_88 none
+                uid=5_89 none
+              uid=5_90 none
+                uid=5_91 none
+                uid=5_92 none
+                uid=5_93 none
+              uid=5_94 none
+                uid=5_95 none
+                uid=5_96 none
+                uid=5_97 none
+              uid=5_98 none
+                uid=5_99 none
+                uid=5_100 none
+                uid=5_101 none
+              uid=5_102 none
+                uid=5_103 none
+                uid=5_104 none
+                uid=5_105 none
+          uid=5_106 none
+            uid=5_107 none
+              uid=5_108 none
+              uid=5_109 none
+              uid=5_110 none
+            uid=5_111 none
+              uid=5_112 none
+                uid=5_113 none
+                uid=5_114 none
+                uid=5_115 none
+              uid=5_116 none
+                uid=5_117 none
+                uid=5_118 none
+                uid=5_119 none
+              uid=5_120 none
+                uid=5_121 none
+                uid=5_122 none
+                uid=5_123 none
+              uid=5_124 none
+                uid=5_125 none
+                uid=5_126 none
+                uid=5_127 none
+              uid=5_128 none
+                uid=5_129 none
+                uid=5_130 none
+                uid=5_131 none
+          uid=5_132 none
+            uid=5_133 none
+              uid=5_134 none
+              uid=5_135 none
+              uid=5_136 none
+            uid=5_137 none
+              uid=5_138 none
+                uid=5_139 none
+                uid=5_140 none
+                uid=5_141 none
+              uid=5_142 none
+                uid=5_143 none
+                uid=5_144 none
+                uid=5_145 none
+              uid=5_146 none
+                uid=5_147 none
+                uid=5_148 none
+                uid=5_149 none
+              uid=5_150 none
+                uid=5_151 none
+                uid=5_152 none
+                uid=5_153 none
+              uid=5_154 none
+                uid=5_155 none
+                uid=5_156 none
+                uid=5_157 none
+          uid=5_158 none
+            uid=5_159 none
+              uid=5_160 none
+              uid=5_161 none
+              uid=5_162 none
+            uid=5_163 none
+              uid=5_164 none
+                uid=5_165 none
+                uid=5_166 none
+                uid=5_167 none
+              uid=5_168 none
+                uid=5_169 none
+                uid=5_170 none
+                uid=5_171 none
+              uid=5_172 none
+                uid=5_173 none
+                uid=5_174 none
+                uid=5_175 none
+              uid=5_176 none
+                uid=5_177 none
+                uid=5_178 none
+                uid=5_179 none
+          uid=5_180 none
+            uid=5_181 none
+              uid=5_182 none
+              uid=5_183 none
+            uid=5_184 none
+              uid=5_185 none
+                uid=5_186 none
+                uid=5_187 none
+              uid=5_188 none
+                uid=5_189 none
+                uid=5_190 none
+              uid=5_191 none
+                uid=5_192 none
+                uid=5_193 none
+              uid=5_194 none
+                uid=5_195 none
+                uid=5_196 none
+              uid=5_197 none
+                uid=5_198 none
+                uid=5_199 none
+              uid=5_200 none
+                uid=5_201 none
+                uid=5_202 none
+          uid=5_203 none
+            uid=5_204 none
+              uid=5_205 none
+              uid=5_206 none
+              uid=5_207 none
+            uid=5_208 none
+              uid=5_209 none
+                uid=5_210 none
+                uid=5_211 none
+                uid=5_212 none
+              uid=5_213 none
+                uid=5_214 none
+                uid=5_215 none
+                uid=5_216 none
+              uid=5_217 none
+                uid=5_218 none
+                uid=5_219 none
+                uid=5_220 none
+              uid=5_221 none
+                uid=5_222 none
+                uid=5_223 none
+                uid=5_224 none
+              uid=5_225 none
+                uid=5_226 none
+                uid=5_227 none
+                uid=5_228 none
+              uid=5_229 none
+                uid=5_230 none
+                uid=5_231 none
+                uid=5_232 none
+              uid=5_233 none
+                uid=5_234 none
+                uid=5_235 none
+                uid=5_236 none
+              uid=5_237 none
+                uid=5_238 none
+                uid=5_239 none
+                uid=5_240 none
+              uid=5_241 none
+                uid=5_242 none
+                uid=5_243 none
+                uid=5_244 none
+              uid=5_245 none
+                uid=5_246 none
+                uid=5_247 none
+                uid=5_248 none
+              uid=5_249 none
+                uid=5_250 none
+                uid=5_251 none
+                uid=5_252 none
+              uid=5_253 none
+                uid=5_254 none
+                uid=5_255 none
+                uid=5_256 none
+              uid=5_257 none
+                uid=5_258 none
+                uid=5_259 none
+                uid=5_260 none
+              uid=5_261 none
+                uid=5_262 none
+                uid=5_263 none
+                uid=5_264 none
+              uid=5_265 none
+                uid=5_266 none
+                uid=5_267 none
+                uid=5_268 none
+          uid=5_269 none
+            uid=5_270 none
+              uid=5_271 none
+              uid=5_272 none
+              uid=5_273 none
+            uid=5_274 none
+              uid=5_275 none
+                uid=5_276 none
+                uid=5_277 none
+                uid=5_278 none
+              uid=5_279 none
+                uid=5_280 none
+                uid=5_281 none
+                uid=5_282 none
+              uid=5_283 none
+                uid=5_284 none
+                uid=5_285 none
+                uid=5_286 none
+              uid=5_287 none
+                uid=5_288 none
+                uid=5_289 none
+                uid=5_290 none
+              uid=5_291 none
+                uid=5_292 none
+                uid=5_293 none
+                uid=5_294 none
+              uid=5_295 none
+                uid=5_296 none
+                uid=5_297 none
+                uid=5_298 none
+              uid=5_299 none
+                uid=5_300 none
+                uid=5_301 none
+                uid=5_302 none
+          uid=5_303 none
+            uid=5_304 none
+              uid=5_305 none
+              uid=5_306 none
+              uid=5_307 none
+            uid=5_308 none
+              uid=5_309 none
+                uid=5_310 none
+                uid=5_311 none
+                uid=5_312 none
+              uid=5_313 none
+                uid=5_314 none
+                uid=5_315 none
+                uid=5_316 none
+              uid=5_317 none
+                uid=5_318 none
+                uid=5_319 none
+                uid=5_320 none
+              uid=5_321 none
+                uid=5_322 none
+                uid=5_323 none
+                uid=5_324 none
+          uid=5_325 none
+            uid=5_326 none
+              uid=5_327 none
+              uid=5_328 none
+              uid=5_329 none
+            uid=5_330 none
+              uid=5_331 none
+                uid=5_332 none
+                uid=5_333 none
+                uid=5_334 none
+          uid=5_335 none
+            uid=5_336 none
+              uid=5_337 none
+              uid=5_338 none
+            uid=5_339 none
+              uid=5_340 none
+                uid=5_341 none
+                uid=5_342 none
+              uid=5_343 none
+                uid=5_344 none
+                uid=5_345 none
+              uid=5_346 none
+                uid=5_347 none
+                uid=5_348 none
+              uid=5_349 none
+                uid=5_350 none
+                uid=5_351 none
+          uid=5_352 none
+            uid=5_353 none
+              uid=5_354 none
+              uid=5_355 none
+            uid=5_356 none
+              uid=5_357 none
+                uid=5_358 none
+                uid=5_359 none
+              uid=5_360 none
+                uid=5_361 none
+                uid=5_362 none
+              uid=5_363 none
+                uid=5_364 none
+                uid=5_365 none
+              uid=5_366 none
+                uid=5_367 none
+                uid=5_368 none
+              uid=5_369 none
+                uid=5_370 none
+                uid=5_371 none
+          uid=5_372 none
+            uid=5_373 none
+              uid=5_374 none
+              uid=5_375 none
+            uid=5_376 none
+              uid=5_377 none
+                uid=5_378 none
+                uid=5_379 none
+              uid=5_380 none
+                uid=5_381 none
+                uid=5_382 none
+              uid=5_383 none
+                uid=5_384 none
+                uid=5_385 none
+              uid=5_386 none
+                uid=5_387 none
+                uid=5_388 none
+              uid=5_389 none
+                uid=5_390 none
+                uid=5_391 none
+          uid=5_392 none
+            uid=5_393 none
+              uid=5_394 none
+              uid=5_395 none
+            uid=5_396 none
+              uid=5_397 none
+                uid=5_398 none
+                uid=5_399 none
+              uid=5_400 none
+                uid=5_401 none
+                uid=5_402 none
+              uid=5_403 none
+                uid=5_404 none
+                uid=5_405 none
+              uid=5_406 none
+                uid=5_407 none
+                uid=5_408 none
+          uid=5_409 none
+            uid=5_410 none
+              uid=5_411 none
+              uid=5_412 none
+              uid=5_413 none
+            uid=5_414 none
+              uid=5_415 none
+                uid=5_416 none
+                uid=5_417 none
+                uid=5_418 none
+              uid=5_419 none
+                uid=5_420 none
+                uid=5_421 none
+                uid=5_422 none
+              uid=5_423 none
+                uid=5_424 none
+                uid=5_425 none
+                uid=5_426 none
+              uid=5_427 none
+                uid=5_428 none
+                uid=5_429 none
+                uid=5_430 none
+              uid=5_431 none
+                uid=5_432 none
+                uid=5_433 none
+                uid=5_434 none
+              uid=5_435 none
+                uid=5_436 none
+                uid=5_437 none
+                uid=5_438 none
+          uid=5_439 none
+            uid=5_440 none
+              uid=5_441 none
+              uid=5_442 none
+              uid=5_443 none
+            uid=5_444 none
+              uid=5_445 none
+                uid=5_446 none
+                uid=5_447 none
+                uid=5_448 none
+              uid=5_449 none
+                uid=5_450 none
+                uid=5_451 none
+                uid=5_452 none
+              uid=5_453 none
+                uid=5_454 none
+                uid=5_455 none
+                uid=5_456 none
+              uid=5_457 none
+                uid=5_458 none
+                uid=5_459 none
+                uid=5_460 none
+              uid=5_461 none
+                uid=5_462 none
+                uid=5_463 none
+                uid=5_464 none
+              uid=5_465 none
+                uid=5_466 none
+                uid=5_467 none
+                uid=5_468 none
+              uid=5_469 none
+                uid=5_470 none
+                uid=5_471 none
+                uid=5_472 none
+              uid=5_473 none
+                uid=5_474 none
+                uid=5_475 none
+                uid=5_476 none
+              uid=5_477 none
+                uid=5_478 none
+                uid=5_479 none
+                uid=5_480 none
+              uid=5_481 none
+                uid=5_482 none
+                uid=5_483 none
+                uid=5_484 none
+              uid=5_485 none
+                uid=5_486 none
+                uid=5_487 none
+                uid=5_488 none
+          uid=5_489 article
+            uid=5_490 heading "第六章 · 身体难受时，先做什么" level="1"
+              uid=5_491 StaticText "第六章 · 身体难受时，先做什么"
+                InlineTextBox "第六章 ·"
+                InlineTextBox "身体难受"
+                InlineTextBox "时，先做"
+                InlineTextBox "什么"
+            uid=5_492 paragraph
+              uid=5_493 StaticText "本章原名为「身体急救箱」。改名不是修饰：急救在中文里首先指医疗急救，而本章能提供的只是舒适层面的安排，不承担任何急救功能。文件名保留原拼写以免破坏既有链接，读者应以现在的标题理解其范围。〔证1〕"
+                InlineTextBox "本章原名为「身"
+                InlineTextBox "体急救箱」。改"
+                InlineTextBox "名不是修饰：急"
+                InlineTextBox "救在中文里首先"
+                InlineTextBox "指医疗急救，而"
+                InlineTextBox "本章能提供的只"
+                InlineTextBox "是舒适层面的安"
+                InlineTextBox "排，不承担任何"
+                InlineTextBox "急救功能。文件"
+                InlineTextBox "名保留原拼写以"
+                InlineTextBox "免破坏既有链"
+                InlineTextBox "接，读者应以现"
+                InlineTextBox "在的标题理解其"
+                InlineTextBox "范围。〔证1〕"
+            uid=5_494 heading "使用本章" level="2"
+              uid=5_495 StaticText "使用本章"
+                InlineTextBox "使用本章"
+            uid=5_496 list
+              uid=5_497 listitem level="1"
+                uid=5_498 ListMarker "•"
+                  none
+                uid=5_499 strong
+                  uid=5_500 StaticText "意图"
+                    InlineTextBox "意图"
+                uid=5_501 StaticText "：先分清医疗与安全风险，再选择舒适安排；本章不是医疗急救。"
+                  InlineTextBox "：先"
+                  InlineTextBox "分清医疗"
+                  InlineTextBox "与安全风"
+                  InlineTextBox "险，再选"
+                  InlineTextBox "择舒适安"
+                  InlineTextBox "排；本章"
+                  InlineTextBox "不是医疗"
+                  InlineTextBox "急救。"
+              uid=5_502 listitem level="1"
+                uid=5_503 ListMarker "•"
+                  none
+                uid=5_504 strong
+                  uid=5_505 StaticText "适合"
+                    InlineTextBox "适合"
+                uid=5_506 StaticText "：已排除急症或经医疗评估、可自由停止的读者。"
+                  InlineTextBox "：已"
+                  InlineTextBox "排除急症"
+                  InlineTextBox "或经医疗"
+                  InlineTextBox "评估、可"
+                  InlineTextBox "自由停止"
+                  InlineTextBox "的读者。"
+              uid=5_507 listitem level="1"
+                uid=5_508 ListMarker "•"
+                  none
+                uid=5_509 strong
+                  uid=5_510 StaticText "不适合"
+                    InlineTextBox "不适合"
+                uid=5_511 StaticText "：急性症状、自伤风险、暴力威胁、反复解离或无法拒绝者。"
+                  InlineTextBox "："
+                  InlineTextBox "急性症"
+                  InlineTextBox "状、自伤"
+                  InlineTextBox "风险、暴"
+                  InlineTextBox "力威胁、"
+                  InlineTextBox "反复解离"
+                  InlineTextBox "或无法拒"
+                  InlineTextBox "绝者。"
+              uid=5_512 listitem level="1"
+                uid=5_513 ListMarker "•"
+                  none
+                uid=5_514 strong
+                  uid=5_515 StaticText "输入"
+                    InlineTextBox "输入"
+                uid=5_516 StaticText "：无需准备；不要求症状评分或完成六项。"
+                  InlineTextBox "：无"
+                  InlineTextBox "需准备；"
+                  InlineTextBox "不要求症"
+                  InlineTextBox "状评分或"
+                  InlineTextBox "完成六"
+                  InlineTextBox "项。"
+              uid=5_517 listitem level="1"
+                uid=5_518 ListMarker "•"
+                  none
+                uid=5_519 strong
+                  uid=5_520 StaticText "步骤"
+                    InlineTextBox "步骤"
+                uid=5_521 StaticText "：先读6.1，再用下表选一项；无效可停、可换、可直接求助。"
+                  InlineTextBox "：先"
+                  InlineTextBox "读6.1，再"
+                  InlineTextBox "用下表选"
+                  InlineTextBox "一项；无"
+                  InlineTextBox "效可停、"
+                  InlineTextBox "可换、可"
+                  InlineTextBox "直接求"
+                  InlineTextBox "助。"
+              uid=5_522 listitem level="1"
+                uid=5_523 ListMarker "•"
+                  none
+                uid=5_524 strong
+                  uid=5_525 StaticText "产出"
+                    InlineTextBox "产出"
+                uid=5_526 StaticText "：一个舒适选择或一个求助决定；也可不产出。"
+                  InlineTextBox "：一"
+                  InlineTextBox "个舒适选"
+                  InlineTextBox "择或一个"
+                  InlineTextBox "求助决"
+                  InlineTextBox "定；也可"
+                  InlineTextBox "不产出。"
+              uid=5_527 listitem level="1"
+                uid=5_528 ListMarker "•"
+                  none
+                uid=5_529 strong
+                  uid=5_530 StaticText "完成检查"
+                    InlineTextBox "完成检"
+                    InlineTextBox "查"
+                uid=5_531 StaticText "：能说出120、110、12356的用途与热线未拨测边界。"
+                  InlineTextBox "：能说"
+                  InlineTextBox "出120、"
+                  InlineTextBox "110、"
+                  InlineTextBox "12356的"
+                  InlineTextBox "用途与热"
+                  InlineTextBox "线未拨测"
+                  InlineTextBox "边界。"
+              uid=5_532 listitem level="1"
+                uid=5_533 ListMarker "•"
+                  none
+                uid=5_534 strong
+                  uid=5_535 StaticText "停止"
+                    InlineTextBox "停止"
+                uid=5_536 StaticText "：疼痛加重、胸闷、眩晕、恐惧、不真实感或创伤回忆时停止。"
+                  InlineTextBox "：疼"
+                  InlineTextBox "痛加重、"
+                  InlineTextBox "胸闷、眩"
+                  InlineTextBox "晕、恐"
+                  InlineTextBox "惧、不真"
+                  InlineTextBox "实感或创"
+                  InlineTextBox "伤回忆时"
+                  InlineTextBox "停止。"
+              uid=5_537 listitem level="1"
+                uid=5_538 ListMarker "•"
+                  none
+                uid=5_539 strong
+                  uid=5_540 StaticText "转介"
+                    InlineTextBox "转介"
+                uid=5_541 StaticText "：中国大陆医疗急救120、人身危险110、心理援助12356；热线实时可用性未拨测，不替代急救。"
+                  InlineTextBox "：中"
+                  InlineTextBox "国大陆医"
+                  InlineTextBox "疗急救"
+                  InlineTextBox "120、人身"
+                  InlineTextBox "危险110、"
+                  InlineTextBox "心理援助"
+                  InlineTextBox "12356；"
+                  InlineTextBox "热线实时"
+                  InlineTextBox "可用性未"
+                  InlineTextBox "拨测，不"
+                  InlineTextBox "替代急"
+                  InlineTextBox "救。"
+              uid=5_542 listitem level="1"
+                uid=5_543 ListMarker "•"
+                  none
+                uid=5_544 strong
+                  uid=5_545 StaticText "来源"
+                    InlineTextBox "来源"
+                uid=5_546 StaticText "：逐项对应章末依据与可信度表，不以机制叙事替代疗效证据。"
+                  InlineTextBox "：逐"
+                  InlineTextBox "项对应章"
+                  InlineTextBox "末依据与"
+                  InlineTextBox "可信度"
+                  InlineTextBox "表，不以"
+                  InlineTextBox "机制叙事"
+                  InlineTextBox "替代疗效"
+                  InlineTextBox "证据。"
+              uid=5_547 listitem level="1"
+                uid=5_548 ListMarker "•"
+                  none
+                uid=5_549 strong
+                  uid=5_550 StaticText "术语与依赖"
+                    InlineTextBox "术语与依"
+                    InlineTextBox "赖"
+                uid=5_551 StaticText "：舒适安排不等于治疗；深度内容见"
+                  InlineTextBox "：舒适"
+                  InlineTextBox "安排不等"
+                  InlineTextBox "于治疗；"
+                  InlineTextBox "深度内容"
+                  InlineTextBox "见"
+                uid=5_552 link "第二十二章" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-22"
+                  uid=5_553 StaticText "第二十二章"
+                    InlineTextBox "第二十"
+                    InlineTextBox "二章"
+                uid=5_554 StaticText "。"
+                  InlineTextBox "。"
+            uid=5_555 heading "6.1 先分清：这需要医疗，还是可以缓一缓" level="2"
+              uid=5_556 StaticText "6.1 先分清：这需要医疗，还是可以缓一缓"
+                InlineTextBox "6.1 先分"
+                InlineTextBox "清：这需"
+                InlineTextBox "要医疗，"
+                InlineTextBox "还是可以"
+                InlineTextBox "缓一缓"
+            uid=5_557 paragraph
+              uid=5_558 StaticText "以下是虚构情境。陈宁连续三天午后胸口发闷，以为是久坐和赶工造成的紧张。陈宁试着做呼吸练习，第三天晚上闷感扩展到左肩，才被同事送去急诊。这个故事不是病例报告，也不证明任何练习有害；它只说明本章必须把第一个问题放在最前面：眼前这件事，属不属于需要先就医的情形。〔证2〕"
+                InlineTextBox "以下是虚构情"
+                InlineTextBox "境。陈宁连续三"
+                InlineTextBox "天午后胸口发"
+                InlineTextBox "闷，以为是久坐"
+                InlineTextBox "和赶工造成的紧"
+                InlineTextBox "张。陈宁试着做"
+                InlineTextBox "呼吸练习，第三"
+                InlineTextBox "天晚上闷感扩展"
+                InlineTextBox "到左肩，才被同"
+                InlineTextBox "事送去急诊。这"
+                InlineTextBox "个故事不是病例"
+                InlineTextBox "报告，也不证明"
+                InlineTextBox "任何练习有害；"
+                InlineTextBox "它只说明本章必"
+                InlineTextBox "须把第一个问题"
+                InlineTextBox "放在最前面：眼"
+                InlineTextBox "前这件事，属不"
+                InlineTextBox "属于需要先就医"
+                InlineTextBox "的情形。〔证2〕"
+            uid=5_559 paragraph
+              uid=5_560 strong
+                uid=5_561 StaticText "出现以下任一情况，先联系当地急救或去急诊，不要先练本章任何一项。"
+                  InlineTextBox "出现以下任一情"
+                  InlineTextBox "况，先联系当地"
+                  InlineTextBox "急救或去急诊，"
+                  InlineTextBox "不要先练本章任"
+                  InlineTextBox "何一项。"
+              uid=5_562 StaticText "中国大陆医疗急救拨120、人身危险拨110、心理援助拨12356；热线实时可用性未拨测，不替代急救。〔证3〕"
+                InlineTextBox "中国大"
+                InlineTextBox "陆医疗急救拨"
+                InlineTextBox "120、人身危险"
+                InlineTextBox "拨110、心理援"
+                InlineTextBox "助拨12356；热"
+                InlineTextBox "线实时可用性未"
+                InlineTextBox "拨测，不替代急"
+                InlineTextBox "救。〔证3〕"
+            uid=5_563 list
+              uid=5_564 listitem level="1"
+                uid=5_565 ListMarker "•"
+                  none
+                uid=5_566 StaticText "胸痛、胸闷或压迫感，尤其新出现、持续、活动时加重，或伴随出汗、恶心、向左肩／下颌／背部放射；"
+                  InlineTextBox "胸痛、胸"
+                  InlineTextBox "闷或压迫"
+                  InlineTextBox "感，尤其"
+                  InlineTextBox "新出现、"
+                  InlineTextBox "持续、活"
+                  InlineTextBox "动时加"
+                  InlineTextBox "重，或伴"
+                  InlineTextBox "随出汗、"
+                  InlineTextBox "恶心、向"
+                  InlineTextBox "左肩／下"
+                  InlineTextBox "颌／背部"
+                  InlineTextBox "放射；"
+              uid=5_567 listitem level="1"
+                uid=5_568 ListMarker "•"
+                  none
+                uid=5_569 StaticText "明显呼吸困难、说不出完整句子、口唇发紫；"
+                  InlineTextBox "明显呼吸"
+                  InlineTextBox "困难、说"
+                  InlineTextBox "不出完整"
+                  InlineTextBox "句子、口"
+                  InlineTextBox "唇发紫；"
+              uid=5_570 listitem level="1"
+                uid=5_571 ListMarker "•"
+                  none
+                uid=5_572 StaticText "昏厥、意识模糊、突然的言语或肢体障碍、面部歪斜；"
+                  InlineTextBox "昏厥、意"
+                  InlineTextBox "识模糊、"
+                  InlineTextBox "突然的言"
+                  InlineTextBox "语或肢体"
+                  InlineTextBox "障碍、面"
+                  InlineTextBox "部歪斜；"
+              uid=5_573 listitem level="1"
+                uid=5_574 ListMarker "•"
+                  none
+                uid=5_575 StaticText "突发剧烈头痛，或头部外伤后的任何异常；"
+                  InlineTextBox "突发剧烈"
+                  InlineTextBox "头痛，或"
+                  InlineTextBox "头部外伤"
+                  InlineTextBox "后的任何"
+                  InlineTextBox "异常；"
+              uid=5_576 listitem level="1"
+                uid=5_577 ListMarker "•"
+                  none
+                uid=5_578 StaticText "剧烈腹痛、呕血、黑便、无法解释的大量出血；"
+                  InlineTextBox "剧烈腹"
+                  InlineTextBox "痛、呕"
+                  InlineTextBox "血、黑"
+                  InlineTextBox "便、无法"
+                  InlineTextBox "解释的大"
+                  InlineTextBox "量出血；"
+              uid=5_579 listitem level="1"
+                uid=5_580 ListMarker "•"
+                  none
+                uid=5_581 StaticText "高热伴颈项强直、皮疹迅速扩散；"
+                  InlineTextBox "高热伴颈"
+                  InlineTextBox "项强直、"
+                  InlineTextBox "皮疹迅速"
+                  InlineTextBox "扩散；"
+              uid=5_582 listitem level="1"
+                uid=5_583 ListMarker "•"
+                  none
+                uid=5_584 StaticText "小腿单侧肿痛发热，尤其长途旅行、术后或长期卧床之后；"
+                  InlineTextBox "小腿单侧"
+                  InlineTextBox "肿痛发"
+                  InlineTextBox "热，尤其"
+                  InlineTextBox "长途旅"
+                  InlineTextBox "行、术后"
+                  InlineTextBox "或长期卧"
+                  InlineTextBox "床之后；"
+              uid=5_585 listitem level="1"
+                uid=5_586 ListMarker "•"
+                  none
+                uid=5_587 StaticText "已有明确诊断的心脏、呼吸、神经系统疾病出现与既往不同的症状。"
+                  InlineTextBox "已有明确"
+                  InlineTextBox "诊断的心"
+                  InlineTextBox "脏、呼"
+                  InlineTextBox "吸、神经"
+                  InlineTextBox "系统疾病"
+                  InlineTextBox "出现与既"
+                  InlineTextBox "往不同的"
+                  InlineTextBox "症状。"
+            uid=5_588 paragraph
+              uid=5_589 StaticText "这些不是可以靠深呼吸鉴别的情形。"
+                InlineTextBox "这些不是可以靠"
+                InlineTextBox "深呼吸鉴别的情"
+                InlineTextBox "形。"
+              uid=5_590 strong
+                uid=5_591 StaticText "练习不能排除疾病。"
+                  InlineTextBox "练习不能排"
+                  InlineTextBox "除疾病。"
+              uid=5_592 StaticText "在急症面前先做舒适安排可能延误求助。正确顺序是，先确认不属于上述情况，再谈舒适安排。〔证3〕"
+                InlineTextBox "在急症"
+                InlineTextBox "面前先做舒适安"
+                InlineTextBox "排可能延误求"
+                InlineTextBox "助。正确顺序"
+                InlineTextBox "是，先确认不属"
+                InlineTextBox "于上述情况，再"
+                InlineTextBox "谈舒适安排。"
+                InlineTextBox "〔证3〕"
+            uid=5_593 paragraph
+              uid=5_594 strong
+                uid=5_595 StaticText "另一类需要立即行动的情形与身体无关，但同样不等练习生效。"
+                  InlineTextBox "另一类需要立即"
+                  InlineTextBox "行动的情形与身"
+                  InlineTextBox "体无关，但同样"
+                  InlineTextBox "不等练习生效。"
+              uid=5_596 StaticText "如果正在考虑伤害自己、已有计划或意图，或无法确保眼下安全，立即联系急救、急诊与可信任的人陪同。心理援助与紧急救援不是同一件事：中国大陆全国统一心理援助热线为12356，它提供心理支持与危机干预，不替代120。各地实际接通情况本书未逐一拨测。〔证4〕"
+                InlineTextBox "如果正在考虑伤"
+                InlineTextBox "害自己、已有计"
+                InlineTextBox "划或意图，或无"
+                InlineTextBox "法确保眼下安"
+                InlineTextBox "全，立即联系急"
+                InlineTextBox "救、急诊与可信"
+                InlineTextBox "任的人陪同。心"
+                InlineTextBox "理援助与紧急救"
+                InlineTextBox "援不是同一件"
+                InlineTextBox "事：中国大陆全"
+                InlineTextBox "国统一心理援助"
+                InlineTextBox "热线为12356，"
+                InlineTextBox "它提供心理支持"
+                InlineTextBox "与危机干预，不"
+                InlineTextBox "替代120。各地"
+                InlineTextBox "实际接通情况本"
+                InlineTextBox "书未逐一拨测。"
+                InlineTextBox "〔证4〕"
+            uid=5_597 paragraph
+              uid=5_598 strong
+                uid=5_599 StaticText "本章适用于什么。"
+                  InlineTextBox "本章适用于什"
+                  InlineTextBox "么。"
+              uid=5_600 StaticText "已经排除上述急症，或已由医疗人员评估过、确认可以在日常自行处理的不适：久坐之后的僵、紧张时的肩颈酸、赶工后的心跳偏快、说不清的疲惫与烦躁。这些情形下，本章提供的是让自己舒服一点的选项，不是治疗，也不保证见效。〔证1〕"
+                InlineTextBox "已经排除上"
+                InlineTextBox "述急症，或已由"
+                InlineTextBox "医疗人员评估"
+                InlineTextBox "过、确认可以在"
+                InlineTextBox "日常自行处理的"
+                InlineTextBox "不适：久坐之后"
+                InlineTextBox "的僵、紧张时的"
+                InlineTextBox "肩颈酸、赶工后"
+                InlineTextBox "的心跳偏快、说"
+                InlineTextBox "不清的疲惫与烦"
+                InlineTextBox "躁。这些情形"
+                InlineTextBox "下，本章提供的"
+                InlineTextBox "是让自己舒服一"
+                InlineTextBox "点的选项，不是"
+                InlineTextBox "治疗，也不保证"
+                InlineTextBox "见效。〔证1〕"
+            uid=5_601 paragraph
+              uid=5_602 strong
+                uid=5_603 StaticText "正在驾驶或操作危险设备时"
+                  InlineTextBox "正在驾驶或操作"
+                  InlineTextBox "危险设备时"
+              uid=5_604 StaticText "，先安全停下或交接，不要边操作边闭眼、计数或做注意力练习。〔证3〕"
+                InlineTextBox "，先"
+                InlineTextBox "安全停下或交"
+                InlineTextBox "接，不要边操作"
+                InlineTextBox "边闭眼、计数或"
+                InlineTextBox "做注意力练习。"
+                InlineTextBox "〔证3〕"
+            uid=5_605 heading "6.2 不必逐项做完" level="2"
+              uid=5_606 StaticText "6.2 不必逐项做完"
+                InlineTextBox "6.2 不必逐"
+                InlineTextBox "项做完"
+            uid=5_607 paragraph
+              uid=5_608 StaticText "本章列六项，不是六个步骤。Sonus建议只挑眼下最省力的一项，做一点就可以重新判断；没有效果可以换、可以停，也可以什么都不做。这些安排没有经过独立的疗效验证，做不出效果不说明你不认真，也不说明你的身体有问题。〔证5〕"
+                InlineTextBox "本章列六项，不"
+                InlineTextBox "是六个步骤。"
+                InlineTextBox "Sonus建议只挑"
+                InlineTextBox "眼下最省力的一"
+                InlineTextBox "项，做一点就可"
+                InlineTextBox "以重新判断；没"
+                InlineTextBox "有效果可以换、"
+                InlineTextBox "可以停，也可以"
+                InlineTextBox "什么都不做。这"
+                InlineTextBox "些安排没有经过"
+                InlineTextBox "独立的疗效验"
+                InlineTextBox "证，做不出效果"
+                InlineTextBox "不说明你不认"
+                InlineTextBox "真，也不说明你"
+                InlineTextBox "的身体有问题。"
+                InlineTextBox "〔证5〕"
+            uid=5_609 paragraph
+              uid=5_610 StaticText "如果一项都做不到，那也是可以接受的结果。身体难受时，最有用的动作有时是联系一个人、改变一个姿势、或者去就医，而不是完成一份练习清单。"
+                InlineTextBox "如果一项都做不"
+                InlineTextBox "到，那也是可以"
+                InlineTextBox "接受的结果。身"
+                InlineTextBox "体难受时，最有"
+                InlineTextBox "用的动作有时是"
+                InlineTextBox "联系一个人、改"
+                InlineTextBox "变一个姿势、或"
+                InlineTextBox "者去就医，而不"
+                InlineTextBox "是完成一份练习"
+                InlineTextBox "清单。"
+            uid=5_611 paragraph
+              uid=5_612 strong
+                uid=5_613 StaticText "表6-1 任务适配决策树"
+                  InlineTextBox "表6-1 任务适配"
+                  InlineTextBox "决策树"
+            uid=5_614 paragraph
+              uid=5_615 StaticText "读法：先确认安全，再选最省力的一项；任何一项都可改为外部支持或直接求助。"
+                InlineTextBox "读法：先确认安"
+                InlineTextBox "全，再选最省力"
+                InlineTextBox "的一项；任何一"
+                InlineTextBox "项都可改为外部"
+                InlineTextBox "支持或直接求"
+                InlineTextBox "助。"
+            uid=5_616 paragraph
+              uid=5_617 strong
+                uid=5_618 StaticText "表 6.2 不必逐项做完"
+                  InlineTextBox "表 6.2 不必逐项"
+                  InlineTextBox "做完"
+            uid=5_619 paragraph
+              uid=5_620 StaticText "读法：先看安全与停止条件，再选最接近的一行；不必读完或全部采用。"
+                InlineTextBox "读法：先看安全"
+                InlineTextBox "与停止条件，再"
+                InlineTextBox "选最接近的一"
+                InlineTextBox "行；不必读完或"
+                InlineTextBox "全部采用。"
+            uid=5_621 region "可横向滚动表格：身体之书第6章表格1" focusable
+              uid=5_622 table
+                uid=5_623 rowgroup
+                  uid=5_624 row
+                    uid=5_625 columnheader "如果"
+                      uid=5_626 StaticText "如果"
+                        InlineTextBox "如果"
+                    uid=5_627 columnheader "下一步"
+                      uid=5_628 StaticText "下一步"
+                        InlineTextBox "下一步"
+                    uid=5_629 columnheader "停止或转介"
+                      uid=5_630 StaticText "停止或转介"
+                        InlineTextBox "停止或转介"
+                uid=5_631 none
+                  uid=5_632 row
+                    uid=5_633 cell "有急症、自伤意图或人身危险"
+                      uid=5_634 StaticText "有急症、自伤意图或人身危险"
+                        InlineTextBox "有急症、自伤意图或"
+                        InlineTextBox "人身危险"
+                    uid=5_635 cell "不练习，立即求助"
+                      uid=5_636 StaticText "不练习，立即求助"
+                        InlineTextBox "不练习，立即求助"
+                    uid=5_637 cell "120／110／12356按用途使用"
+                      uid=5_638 StaticText "120／110／12356按用途使用"
+                        InlineTextBox "120／110／12356按"
+                        InlineTextBox "用途使用"
+                  uid=5_639 row
+                    uid=5_640 cell "控制呼吸或注意体内使不适加重"
+                      uid=5_641 StaticText "控制呼吸或注意体内使不适加重"
+                        InlineTextBox "控制呼吸或注意体内"
+                        InlineTextBox "使不适加重"
+                    uid=5_642 cell "停止，转向外部注意或支持"
+                      uid=5_643 StaticText "停止，转向外部注意或支持"
+                        InlineTextBox "停止，转向外部注意"
+                        InlineTextBox "或支持"
+                    uid=5_644 cell "反复出现预约评估"
+                      uid=5_645 StaticText "反复出现预约评估"
+                        InlineTextBox "反复出现预约评估"
+                  uid=5_646 row
+                    uid=5_647 cell "行动、感官或触碰受限"
+                      uid=5_648 StaticText "行动、感官或触碰受限"
+                        InlineTextBox "行动、感官或触碰受"
+                        InlineTextBox "限"
+                    uid=5_649 cell "选支撑、环境调整或他人协助"
+                      uid=5_650 StaticText "选支撑、环境调整或他人协助"
+                        InlineTextBox "选支撑、环境调整或"
+                        InlineTextBox "他人协助"
+                    uid=5_651 cell "不要求完成动作"
+                      uid=5_652 StaticText "不要求完成动作"
+                        InlineTextBox "不要求完成动作"
+                  uid=5_653 row
+                    uid=5_654 cell "安全且愿意尝试"
+                      uid=5_655 StaticText "安全且愿意尝试"
+                        InlineTextBox "安全且愿意尝试"
+                    uid=5_656 cell "从6.3—6.8选一项"
+                      uid=5_657 StaticText "从6.3—6.8选一项"
+                        InlineTextBox "从6.3—6.8选一项"
+                    uid=5_658 cell "无帮助可结束"
+                      uid=5_659 StaticText "无帮助可结束"
+                        InlineTextBox "无帮助可结束"
+            uid=5_660 paragraph
+              uid=5_661 strong
+                uid=5_662 StaticText "窄屏单列版"
+                  InlineTextBox "窄屏单列版"
+              uid=5_663 StaticText "：先看安全→有风险就求助；无风险再选动作→加重就停；不能做动作就改环境或求助。"
+                InlineTextBox "：先"
+                InlineTextBox "看安全→有风险"
+                InlineTextBox "就求助；无风险"
+                InlineTextBox "再选动作→加重"
+                InlineTextBox "就停；不能做动"
+                InlineTextBox "作就改环境或求"
+                InlineTextBox "助。"
+            uid=5_664 heading "6.3 选择一：让呼吸保持舒适，而不是变深" level="2"
+              uid=5_665 StaticText "6.3 选择一：让呼吸保持舒适，而不是变深"
+                InlineTextBox "6.3 选择"
+                InlineTextBox "一：让呼"
+                InlineTextBox "吸保持舒"
+                InlineTextBox "适，而不"
+                InlineTextBox "是变深"
+            uid=5_666 paragraph
+              uid=5_667 StaticText "先找一个有支撑的姿势，坐着靠着或躺着都可以。让空气自然进出，只在不费力时稍微放缓；可以睁眼，不需要数拍，不屏息，不连续补吸把肺灌满，也不强迫呼到排空。NHS面向公众的呼吸练习说明强调舒适与不强迫，本书沿用这一边界。〔证6〕"
+                InlineTextBox "先找一个有支撑"
+                InlineTextBox "的姿势，坐着靠"
+                InlineTextBox "着或躺着都可"
+                InlineTextBox "以。让空气自然"
+                InlineTextBox "进出，只在不费"
+                InlineTextBox "力时稍微放缓；"
+                InlineTextBox "可以睁眼，不需"
+                InlineTextBox "要数拍，不屏"
+                InlineTextBox "息，不连续补吸"
+                InlineTextBox "把肺灌满，也不"
+                InlineTextBox "强迫呼到排空。"
+                InlineTextBox "NHS面向公众的"
+                InlineTextBox "呼吸练习说明强"
+                InlineTextBox "调舒适与不强"
+                InlineTextBox "迫，本书沿用这"
+                InlineTextBox "一边界。〔证6〕"
+            uid=5_668 paragraph
+              uid=5_669 StaticText "本章不采用「延长呼气激活迷走神经刹车」这类说法。多层迷走神经理论把呼吸性窦性心律不齐当作迷走张力的指标，并据此推导情绪状态；Grossman在同行评议综述中论证其各项前提或不能成立或极不可信，并指出把该指标等同于迷走张力属概念上的范畴错误。这一理论另有辩护方回应，学术争议未决。因此本书只保留「舒适、不强迫」的行为描述，不保留机制解释，也不据此规定任何呼吸比例。〔证7〕"
+                InlineTextBox "本章不采用「延"
+                InlineTextBox "长呼气激活迷走"
+                InlineTextBox "神经刹车」这类"
+                InlineTextBox "说法。多层迷走"
+                InlineTextBox "神经理论把呼吸"
+                InlineTextBox "性窦性心律不齐"
+                InlineTextBox "当作迷走张力的"
+                InlineTextBox "指标，并据此推"
+                InlineTextBox "导情绪状态；"
+                InlineTextBox "Grossman在同"
+                InlineTextBox "行评议综述中论"
+                InlineTextBox "证其各项前提或"
+                InlineTextBox "不能成立或极不"
+                InlineTextBox "可信，并指出把"
+                InlineTextBox "该指标等同于迷"
+                InlineTextBox "走张力属概念上"
+                InlineTextBox "的范畴错误。这"
+                InlineTextBox "一理论另有辩护"
+                InlineTextBox "方回应，学术争"
+                InlineTextBox "议未决。因此本"
+                InlineTextBox "书只保留「舒"
+                InlineTextBox "适、不强迫」的"
+                InlineTextBox "行为描述，不保"
+                InlineTextBox "留机制解释，也"
+                InlineTextBox "不据此规定任何"
+                InlineTextBox "呼吸比例。〔证"
+                InlineTextBox "7〕"
+            uid=5_670 paragraph
+              uid=5_671 StaticText "已有心肺疾病、孕期或其他健康状况的人，若医疗团队给过呼吸方面的指导，以医疗团队为准。本章不为任何特殊人群另开方案。〔证6〕"
+                InlineTextBox "已有心肺疾病、"
+                InlineTextBox "孕期或其他健康"
+                InlineTextBox "状况的人，若医"
+                InlineTextBox "疗团队给过呼吸"
+                InlineTextBox "方面的指导，以"
+                InlineTextBox "医疗团队为准。"
+                InlineTextBox "本章不为任何特"
+                InlineTextBox "殊人群另开方"
+                InlineTextBox "案。〔证6〕"
+            uid=5_672 paragraph
+              uid=5_673 strong
+                uid=5_674 StaticText "何时停、怎样换："
+                  InlineTextBox "何时停、怎样"
+                  InlineTextBox "换："
+              uid=5_675 StaticText "出现头晕、气短、胸闷加重、手脚发麻或恐慌加剧，立即停止刻意控制呼吸，回到自然呼吸；可以改为看眼前一个物件，或请人陪伴。症状新发、严重或不缓解，回到6.1的清单，不靠加大练习量检验是不是紧张。没有变轻松，也可以就此结束。〔证3〕〔证5〕"
+                InlineTextBox "出现头晕、"
+                InlineTextBox "气短、胸闷加"
+                InlineTextBox "重、手脚发麻或"
+                InlineTextBox "恐慌加剧，立即"
+                InlineTextBox "停止刻意控制呼"
+                InlineTextBox "吸，回到自然呼"
+                InlineTextBox "吸；可以改为看"
+                InlineTextBox "眼前一个物件，"
+                InlineTextBox "或请人陪伴。症"
+                InlineTextBox "状新发、严重或"
+                InlineTextBox "不缓解，回到6.1"
+                InlineTextBox "的清单，不靠加"
+                InlineTextBox "大练习量检验是"
+                InlineTextBox "不是紧张。没有"
+                InlineTextBox "变轻松，也可以"
+                InlineTextBox "就此结束。〔证"
+                InlineTextBox "3〕〔证5〕"
+            uid=5_676 heading "6.4 选择二：把注意力放一会儿，位置由你决定" level="2"
+              uid=5_677 StaticText "6.4 选择二：把注意力放一会儿，位置由你决定"
+                InlineTextBox "6.4 选择"
+                InlineTextBox "二：把注"
+                InlineTextBox "意力放一"
+                InlineTextBox "会儿，位"
+                InlineTextBox "置由你决"
+                InlineTextBox "定"
+            uid=5_678 paragraph
+              uid=5_679 StaticText "可以从脚开始，慢慢把注意力移到小腿、膝、大腿、骨盆、腹、胸、肩、臂、颈、头皮，每到一处只是感受当下有什么，不评判、不试图改变，停留片刻再移动。这是正念减压课程中常见的身体扫描形式；此处描述的是课程构成，不是疗效结论。〔证8〕"
+                InlineTextBox "可以从脚开始，"
+                InlineTextBox "慢慢把注意力移"
+                InlineTextBox "到小腿、膝、大"
+                InlineTextBox "腿、骨盆、腹、"
+                InlineTextBox "胸、肩、臂、"
+                InlineTextBox "颈、头皮，每到"
+                InlineTextBox "一处只是感受当"
+                InlineTextBox "下有什么，不评"
+                InlineTextBox "判、不试图改"
+                InlineTextBox "变，停留片刻再"
+                InlineTextBox "移动。这是正念"
+                InlineTextBox "减压课程中常见"
+                InlineTextBox "的身体扫描形"
+                InlineTextBox "式；此处描述的"
+                InlineTextBox "是课程构成，不"
+                InlineTextBox "是疗效结论。"
+                InlineTextBox "〔证8〕"
+            uid=5_680 paragraph
+              uid=5_681 StaticText "也可以反过来做：如果关注体内让你更难受，就把注意力放到身体之外——看一件物品的颜色，听一段不刺耳的声音，感受椅背或脚底的支撑。挑一种你能用、也愿意用的方式即可，不必找齐五样物件，不必凑足五感。这是Sonus提供的观察选项，未验证疗效，不声称能治疗惊恐或解离。〔证5〕"
+                InlineTextBox "也可以反过来"
+                InlineTextBox "做：如果关注体"
+                InlineTextBox "内让你更难受，"
+                InlineTextBox "就把注意力放到"
+                InlineTextBox "身体之外——看"
+                InlineTextBox "一件物品的颜"
+                InlineTextBox "色，听一段不刺"
+                InlineTextBox "耳的声音，感受"
+                InlineTextBox "椅背或脚底的支"
+                InlineTextBox "撑。挑一种你能"
+                InlineTextBox "用、也愿意用的"
+                InlineTextBox "方式即可，不必"
+                InlineTextBox "找齐五样物件，"
+                InlineTextBox "不必凑足五感。"
+                InlineTextBox "这是Sonus提供"
+                InlineTextBox "的观察选项，未"
+                InlineTextBox "验证疗效，不声"
+                InlineTextBox "称能治疗惊恐或"
+                InlineTextBox "解离。〔证5〕"
+            uid=5_682 paragraph
+              uid=5_683 strong
+                uid=5_684 StaticText "何时停、怎样换："
+                  InlineTextBox "何时停、怎样"
+                  InlineTextBox "换："
+              uid=5_685 StaticText "某个部位一被注意就更痛、更麻或更恐慌，跳过它，不必强行「接纳」。整个过程中若出现不真实感、恐惧或创伤回忆加重，立即停下，转向熟悉的人或更安静的环境。有创伤史的人尤其需要这个出口：身体扫描可能引出难以承受的感受，这不是练习做得不对。反复出现或影响生活时寻求专业支持。〔证9〕"
+                InlineTextBox "某个部位一"
+                InlineTextBox "被注意就更痛、"
+                InlineTextBox "更麻或更恐慌，"
+                InlineTextBox "跳过它，不必强"
+                InlineTextBox "行「接纳」。整"
+                InlineTextBox "个过程中若出现"
+                InlineTextBox "不真实感、恐惧"
+                InlineTextBox "或创伤回忆加"
+                InlineTextBox "重，立即停下，"
+                InlineTextBox "转向熟悉的人或"
+                InlineTextBox "更安静的环境。"
+                InlineTextBox "有创伤史的人尤"
+                InlineTextBox "其需要这个出"
+                InlineTextBox "口：身体扫描可"
+                InlineTextBox "能引出难以承受"
+                InlineTextBox "的感受，这不是"
+                InlineTextBox "练习做得不对。"
+                InlineTextBox "反复出现或影响"
+                InlineTextBox "生活时寻求专业"
+                InlineTextBox "支持。〔证9〕"
+            uid=5_686 paragraph
+              uid=5_687 StaticText "身体扫描常被描述为「创伤取向身体疗法的第一步」。本书不采用这个排序：该排序出自某一疗法流派的著作，本轮未取得该疗法的系统评价，其有效性状态未核实。本章把它保留为一种可选的注意安排，不作为任何治疗路径的入口。〔证10〕"
+                InlineTextBox "身体扫描常被描"
+                InlineTextBox "述为「创伤取向"
+                InlineTextBox "身体疗法的第一"
+                InlineTextBox "步」。本书不采"
+                InlineTextBox "用这个排序：该"
+                InlineTextBox "排序出自某一疗"
+                InlineTextBox "法流派的著作，"
+                InlineTextBox "本轮未取得该疗"
+                InlineTextBox "法的系统评价，"
+                InlineTextBox "其有效性状态未"
+                InlineTextBox "核实。本章把它"
+                InlineTextBox "保留为一种可选"
+                InlineTextBox "的注意安排，不"
+                InlineTextBox "作为任何治疗路"
+                InlineTextBox "径的入口。〔证"
+                InlineTextBox "10〕"
+            uid=5_688 heading "6.5 选择三：换一个姿势，温和活动" level="2"
+              uid=5_689 StaticText "6.5 选择三：换一个姿势，温和活动"
+                InlineTextBox "6.5 选择"
+                InlineTextBox "三：换一"
+                InlineTextBox "个姿势，"
+                InlineTextBox "温和活动"
+            uid=5_690 paragraph
+              uid=5_691 StaticText "身体愿意动、环境也允许时，可以在平地慢走几步，或坐着轻轻调整脚和手的位置。久坐的人可以短暂离开座位；已经做了一天体力劳动的人，也许更需要坐下。本章不规定步数、速度或最低时长。〔证11〕"
+                InlineTextBox "身体愿意动、环"
+                InlineTextBox "境也允许时，可"
+                InlineTextBox "以在平地慢走几"
+                InlineTextBox "步，或坐着轻轻"
+                InlineTextBox "调整脚和手的位"
+                InlineTextBox "置。久坐的人可"
+                InlineTextBox "以短暂离开座"
+                InlineTextBox "位；已经做了一"
+                InlineTextBox "天体力劳动的"
+                InlineTextBox "人，也许更需要"
+                InlineTextBox "坐下。本章不规"
+                InlineTextBox "定步数、速度或"
+                InlineTextBox "最低时长。〔证"
+                InlineTextBox "11〕"
+            uid=5_692 paragraph
+              uid=5_693 strong
+                uid=5_694 StaticText "不能走动或不想走动时，有这些替代："
+                  InlineTextBox "不能走动或不想"
+                  InlineTextBox "走动时，有这些"
+                  InlineTextBox "替代："
+              uid=5_695 StaticText "调整靠垫或腰后的支撑；把常用的东西移到顺手的位置；只活动手指、脚踝或下颌；改变坐姿的受力点；如果只是需要停下来，那就停下来——休息本身就是可选项，不是逃避。"
+                InlineTextBox "调整靠垫"
+                InlineTextBox "或腰后的支撑；"
+                InlineTextBox "把常用的东西移"
+                InlineTextBox "到顺手的位置；"
+                InlineTextBox "只活动手指、脚"
+                InlineTextBox "踝或下颌；改变"
+                InlineTextBox "坐姿的受力点；"
+                InlineTextBox "如果只是需要停"
+                InlineTextBox "下来，那就停下"
+                InlineTextBox "来——休息本身"
+                InlineTextBox "就是可选项，不"
+                InlineTextBox "是逃避。"
+            uid=5_696 paragraph
+              uid=5_697 StaticText "关于活动量，WHO的身体活动指南给出的是一般健康建议：成人每周150至300分钟中等强度有氧活动，另有至少两天力量活动，少量活动优于没有，疾病与残障情况须按能力调整。这是群体层面的推荐，不是「此刻难受就去走五分钟」的处方，也不保证某次散步能缓解任何症状。〔证11〕"
+                InlineTextBox "关于活动量，"
+                InlineTextBox "WHO的身体活"
+                InlineTextBox "动指南给出的是"
+                InlineTextBox "一般健康建议："
+                InlineTextBox "成人每周150至"
+                InlineTextBox "300分钟中等强"
+                InlineTextBox "度有氧活动，另"
+                InlineTextBox "有至少两天力量"
+                InlineTextBox "活动，少量活动"
+                InlineTextBox "优于没有，疾病"
+                InlineTextBox "与残障情况须按"
+                InlineTextBox "能力调整。这是"
+                InlineTextBox "群体层面的推"
+                InlineTextBox "荐，不是「此刻"
+                InlineTextBox "难受就去走五分"
+                InlineTextBox "钟」的处方，也"
+                InlineTextBox "不保证某次散步"
+                InlineTextBox "能缓解任何症"
+                InlineTextBox "状。〔证11〕"
+            uid=5_698 paragraph
+              uid=5_699 StaticText "「须按能力调整」背后有一层条文：《残疾人保障法》第五十二条要求逐步完善无障碍设施、推进信息交流无障碍，第五十五条要求公共服务机构和公共场所提供语音、文字提示、手语、盲文等信息交流服务；《无障碍环境建设法》第二条把通行、获取与交流信息、获得社会服务的便利列为国家应当提供的措施。"
+                InlineTextBox "「须按能力调"
+                InlineTextBox "整」背后有一层"
+                InlineTextBox "条文：《残疾人"
+                InlineTextBox "保障法》第五十"
+                InlineTextBox "二条要求逐步完"
+                InlineTextBox "善无障碍设施、"
+                InlineTextBox "推进信息交流无"
+                InlineTextBox "障碍，第五十五"
+                InlineTextBox "条要求公共服务"
+                InlineTextBox "机构和公共场所"
+                InlineTextBox "提供语音、文字"
+                InlineTextBox "提示、手语、盲"
+                InlineTextBox "文等信息交流服"
+                InlineTextBox "务；《无障碍环"
+                InlineTextBox "境建设法》第二"
+                InlineTextBox "条把通行、获取"
+                InlineTextBox "与交流信息、获"
+                InlineTextBox "得社会服务的便"
+                InlineTextBox "利列为国家应当"
+                InlineTextBox "提供的措施。"
+              uid=5_700 link "S38" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_SCIENCE.md#s38"
+                uid=5_701 StaticText "S38"
+                  InlineTextBox "S38"
+              uid=5_702 StaticText "、"
+                InlineTextBox "、"
+              uid=5_703 link "S35" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_SCIENCE.md#s35"
+                uid=5_704 StaticText "S35"
+                  InlineTextBox "S35"
+              uid=5_705 StaticText "走不动、够不到、拿不到信息，是条件问题，不是品行问题；是否合规由有权机关认定，本书不提供法律意见，也不替任何场所给出改造方案。〔证12〕"
+                InlineTextBox "走不"
+                InlineTextBox "动、够不到、拿"
+                InlineTextBox "不到信息，是条"
+                InlineTextBox "件问题，不是品"
+                InlineTextBox "行问题；是否合"
+                InlineTextBox "规由有权机关认"
+                InlineTextBox "定，本书不提供"
+                InlineTextBox "法律意见，也不"
+                InlineTextBox "替任何场所给出"
+                InlineTextBox "改造方案。〔证"
+                InlineTextBox "12〕"
+            uid=5_706 paragraph
+              uid=5_707 strong
+                uid=5_708 StaticText "何时停、怎样换："
+                  InlineTextBox "何时停、怎样"
+                  InlineTextBox "换："
+              uid=5_709 StaticText "出现疼痛、眩晕、异常气短或胸部不适，立即停止，坐稳或取得支撑；严重或新发的急性症状回到6.1。已有肌肉骨骼损伤、慢性疼痛或活动限制的人，动作幅度与强度交由相应医疗人员评估，不自行加量。动过之后仍然难受，不必升级强度。〔证3〕"
+                InlineTextBox "出现疼痛、"
+                InlineTextBox "眩晕、异常气短"
+                InlineTextBox "或胸部不适，立"
+                InlineTextBox "即停止，坐稳或"
+                InlineTextBox "取得支撑；严重"
+                InlineTextBox "或新发的急性症"
+                InlineTextBox "状回到6.1。已有"
+                InlineTextBox "肌肉骨骼损伤、"
+                InlineTextBox "慢性疼痛或活动"
+                InlineTextBox "限制的人，动作"
+                InlineTextBox "幅度与强度交由"
+                InlineTextBox "相应医疗人员评"
+                InlineTextBox "估，不自行加"
+                InlineTextBox "量。动过之后仍"
+                InlineTextBox "然难受，不必升"
+                InlineTextBox "级强度。〔证3〕"
+            uid=5_710 heading "6.6 选择四：温度与接触，可以完全拒绝" level="2"
+              uid=5_711 StaticText "6.6 选择四：温度与接触，可以完全拒绝"
+                InlineTextBox "6.6 选择"
+                InlineTextBox "四：温度"
+                InlineTextBox "与接触，"
+                InlineTextBox "可以完全"
+                InlineTextBox "拒绝"
+            uid=5_712 paragraph
+              uid=5_713 StaticText "喝一口温水，双手捧着杯子感受温度；洗一个热水澡；盖一条毯子或抱一个热水袋。这些是日常舒适安排，不是治疗。本章不主张「温度直接改善情绪」——这一说法没有可核验的一手研究支持。可以诚实地说：对一些人来说，温暖让人舒服；这就够了，不需要给它一个机制。〔证13〕"
+                InlineTextBox "喝一口温水，双"
+                InlineTextBox "手捧着杯子感受"
+                InlineTextBox "温度；洗一个热"
+                InlineTextBox "水澡；盖一条毯"
+                InlineTextBox "子或抱一个热水"
+                InlineTextBox "袋。这些是日常"
+                InlineTextBox "舒适安排，不是"
+                InlineTextBox "治疗。本章不主"
+                InlineTextBox "张「温度直接改"
+                InlineTextBox "善情绪」——这"
+                InlineTextBox "一说法没有可核"
+                InlineTextBox "验的一手研究支"
+                InlineTextBox "持。可以诚实地"
+                InlineTextBox "说：对一些人来"
+                InlineTextBox "说，温暖让人舒"
+                InlineTextBox "服；这就够了，"
+                InlineTextBox "不需要给它一个"
+                InlineTextBox "机制。〔证13〕"
+            uid=5_714 paragraph
+              uid=5_715 strong
+                uid=5_716 StaticText "安全边界："
+                  InlineTextBox "安全边界："
+              uid=5_717 StaticText "感觉减退、糖尿病周围神经病变、脊髓损伤、认知障碍或服用影响体温调节药物的人，使用热水袋、暖宝宝或热水澡时须格外小心烫伤，水温先由他人或工具确认；无法确认时不用。婴幼儿与高龄者的温度调节能力不同，本章不给统一温度建议。〔证13〕"
+                InlineTextBox "感觉"
+                InlineTextBox "减退、糖尿病周"
+                InlineTextBox "围神经病变、脊"
+                InlineTextBox "髓损伤、认知障"
+                InlineTextBox "碍或服用影响体"
+                InlineTextBox "温调节药物的"
+                InlineTextBox "人，使用热水"
+                InlineTextBox "袋、暖宝宝或热"
+                InlineTextBox "水澡时须格外小"
+                InlineTextBox "心烫伤，水温先"
+                InlineTextBox "由他人或工具确"
+                InlineTextBox "认；无法确认时"
+                InlineTextBox "不用。婴幼儿与"
+                InlineTextBox "高龄者的温度调"
+                InlineTextBox "节能力不同，本"
+                InlineTextBox "章不给统一温度"
+                InlineTextBox "建议。〔证13〕"
+            uid=5_718 paragraph
+              uid=5_719 StaticText "关于自我触碰：如果对你舒服，可以把手轻放在上臂，或握住一块柔软的布；不喜欢就完全略过。你不欠任何练习一个拥抱，也不必接受他人的触碰来表示信任。"
+                InlineTextBox "关于自我触碰："
+                InlineTextBox "如果对你舒服，"
+                InlineTextBox "可以把手轻放在"
+                InlineTextBox "上臂，或握住一"
+                InlineTextBox "块柔软的布；不"
+                InlineTextBox "喜欢就完全略"
+                InlineTextBox "过。你不欠任何"
+                InlineTextBox "练习一个拥抱，"
+                InlineTextBox "也不必接受他人"
+                InlineTextBox "的触碰来表示信"
+                InlineTextBox "任。"
+            uid=5_720 paragraph
+              uid=5_721 StaticText "本章不承诺触碰必然释放催产素、发送安全信号或带来平静。催产素被称为「爱的激素」，但该领域的综述明确指出围绕催产素与爱都存在许多迷思与知识缺口，抗体类检测只能提供激素水平的快照，受分子结合与试剂交叉反应影响。更重要的是，现有材料并不支持「某种接触必然提升催产素并改善状态」这样的因果与剂量表述。〔证14〕"
+                InlineTextBox "本章不承诺触碰"
+                InlineTextBox "必然释放催产"
+                InlineTextBox "素、发送安全信"
+                InlineTextBox "号或带来平静。"
+                InlineTextBox "催产素被称为"
+                InlineTextBox "「爱的激素」，"
+                InlineTextBox "但该领域的综述"
+                InlineTextBox "明确指出围绕催"
+                InlineTextBox "产素与爱都存在"
+                InlineTextBox "许多迷思与知识"
+                InlineTextBox "缺口，抗体类检"
+                InlineTextBox "测只能提供激素"
+                InlineTextBox "水平的快照，受"
+                InlineTextBox "分子结合与试剂"
+                InlineTextBox "交叉反应影响。"
+                InlineTextBox "更重要的是，现"
+                InlineTextBox "有材料并不支持"
+                InlineTextBox "「某种接触必然"
+                InlineTextBox "提升催产素并改"
+                InlineTextBox "善状态」这样的"
+                InlineTextBox "因果与剂量表"
+                InlineTextBox "述。〔证14〕"
+            uid=5_722 paragraph
+              uid=5_723 strong
+                uid=5_724 StaticText "何时停、怎样换："
+                  InlineTextBox "何时停、怎样"
+                  InlineTextBox "换："
+              uid=5_725 StaticText "疼痛、拉扯感、恐惧或厌恶出现时就撤掉动作，不硬练、不强拉。触碰引出难受的感受时，改用物品支撑（椅背、靠垫、毯子的重量），或什么也不做。旧伤、持续疼痛或活动限制交由医疗人员评估。〔证13〕"
+                InlineTextBox "疼痛、拉扯"
+                InlineTextBox "感、恐惧或厌恶"
+                InlineTextBox "出现时就撤掉动"
+                InlineTextBox "作，不硬练、不"
+                InlineTextBox "强拉。触碰引出"
+                InlineTextBox "难受的感受时，"
+                InlineTextBox "改用物品支撑"
+                InlineTextBox "（椅背、靠垫、"
+                InlineTextBox "毯子的重量），"
+                InlineTextBox "或什么也不做。"
+                InlineTextBox "旧伤、持续疼痛"
+                InlineTextBox "或活动限制交由"
+                InlineTextBox "医疗人员评估。"
+                InlineTextBox "〔证13〕"
+            uid=5_726 heading "6.7 选择五：给身体的感受一个描述" level="2"
+              uid=5_727 StaticText "6.7 选择五：给身体的感受一个描述"
+                InlineTextBox "6.7 选择"
+                InlineTextBox "五：给身"
+                InlineTextBox "体的感受"
+                InlineTextBox "一个描述"
+            uid=5_728 paragraph
+              uid=5_729 StaticText "可以说：「我的肩很紧，呼吸偏浅。」只说「不舒服」「很乱」也可以，不必寻找唯一准确的词，也不必判断这个感受「对不对」。"
+                InlineTextBox "可以说：「我的"
+                InlineTextBox "肩很紧，呼吸偏"
+                InlineTextBox "浅。」只说「不"
+                InlineTextBox "舒服」「很乱」"
+                InlineTextBox "也可以，不必寻"
+                InlineTextBox "找唯一准确的"
+                InlineTextBox "词，也不必判断"
+                InlineTextBox "这个感受「对不"
+                InlineTextBox "对」。"
+            uid=5_730 paragraph
+              uid=5_731 StaticText "把感受说出来或写下来是一种描述，不是裁决。「我觉得喘不上气」不等于「我的肺有问题」，也不等于「我在夸大」。已有研究在特定图片任务中观察到情绪命名与相关脑活动差异；这为研究命名提供了线索，但不能保证现实不适中一说出来就缓解，更不能用脑影像替你判定真正的感受。〔证15〕"
+                InlineTextBox "把感受说出来或"
+                InlineTextBox "写下来是一种描"
+                InlineTextBox "述，不是裁决。"
+                InlineTextBox "「我觉得喘不上"
+                InlineTextBox "气」不等于「我"
+                InlineTextBox "的肺有问题」，"
+                InlineTextBox "也不等于「我在"
+                InlineTextBox "夸大」。已有研"
+                InlineTextBox "究在特定图片任"
+                InlineTextBox "务中观察到情绪"
+                InlineTextBox "命名与相关脑活"
+                InlineTextBox "动差异；这为研"
+                InlineTextBox "究命名提供了线"
+                InlineTextBox "索，但不能保证"
+                InlineTextBox "现实不适中一说"
+                InlineTextBox "出来就缓解，更"
+                InlineTextBox "不能用脑影像替"
+                InlineTextBox "你判定真正的感"
+                InlineTextBox "受。〔证15〕"
+            uid=5_732 paragraph
+              uid=5_733 StaticText "有余力时，可以再加一句需要：「我需要先坐一会儿」，或「我需要明天去看一下」。第二句常常比第一句更有用——它把描述连向行动。不用向不可信任的人公开感受，写在私密处或不写都可以。"
+                InlineTextBox "有余力时，可以"
+                InlineTextBox "再加一句需要："
+                InlineTextBox "「我需要先坐一"
+                InlineTextBox "会儿」，或「我"
+                InlineTextBox "需要明天去看一"
+                InlineTextBox "下」。第二句常"
+                InlineTextBox "常比第一句更有"
+                InlineTextBox "用——它把描述"
+                InlineTextBox "连向行动。不用"
+                InlineTextBox "向不可信任的人"
+                InlineTextBox "公开感受，写在"
+                InlineTextBox "私密处或不写都"
+                InlineTextBox "可以。"
+            uid=5_734 paragraph
+              uid=5_735 strong
+                uid=5_736 StaticText "何时停、怎样换："
+                  InlineTextBox "何时停、怎样"
+                  InlineTextBox "换："
+              uid=5_737 StaticText "找词变成反复分析、使自己更焦虑或更羞耻时，停止描述，改用事实句：「我今天下午胸口闷了两次，各持续几分钟。」这类句子可以直接带去就诊，比情绪词汇更有用。〔证15〕"
+                InlineTextBox "找词变成反"
+                InlineTextBox "复分析、使自己"
+                InlineTextBox "更焦虑或更羞耻"
+                InlineTextBox "时，停止描述，"
+                InlineTextBox "改用事实句："
+                InlineTextBox "「我今天下午胸"
+                InlineTextBox "口闷了两次，各"
+                InlineTextBox "持续几分钟。」"
+                InlineTextBox "这类句子可以直"
+                InlineTextBox "接带去就诊，比"
+                InlineTextBox "情绪词汇更有"
+                InlineTextBox "用。〔证15〕"
+            uid=5_738 heading "6.8 选择六：允许，不是一种让它消失的技术" level="2"
+              uid=5_739 StaticText "6.8 选择六：允许，不是一种让它消失的技术"
+                InlineTextBox "6.8 选择"
+                InlineTextBox "六：允"
+                InlineTextBox "许，不是"
+                InlineTextBox "一种让它"
+                InlineTextBox "消失的技"
+                InlineTextBox "术"
+            uid=5_740 paragraph
+              uid=5_741 StaticText "「允许身体不适，反而让它过去；对抗只会放大」是一个流传很广的因果表述，本章不采用它——没有可核验的来源支持。诚实的说法是：允许是一种立场选择，不是一种有保证起效的技术。有时它让人松一点，有时不适照样持续，两种结果都不说明你做得对不对。〔证16〕"
+                InlineTextBox "「允许身体不"
+                InlineTextBox "适，反而让它过"
+                InlineTextBox "去；对抗只会放"
+                InlineTextBox "大」是一个流传"
+                InlineTextBox "很广的因果表"
+                InlineTextBox "述，本章不采用"
+                InlineTextBox "它——没有可核"
+                InlineTextBox "验的来源支持。"
+                InlineTextBox "诚实的说法是："
+                InlineTextBox "允许是一种立场"
+                InlineTextBox "选择，不是一种"
+                InlineTextBox "有保证起效的技"
+                InlineTextBox "术。有时它让人"
+                InlineTextBox "松一点，有时不"
+                InlineTextBox "适照样持续，两"
+                InlineTextBox "种结果都不说明"
+                InlineTextBox "你做得对不对。"
+                InlineTextBox "〔证16〕"
+            uid=5_742 paragraph
+              uid=5_743 StaticText "可以试着对自己说：「这是身体现在的感觉。它可能在提示我需要休息、需要改变什么，或者需要去看医生。」然后做一件具体的事——坐下、喝水、请假、预约门诊——比停留在「允许」这个词上更有用。"
+                InlineTextBox "可以试着对自己"
+                InlineTextBox "说：「这是身体"
+                InlineTextBox "现在的感觉。它"
+                InlineTextBox "可能在提示我需"
+                InlineTextBox "要休息、需要改"
+                InlineTextBox "变什么，或者需"
+                InlineTextBox "要去看医生。」"
+                InlineTextBox "然后做一件具体"
+                InlineTextBox "的事——坐下、"
+                InlineTextBox "喝水、请假、预"
+                InlineTextBox "约门诊——比停"
+                InlineTextBox "留在「允许」这"
+                InlineTextBox "个词上更有用。"
+            uid=5_744 paragraph
+              uid=5_745 StaticText "不评判、不对抗、不放大，这三条是正念与接纳取向共有的态度，可以作为编写立场保留；但把它们当成必然奏效的操作步骤，超出了证据能支持的范围。〔证16〕"
+                InlineTextBox "不评判、不对"
+                InlineTextBox "抗、不放大，这"
+                InlineTextBox "三条是正念与接"
+                InlineTextBox "纳取向共有的态"
+                InlineTextBox "度，可以作为编"
+                InlineTextBox "写立场保留；但"
+                InlineTextBox "把它们当成必然"
+                InlineTextBox "奏效的操作步"
+                InlineTextBox "骤，超出了证据"
+                InlineTextBox "能支持的范围。"
+                InlineTextBox "〔证16〕"
+            uid=5_746 paragraph
+              uid=5_747 strong
+                uid=5_748 StaticText "何时结束、怎样换："
+                  InlineTextBox "何时结束、怎样"
+                  InlineTextBox "换："
+              uid=5_749 StaticText "允许不能替代就医。如果不适持续、加重、影响日常功能，或已经反复出现，需要的不是更多允许，而是一次评估。症状持续多久是评估信息，不是获得帮助的入场券。〔证4〕"
+                InlineTextBox "允许不能替"
+                InlineTextBox "代就医。如果不"
+                InlineTextBox "适持续、加重、"
+                InlineTextBox "影响日常功能，"
+                InlineTextBox "或已经反复出"
+                InlineTextBox "现，需要的不是"
+                InlineTextBox "更多允许，而是"
+                InlineTextBox "一次评估。症状"
+                InlineTextBox "持续多久是评估"
+                InlineTextBox "信息，不是获得"
+                InlineTextBox "帮助的入场券。"
+                InlineTextBox "〔证4〕"
+            uid=5_750 heading "6.9 本章不处理的事" level="2"
+              uid=5_751 StaticText "6.9 本章不处理的事"
+                InlineTextBox "6.9 本章不"
+                InlineTextBox "处理的事"
+            uid=5_752 paragraph
+              uid=5_753 StaticText "以下内容需要专门的知识与专业支持，本章明确不提供，也不应被当作入口："
+                InlineTextBox "以下内容需要专"
+                InlineTextBox "门的知识与专业"
+                InlineTextBox "支持，本章明确"
+                InlineTextBox "不提供，也不应"
+                InlineTextBox "被当作入口："
+            uid=5_754 paragraph
+              uid=5_755 strong
+                uid=5_756 StaticText "表6-2 6.9 本章不处理的事"
+                  InlineTextBox "表6-2 6.9 本章"
+                  InlineTextBox "不处理的事"
+            uid=5_757 paragraph
+              uid=5_758 StaticText "读法：先看每列表头，再只选与当前问题有关的一行；表格用于观察与选择，不作诊断或人格判断。"
+                InlineTextBox "读法：先看每列"
+                InlineTextBox "表头，再只选与"
+                InlineTextBox "当前问题有关的"
+                InlineTextBox "一行；表格用于"
+                InlineTextBox "观察与选择，不"
+                InlineTextBox "作诊断或人格判"
+                InlineTextBox "断。"
+            uid=5_759 region "可横向滚动表格：身体之书第6章表格2" focusable
+              uid=5_760 table
+                uid=5_761 rowgroup
+                  uid=5_762 row
+                    uid=5_763 columnheader "情形"
+                      uid=5_764 StaticText "情形"
+                        InlineTextBox "情形"
+                    uid=5_765 columnheader "应去哪里"
+                      uid=5_766 StaticText "应去哪里"
+                        InlineTextBox "应去哪里"
+                uid=5_767 none
+                  uid=5_768 row
+                    uid=5_769 cell "持续或加重的疼痛、不明原因的症状"
+                      uid=5_770 StaticText "持续或加重的疼痛、不明原因的症状"
+                        InlineTextBox "持续或加重的疼痛、不明原因的症"
+                        InlineTextBox "状"
+                    uid=5_771 cell "医疗评估；不要先自行归因为情绪"
+                      uid=5_772 StaticText "医疗评估；不要先自行归因为情绪"
+                        InlineTextBox "医疗评估；不要先自行归因为情"
+                        InlineTextBox "绪"
+                  uid=5_773 row
+                    uid=5_774 cell "已确诊的慢性疾病与用药调整"
+                      uid=5_775 StaticText "已确诊的慢性疾病与用药调整"
+                        InlineTextBox "已确诊的慢性疾病与用药调整"
+                    uid=5_776 cell "主治医生与医疗团队"
+                      uid=5_777 StaticText "主治医生与医疗团队"
+                        InlineTextBox "主治医生与医疗团队"
+                  uid=5_778 row
+                    uid=5_779 cell "创伤史、解离、创伤回忆被引出"
+                      uid=5_780 StaticText "创伤史、解离、创伤回忆被引出"
+                        InlineTextBox "创伤史、解离、创伤回忆被引出"
+                    uid=5_781 cell "创伤取向的专业心理治疗"
+                      uid=5_782 StaticText "创伤取向的专业心理治疗"
+                        InlineTextBox "创伤取向的专业心理治疗"
+                  uid=5_783 row
+                    uid=5_784 cell "进食、体重与身体形象的困扰"
+                      uid=5_785 StaticText "进食、体重与身体形象的困扰"
+                        InlineTextBox "进食、体重与身体形象的困扰"
+                    uid=5_786 cell "相应专科与心理专业支持"
+                      uid=5_787 StaticText "相应专科与心理专业支持"
+                        InlineTextBox "相应专科与心理专业支持"
+                  uid=5_788 row
+                    uid=5_789 cell "衰老、功能变化与照护安排"
+                      uid=5_790 StaticText "衰老、功能变化与照护安排"
+                        InlineTextBox "衰老、功能变化与照护安排"
+                    uid=5_791 cell "医疗、康复与照护专业资源"
+                      uid=5_792 StaticText "医疗、康复与照护专业资源"
+                        InlineTextBox "医疗、康复与照护专业资源"
+                  uid=5_793 row
+                    uid=5_794 cell "性相关的疼痛或困扰"
+                      uid=5_795 StaticText "性相关的疼痛或困扰"
+                        InlineTextBox "性相关的疼痛或困扰"
+                    uid=5_796 cell "相应专科；不因羞耻而延后"
+                      uid=5_797 StaticText "相应专科；不因羞耻而延后"
+                        InlineTextBox "相应专科；不因羞耻而延后"
+            uid=5_798 paragraph
+              uid=5_799 StaticText "各主题在本书后续章节有讨论，但它们都是教育与自我观察材料，同样不替代诊断与治疗。求助的分流与路径见"
+                InlineTextBox "各主题在本书后"
+                InlineTextBox "续章节有讨论，"
+                InlineTextBox "但它们都是教育"
+                InlineTextBox "与自我观察材"
+                InlineTextBox "料，同样不替代"
+                InlineTextBox "诊断与治疗。求"
+                InlineTextBox "助的分流与路径"
+                InlineTextBox "见"
+              uid=5_800 link "第二十二章" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/audits/rendered_six_books.html#chapter-bob-22"
+                uid=5_801 StaticText "第二十二章"
+                  InlineTextBox "第二十二章"
+              uid=5_802 StaticText "。〔证4〕"
+                InlineTextBox "。"
+                InlineTextBox "〔证4〕"
+            uid=5_803 paragraph
+              uid=5_804 StaticText "虚构的陈宁后来做了检查，结果是良性的，医生也确认了胸闷与久坐和焦虑有关。但这一点是检查告诉陈宁的，不是呼吸练习告诉陈宁的。本章想留下的正是这个顺序：先排除需要医疗的情形，再谈怎样让自己舒服一点。〔证2〕"
+                InlineTextBox "虚构的陈宁后来"
+                InlineTextBox "做了检查，结果"
+                InlineTextBox "是良性的，医生"
+                InlineTextBox "也确认了胸闷与"
+                InlineTextBox "久坐和焦虑有"
+                InlineTextBox "关。但这一点是"
+                InlineTextBox "检查告诉陈宁"
+                InlineTextBox "的，不是呼吸练"
+                InlineTextBox "习告诉陈宁的。"
+                InlineTextBox "本章想留下的正"
+                InlineTextBox "是这个顺序：先"
+                InlineTextBox "排除需要医疗的"
+                InlineTextBox "情形，再谈怎样"
+                InlineTextBox "让自己舒服一"
+                InlineTextBox "点。〔证2〕"
+            uid=5_805 heading "依据与可信度" level="2"
+              uid=5_806 StaticText "依据与可信度"
+                InlineTextBox "依据与可"
+                InlineTextBox "信度"
+            uid=5_807 paragraph
+              uid=5_808 StaticText "核验日期：2026-11-24。取证层级见"
+                InlineTextBox "核验日期："
+                InlineTextBox "2026-11-24。"
+                InlineTextBox "取证层级见"
+              uid=5_809 link "系列科学来源台账" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_SCIENCE.md"
+                uid=5_810 StaticText "系列科学来源台账"
+                  InlineTextBox "系列"
+                  InlineTextBox "科学来源台账"
+              uid=5_811 StaticText "与"
+                InlineTextBox "与"
+              uid=5_812 link "系列实践来源台账" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_PRACTICE.md"
+                uid=5_813 StaticText "系列实践来源台账"
+                  InlineTextBox "系列实践来源台"
+                  InlineTextBox "账"
+              uid=5_814 StaticText "。本章六项不是已验证的组合疗程，不累计次数，不设完成标准。"
+                InlineTextBox "。本章六项不"
+                InlineTextBox "是已验证的组合"
+                InlineTextBox "疗程，不累计次"
+                InlineTextBox "数，不设完成标"
+                InlineTextBox "准。"
+            uid=5_815 region "可横向滚动表格：身体之书第6章表格3" focusable
+              uid=5_816 table
+                uid=5_817 rowgroup
+                  uid=5_818 row
+                    uid=5_819 columnheader "编号"
+                      uid=5_820 StaticText "编号"
+                        InlineTextBox "编"
+                        InlineTextBox "号"
+                    uid=5_821 columnheader "性质与来源"
+                      uid=5_822 StaticText "性质与来源"
+                        InlineTextBox "性质与来源"
+                    uid=5_823 columnheader "可信度与边界"
+                      uid=5_824 StaticText "可信度与边界"
+                        InlineTextBox "可信度与边界"
+                uid=5_825 none
+                  uid=5_826 row
+                    uid=5_827 cell "〔证1〕"
+                      uid=5_828 StaticText "〔证1〕"
+                        InlineTextBox "〔"
+                        InlineTextBox "证"
+                        InlineTextBox "1〕"
+                    uid=5_829 cell "Sonus关于本章范围与改名的编写说明"
+                      uid=5_830 StaticText "Sonus关于本章范围与改名的编写说明"
+                        InlineTextBox "Sonus关于本章范围与改名"
+                        InlineTextBox "的编写说明"
+                    uid=5_831 cell "不适用；不是医疗急救，不承担症状鉴别"
+                      uid=5_832 StaticText "不适用；不是医疗急救，不承担症状鉴别"
+                        InlineTextBox "不适用；不是医疗急救，不承"
+                        InlineTextBox "担症状鉴别"
+                  uid=5_833 row
+                    uid=5_834 cell "〔证2〕"
+                      uid=5_835 StaticText "〔证2〕"
+                        InlineTextBox "〔"
+                        InlineTextBox "证"
+                        InlineTextBox "2〕"
+                    uid=5_836 cell "Sonus虚构的陈宁情境，人物约定见系列编写说明"
+                      uid=5_837 StaticText "Sonus虚构的陈宁情境，人物约定见"
+                        InlineTextBox "Sonus虚构的陈宁情境，人"
+                        InlineTextBox "物约定见"
+                      uid=5_838 link "系列编写说明" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/EVIDENCE_GUIDE.md"
+                        uid=5_839 StaticText "系列编写说明"
+                          InlineTextBox "系列编写说明"
+                    uid=5_840 cell "不适用；不是病例报告或疗效证据"
+                      uid=5_841 StaticText "不适用；不是病例报告或疗效证据"
+                        InlineTextBox "不适用；不是病例报告或疗效"
+                        InlineTextBox "证据"
+                  uid=5_842 row
+                    uid=5_843 cell "〔证3〕"
+                      uid=5_844 StaticText "〔证3〕"
+                        InlineTextBox "〔"
+                        InlineTextBox "证"
+                        InlineTextBox "3〕"
+                    uid=5_845 cell "120官方适用说明与紧急医疗分流S11；急症清单为Sonus据通行急救原则整理"
+                      uid=5_846 StaticText "120官方适用说明与紧急医疗分流"
+                        InlineTextBox "120官方适用说明与紧急医"
+                        InlineTextBox "疗分流"
+                      uid=5_847 link "S11" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_SCIENCE.md#s11"
+                        uid=5_848 StaticText "S11"
+                          InlineTextBox "S11"
+                      uid=5_849 StaticText "；急症清单为Sonus据通行急救原则整理"
+                        InlineTextBox "；急症清单为"
+                        InlineTextBox "Sonus据通行急救原则整理"
+                    uid=5_850 cell "高（120用于突发紧急医疗救助、不得以练习排除疾病的原则）；具体症状清单不是诊断标准，不能据此判断个体病情"
+                      uid=5_851 StaticText "高（120用于突发紧急医疗救助、不得以练习排除疾病的原则）；具体症状清单不是诊断标准，不能据此判断个体病情"
+                        InlineTextBox "高（120用于突发紧急医疗救"
+                        InlineTextBox "助、不得以练习排除疾病的原"
+                        InlineTextBox "则）；具体症状清单不是诊断标"
+                        InlineTextBox "准，不能据此判断个体病情"
+                  uid=5_852 row
+                    uid=5_853 cell "〔证4〕"
+                      uid=5_854 StaticText "〔证4〕"
+                        InlineTextBox "〔"
+                        InlineTextBox "证"
+                        InlineTextBox "4〕"
+                    uid=5_855 cell "NIMH求助分流S12、中国12356政策S11"
+                      uid=5_856 StaticText "NIMH求助分流"
+                        InlineTextBox "NIMH求助分流"
+                      uid=5_857 link "S12" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_SCIENCE.md#s12"
+                        uid=5_858 StaticText "S12"
+                          InlineTextBox "S12"
+                      uid=5_859 StaticText "、中国12356政策"
+                        InlineTextBox "、中国"
+                        InlineTextBox "12356政策"
+                      uid=5_860 link "S11" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_SCIENCE.md#s11"
+                        uid=5_861 StaticText "S11"
+                          InlineTextBox "S11"
+                    uid=5_862 cell "高（自杀风险须立即求助、心理援助不替代急救的原则）；12356实时可用性未拨测，不作个体风险评估"
+                      uid=5_863 StaticText "高（自杀风险须立即求助、心理援助不替代急救的原则）；12356实时可用性未拨测，不作个体风险评估"
+                        InlineTextBox "高（自杀风险须立即求助、心"
+                        InlineTextBox "理援助不替代急救的原则）；"
+                        InlineTextBox "12356实时可用性未拨测，不"
+                        InlineTextBox "作个体风险评估"
+                  uid=5_864 row
+                    uid=5_865 cell "〔证5〕"
+                      uid=5_866 StaticText "〔证5〕"
+                        InlineTextBox "〔"
+                        InlineTextBox "证"
+                        InlineTextBox "5〕"
+                    uid=5_867 cell "Sonus关于选择、停止与替代的规则；感官观察选项"
+                      uid=5_868 StaticText "Sonus关于选择、停止与替代的规则；感官观察选项"
+                        InlineTextBox "Sonus关于选择、停止与替"
+                        InlineTextBox "代的规则；感官观察选项"
+                    uid=5_869 cell "不适用；无独立疗效验证，不声称治疗惊恐或解离，不以无效归责读者"
+                      uid=5_870 StaticText "不适用；无独立疗效验证，不声称治疗惊恐或解离，不以无效归责读者"
+                        InlineTextBox "不适用；无独立疗效验证，不"
+                        InlineTextBox "声称治疗惊恐或解离，不以无"
+                        InlineTextBox "效归责读者"
+                  uid=5_871 row
+                    uid=5_872 cell "〔证6〕"
+                      uid=5_873 StaticText "〔证6〕"
+                        InlineTextBox "〔"
+                        InlineTextBox "证"
+                        InlineTextBox "6〕"
+                    uid=5_874 cell "NHS舒适呼吸公众说明S13"
+                      uid=5_875 StaticText "NHS舒适呼吸公众说明"
+                        InlineTextBox "NHS舒适呼吸公众说明"
+                      uid=5_876 link "S13" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_SCIENCE.md#s13"
+                        uid=5_877 StaticText "S13"
+                          InlineTextBox "S13"
+                    uid=5_878 cell "高（舒适、不强迫的原页原则）；不设固定时长、提供停止选项属Sonus改编，不是特殊人群处方"
+                      uid=5_879 StaticText "高（舒适、不强迫的原页原则）；不设固定时长、提供停止选项属Sonus改编，不是特殊人群处方"
+                        InlineTextBox "高（舒适、不强迫的原页原"
+                        InlineTextBox "则）；不设固定时长、提供停止"
+                        InlineTextBox "选项属Sonus改编，不是特殊"
+                        InlineTextBox "人群处方"
+                  uid=5_880 row
+                    uid=5_881 cell "〔证7〕"
+                      uid=5_882 StaticText "〔证7〕"
+                        InlineTextBox "〔"
+                        InlineTextBox "证"
+                        InlineTextBox "7〕"
+                    uid=5_883 cell "Grossman（2023）多层迷走神经理论质疑S17，本轮核读摘要"
+                      uid=5_884 StaticText "Grossman（2023）多层迷走神经理论质疑"
+                        InlineTextBox "Grossman（2023）多层迷"
+                        InlineTextBox "走神经理论质疑"
+                      uid=5_885 link "S17" focusable url="file:///Users/allengaller/Documents/GitHub/peace-lab-global/peace-lab-database/book/SOURCES_SCIENCE.md#s17"
+                        uid=5_886 StaticText "S17"
+                          InlineTextBox "S17"
+                      uid=5_887 StaticText "，本轮核读摘要"
+                        InlineTextBox "，本轮"
+                        InlineTextBox "核读摘要"

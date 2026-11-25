@@ -75,6 +75,9 @@
     "human_trial": "未做",
     "assistive_technology": "未做",
     "mobile_device": "未做",
-    "hotline_dial_test": "未做"
+    "hotline_dial_test": "未做",
+    "browser_render": "138/138章通过375px容器、200%字号、内部链接、键盘焦点、表格滚动、语义树与对比度检查",
+    "real_screen_reader": "未做",
+    "real_mobile_device": "未做"
   }
 }

@@ -26,4 +26,4 @@
 - 字号缩放、对比度、触控目标与窄屏横向滚动。
 - 不同 Markdown 渲染器的表格与围栏表现。
 
-完整机器结果见 `accessibility_report.json` 与 `accessibility_summary.csv`。
+完整机器结果见 `accessibility_report.json` 与 `accessibility_summary.csv`。实际浏览器渲染、键盘与语义树检查见[BROWSER_VALIDATION.md](BROWSER_VALIDATION.md)。

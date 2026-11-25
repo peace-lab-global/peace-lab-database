@@ -23,7 +23,7 @@ def convert_links(soup: BeautifulSoup, current_code: str) -> None:
         match = CHAPTER_LINK.match(href)
         if match:
             target_code = match.group(1) or current_code
-            link["href"] = f"#chapter-{target_code}-{match.group(2)}"
+            link["href"] = f"#chapter-{target_code}-{match.group(3)}"
         elif href.startswith(("http://", "https://", "mailto:")):
             link["target"] = "_blank"
             link["rel"] = "noopener noreferrer"
@@ -48,6 +48,8 @@ def main() -> None:
             fragment = BeautifulSoup(converter.convert(body), "html.parser")
             convert_links(fragment, code)
             for table_index, table in enumerate(fragment.find_all("table"), 1):
+                for header_cell in table.find_all("th"):
+                    header_cell["scope"] = "col"
                 caption = table.find("caption")
                 label = caption.get_text(" ", strip=True) if caption else f"{name}第{number}章表格{table_index}"
                 wrapper = soup_wrapper = fragment.new_tag("div", attrs={
@@ -94,13 +96,14 @@ article {{ max-width:72rem; }}
 article h1 {{ font-size:clamp(1.6rem,4vw,2.4rem); line-height:1.25; }}
 article h2 {{ margin-top:2.2rem; border-bottom:1px solid var(--line); padding-bottom:.3rem; }}
 article h3 {{ margin-top:1.6rem; }}
+article p, article li, article td, article th {{ overflow-wrap:anywhere; }}
 .table-wrap {{ max-width:100%; overflow-x:auto; margin:1rem 0; padding:.25rem; border:1px solid var(--line); border-radius:.25rem; }}
 table {{ border-collapse:collapse; width:100%; min-width:32rem; }}
 th, td {{ border:1px solid var(--line); padding:.55rem .65rem; vertical-align:top; text-align:left; }}
 th {{ background:#f3f6fa; }}
 pre {{ max-width:100%; overflow-x:auto; padding:1rem; background:#f3f6fa; border:1px solid var(--line); }}
 code {{ font-family:ui-monospace,SFMono-Regular,Consolas,monospace; }}
-.mobile-test {{ max-width:375px !important; margin:0 !important; padding:1rem !important; }}
+.mobile-test {{ width:375px !important; max-width:375px !important; margin:0 !important; padding:1rem !important; }}
 .text-test {{ font-size:200% !important; }}
 .sr-status {{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }}
 @media (max-width:800px) {{ .layout {{ grid-template-columns:1fr; }} nav {{ border-right:0; border-bottom:1px solid var(--line); padding-right:0; }} }}
@@ -118,6 +121,17 @@ const navData = {json.dumps({code: "".join(links) for code, links in zip([c for 
 const linksByBook = {{}};
 for (const section of document.querySelectorAll('.book-nav')) {{}}
 const select = document.getElementById('book-select');
+for (const wrapper of document.querySelectorAll('.table-wrap')) {{
+  wrapper.addEventListener('keydown', event => {{
+    const amount = Math.max(80, wrapper.clientWidth * 0.25);
+    if (event.key === 'ArrowRight') wrapper.scrollLeft += amount;
+    else if (event.key === 'ArrowLeft') wrapper.scrollLeft -= amount;
+    else if (event.key === 'Home') wrapper.scrollLeft = 0;
+    else if (event.key === 'End') wrapper.scrollLeft = wrapper.scrollWidth;
+    else return;
+    event.preventDefault();
+  }});
+}}
 const linksHost = document.getElementById('book-links');
 const template = document.createElement('template');
 template.innerHTML = {json.dumps("".join(nav_by_book))};
