@@ -24,7 +24,7 @@ intent_queries:
 | 书 | 状态 | 读者应当怎样对待 |
 |---|---|---|
 | [平静之书](bop/INDEX.md) | 编写基线，不纳入六书评分 | 可参照其证据与安全体例，但不把基线状态当作六书改进完成 |
-| [身体](bob/INDEX.md)、[创造](boc/INDEX.md)、[孤独](bol/INDEX.md)、[意义](bom/INDEX.md)、[力量](bos/INDEX.md)、[时间](bot/INDEX.md) | P0—P2 编辑改进完成；真实使用验证门待做 | 以每章 `使用本章` 的适用、停止与转介和章末依据表为准；验收见[完成报告](audits/REVISION_COMPLETION.md) |
+| [身体](bob/INDEX.md)、[创造](boc/INDEX.md)、[孤独](bol/INDEX.md)、[意义](bom/INDEX.md)、[力量](bos/INDEX.md)、[时间](bot/INDEX.md) | 编辑改进与24项智能体E2E通过；真人／辅助／移动／热线待做 | 以每章 `使用本章` 的适用、停止与转介和章末依据表为准；验收见[完成报告](audits/REVISION_COMPLETION.md) |
 
 编辑改进完成不等于已经通过真人试读、专业审读、辅助技术、移动端或智能体端到端测试。未完成这些验证前，不应把六书称为已获“最高标准”认证，也不应据无来源的机制解释或精确数字调整医疗、法律或重大职业决定。
 

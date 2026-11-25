@@ -80,6 +80,8 @@
 
 ## 七、最终验证
 
+- 智能体端到端：**24/24 Pass，Critical／High／Medium 均为0；132/132 引用路径为真实锚点**。
+- 可访问性静态审计：**0 错误；83 条章级警告**，主要为186个表格实例缺邻近表题／读法提示与6个无语言围栏。
 - `check_revision_contract.py`：138/138，0 错误，0 警告。
 - `test_audit_scripts.py`：6/6 通过。
 - 所有新增／修改脚本通过 `python3 -m py_compile`。

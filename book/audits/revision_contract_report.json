@@ -121,7 +121,7 @@
       "book_code": "bob",
       "chapter": 15,
       "contract_labels": 11,
-      "evidence_count": 3,
+      "evidence_count": 4,
       "long_paragraphs": 0
     },
     {
@@ -145,7 +145,7 @@
       "book_code": "bob",
       "chapter": 18,
       "contract_labels": 11,
-      "evidence_count": 4,
+      "evidence_count": 5,
       "long_paragraphs": 0
     },
     {
@@ -177,7 +177,7 @@
       "book_code": "bob",
       "chapter": 22,
       "contract_labels": 11,
-      "evidence_count": 5,
+      "evidence_count": 6,
       "long_paragraphs": 0
     },
     {
