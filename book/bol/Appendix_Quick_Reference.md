@@ -7,10 +7,10 @@ tags:
   - "worksheets"
   - "support"
   - "book-of-loneliness"
-last_updated: "2026-11-18"
+last_updated: "2026-11-24"
 difficulty: "beginner"
 reading_level: "beginner"
-estimated_read_time: "9min"
+estimated_read_time: "12min"
 intent_queries:
   - "孤独之书随身卡"
   - "深夜很孤独可以怎么做"
@@ -19,25 +19,37 @@ intent_queries:
 
 # 附录 · 随身卡与练习记录
 
-本附录分为短卡、导航、术语和记录页。只需要随身提示时，可以仅保存下面的「随身卡」，不必把整页打印。各表格是Sonus为本书制作的使用工具，不是量表，也不是经验证的治疗方案。〔证1〕
+本附录分为短卡、导航、术语和记录页。只需要随身提示时，可以仅保存下面的随身卡，不必把整页打印。各表格是Sonus为本书制作的使用工具，不是量表，也不是经验证的治疗方案。〔证1〕
 
-**这一版撤除了原稿的三样东西**：孤独模式速查表（其中「存在型」一行把一种可能需要评估的情形做成了可以自我认领的类型）、一份未经核验的推荐书单，以及术语表里四条把未核实的机制写成事实的条目（催产素、社会脑、哀悼五阶段、创伤后成长）。撤除理由见[第五章](Ch05_Loneliness_Audit.md)5.2第六种与本章〔证7〕。
+## 使用本附录
 
-<a id="quick-card"></a>
+- **意图**：在安全前提下，快速找到一条本书内的下一步
+- **适合**：需要短卡、按问题找章节或可选记录页的人
+- **不适合**：正在危机中、需要诊断或把记录当自评量表的人
+- **输入**：当下是否安全、最困扰的一件事与可用条件
+- **步骤**：先读随身卡；再查问题导航；愿意时使用记录页
+- **产出**：一个求助出口、一个阅读入口或一页可选记录
+- **完成检查**：没有按时段给痛苦排名，没有把空白记录当失败
+- **停止**：清点或书写加重难受、出现自伤念头或功能下降
+- **转介**：计划意图已实施或无法确保安全拨120；人身危险拨110；12356不替代急救
+- **来源**：章末依据与可信度；导航与工具均为Sonus编排
+- **术语与依赖**：随身卡、现实约束、停止条件；依赖第六与二十二章
+
+<a id='quick-card'></a>
 ## 随身卡：此刻先做什么
 
-> **先看安全，尤其是夜里。** 有伤害自己的念头，或已有计划、意图、无法确保眼下安全，立即联系急救、急诊并请可信任的人陪同。中国大陆医疗急救为120；全国统一心理援助热线为12356，它提供心理支持与危机干预，不替代120；每日不少于十八小时，不等于全国24小时，实时可用性本书未经拨测。涉及暴力或人身危险拨110。**先把12356和一个本地号码存进手机，再谈别的。夜里出现念头时，不要等到天亮，也不要等到「足够严重」。**〔证2〕
->
+> **先看安全；夜间出现念头也不能等。** 有自杀计划、意图、已实施或无法确保安全，立即联系急救、急诊并请可信任的人陪同。中国大陆医疗急救为120；全国统一心理援助热线为12356，它提供心理支持与危机干预，不替代120；每日不少于十八小时，不等于全国24小时，实时可用性本书未经拨测。涉及暴力或人身危险拨110。**先把120、110、12356与一个可信任的人存进手机，再谈别的。有自伤念头但无即时危险时，可拨12356；不要等到「足够严重」。**〔证2〕
+
 > **持续两周以上情绪低落，对几乎所有事都提不起兴趣**，伴睡眠或食欲改变，先做精神科或临床心理科评估。这条界线不该由你自己划，见[第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.2。〔证2〕
->
+
 > **环境安全时，可以试一件小事。** 给一个人发一句话；或听一段真人的声音；或出门到一个有人的地方待一会儿。十个选项里挑一个就够，也可以什么都不做。〔证3〕
->
+
 > **没有人可以联系时，这不是一种失败。** 深夜无人可联系是一种真实处境。[第六章](Ch06_Loneliness_First_Aid.md)6.3整节处理它。〔证3〕
->
+
 > **社交让人紧张时，不要自行加量。** 已经影响上学、上班或出门的社交焦虑是需要评估的情形，不是性格；自行加量的暴露练习对它可能起反作用。〔证4〕
->
+
 > **有人在身边却隔着一堵墙时，要处理的可能不是你的连接能力。** 正确的动作有时是设立边界或离开。本书不把它当成失败的选项。〔证5〕
->
+
 > **可以停，也可以求助。** 做完更难受时停止相关练习。困扰严重、持续或影响生活时可以主动求助，不必先练满两周。〔证3〕
 
 这张卡不承诺几分钟内见效，不要求把所有选项做完。具体做法、调整与停止条件见[第六章](Ch06_Loneliness_First_Aid.md)，进一步求助说明见[第二十二章](Ch22_The_Shadow_Of_Loneliness.md)。〔证3〕
@@ -45,6 +57,10 @@ intent_queries:
 ## 按问题找章节
 
 以下为编写导航，不承担诊断。〔证1〕
+
+**表 按问题找章节 · 问题导航**
+
+> 读法：先按左列找到当前问题，再读右列；导航不承担诊断，记录页可以空着。
 
 | 我现在最关心的事 | 入口 |
 |---|---|
@@ -62,8 +78,64 @@ intent_queries:
 | 想做点什么，把注意力挪开 | [第十三章](Ch13_Loneliness_And_Creativity.md)、[第六章](Ch06_Loneliness_First_Aid.md)6.7 |
 | 孤独来自岗位安排、轮班或远程结构 | [第十九章](Ch19_Workplace_Loneliness.md)、[《力量之书》第十九章](../bos/Ch19_Assertiveness_And_Negotiation.md)；这是处境，不是能力 |
 | 没钱、走不开、到不了，练不了 | [第六章](Ch06_Loneliness_First_Aid.md)6.3；这不是练习失败，也不是不想做 |
+| 只有线上连接，没有本地社交网 | [第六章](Ch06_Loneliness_First_Aid.md)6.3与6.5、[第十二章](Ch12_Digital_Loneliness.md)12.2；线上关系不是次等的 |
+| 语言不通，难以说明需要 | [第六章](Ch06_Loneliness_First_Aid.md)6.3；用文字、翻译工具或母语支持者 |
+| 移动或感官受限，默认做法到不了或受不了 | [第六章](Ch06_Loneliness_First_Aid.md)6.3、[第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.2；先改入口，不强迫出门 |
+| 照护责任让人没有独处或休息时间 | [第六章](Ch06_Loneliness_First_Aid.md)6.3、[第二十一章](Ch21_Personal_Loneliness_System.md)21.2；讨论替护与减少负担 |
+| 轮班，白天安排套不上 | [第六章](Ch06_Loneliness_First_Aid.md)6.3、[第十九章](Ch19_Workplace_Loneliness.md)19.4；按清醒时段，不设固定打卡 |
+| 低收入，课程交通材料都负担不起 | [第六章](Ch06_Loneliness_First_Aid.md)6.3；选免费、已有材料的动作 |
+| 在社群或组织里被排挤、歧视 | [第十九章](Ch19_Workplace_Loneliness.md)19.5、[第二十章](Ch20_Community_And_Tribe.md)20.5；这是处境，不是性格 |
+| 婚姻里权力不对等，不敢开口或离开 | [第十八章](Ch18_Loneliness_In_Relationships.md)18.1与18.7、[婚后孤独附录](Appendix_Loneliness_In_Marriage.md)A.1；人身危险拨110 |
 | 想在不打卡的前提下试一段时间 | [第二十三章](Ch23_Loneliness_28_Day_Program.md) |
 
+> **窄屏单列版**
+
+
+> - 分不清这需要评估，还是可以缓一缓 → [第六章](Ch06_Loneliness_First_Aid.md)6.1、[第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.3
+
+> - 白天还好，一到夜里就撑不住 → [第六章](Ch06_Loneliness_First_Aid.md)6.1与6.3、[第八章](Ch08_Night_And_Weekend.md)
+
+> - 周末比工作日难熬 → [第八章](Ch08_Night_And_Weekend.md)、[第九章](Ch09_The_Art_Of_Solitude.md)
+
+> - 渴望有人，但聚会前后都很难受 → [第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.3、[第十章](Ch10_The_Art_Of_Connection.md)
+
+> - 刚搬到陌生的地方，老朋友渐远 → [第十九章](Ch19_Workplace_Loneliness.md)、[第二十章](Ch20_Community_And_Tribe.md)
+
+> - 能聊日常，不能聊心事 → [第十八章](Ch18_Loneliness_In_Relationships.md)、[第十章](Ch10_The_Art_Of_Connection.md)
+
+> - 位置越高越没人可说 → [第十九章](Ch19_Workplace_Loneliness.md)、[第二十章](Ch20_Community_And_Tribe.md)
+
+> - 有人陪、有事做，仍然空 → [第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.2；这一条不能自己认领
+
+> - 分手、丧亲或失去之后 → [第十七章](Ch17_Loss_And_Grief.md)；这是哀伤，不是连接能力的问题
+
+> - 一个人待着就难受 → [第九章](Ch09_The_Art_Of_Solitude.md)、[第十一章](Ch11_Self_Companionship.md)
+
+> - 线上联系很多，仍然空 → [第十二章](Ch12_Digital_Loneliness.md)
+
+> - 想做点什么，把注意力挪开 → [第十三章](Ch13_Loneliness_And_Creativity.md)、[第六章](Ch06_Loneliness_First_Aid.md)6.7
+
+> - 孤独来自岗位安排、轮班或远程结构 → [第十九章](Ch19_Workplace_Loneliness.md)、[《力量之书》第十九章](../bos/Ch19_Assertiveness_And_Negotiation.md)；这是处境，不是能力
+
+> - 没钱、走不开、到不了，练不了 → [第六章](Ch06_Loneliness_First_Aid.md)6.3；这不是练习失败，也不是不想做
+
+> - 只有线上连接，没有本地社交网 → [第六章](Ch06_Loneliness_First_Aid.md)6.3与6.5、[第十二章](Ch12_Digital_Loneliness.md)12.2；线上关系不是次等的
+
+> - 语言不通，难以说明需要 → [第六章](Ch06_Loneliness_First_Aid.md)6.3；用文字、翻译工具或母语支持者
+
+> - 移动或感官受限，默认做法到不了或受不了 → [第六章](Ch06_Loneliness_First_Aid.md)6.3、[第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.2；先改入口，不强迫出门
+
+> - 照护责任让人没有独处或休息时间 → [第六章](Ch06_Loneliness_First_Aid.md)6.3、[第二十一章](Ch21_Personal_Loneliness_System.md)21.2；讨论替护与减少负担
+
+> - 轮班，白天安排套不上 → [第六章](Ch06_Loneliness_First_Aid.md)6.3、[第十九章](Ch19_Workplace_Loneliness.md)19.4；按清醒时段，不设固定打卡
+
+> - 低收入，课程交通材料都负担不起 → [第六章](Ch06_Loneliness_First_Aid.md)6.3；选免费、已有材料的动作
+
+> - 在社群或组织里被排挤、歧视 → [第十九章](Ch19_Workplace_Loneliness.md)19.5、[第二十章](Ch20_Community_And_Tribe.md)20.5；这是处境，不是性格
+
+> - 婚姻里权力不对等，不敢开口或离开 → [第十八章](Ch18_Loneliness_In_Relationships.md)18.1与18.7、[婚后孤独附录](Appendix_Loneliness_In_Marriage.md)A.1；人身危险拨110
+
+> - 想在不打卡的前提下试一段时间 → [第二十三章](Ch23_Loneliness_28_Day_Program.md)
 ## 术语表
 
 | 术语 | 一句话 | 章 |
@@ -138,12 +210,12 @@ intent_queries:
 
 ## 依据与可信度
 
-核验日期：2026-09-24；2026-11-18 增补一行导航（无新增证号，沿用本表〔证1〕）。取证层级见[系列科学来源台账](../SOURCES_SCIENCE.md)与[系列实践来源台账](../SOURCES_PRACTICE.md)。本附录的表格与短卡均为使用工具，没有独立疗效验证。
+核验日期：2026-09-24；2026-11-18 增补导航；2026-11-24重排编号并同步任务契约。取证层级见[系列科学来源台账](../SOURCES_SCIENCE.md)与[系列实践来源台账](../SOURCES_PRACTICE.md)。本附录的表格与短卡均为使用工具，没有独立疗效验证。
 
 | 编号 | 性质与来源 | 可信度与边界 |
 |---|---|---|
 | 〔证1〕 | Sonus附录编排与阅读导航 | 不适用；不承担诊断，工具未作独立效果验证 |
-| 〔证2〕 | NIMH求助分流[S12](../SOURCES_SCIENCE.md#s12)、中国120与12356政策[S11](../SOURCES_SCIENCE.md#s11)，详见[第六章](Ch06_Loneliness_First_Aid.md)6.1与[第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.1 | 高（自杀风险须立即求助、心理援助不替代急救、夜间风险时段优先分诊的原则）；12356实时可用性未拨测，不作个体风险评估，本卡不能排除疾病 |
+| 〔证2〕 | NIMH求助分流[S12](../SOURCES_SCIENCE.md#s12)、中国120与12356政策[S11](../SOURCES_SCIENCE.md#s11)，详见[第六章](Ch06_Loneliness_First_Aid.md)6.1与[第二十二章](Ch22_The_Shadow_Of_Loneliness.md)22.1 | 高（自杀风险须立即求助、心理援助不替代急救、夜间出现安全念头时及时分诊的原则）；12356实时可用性未拨测，不作个体风险评估，本卡不能排除疾病 |
 | 〔证3〕 | Sonus关于选择、停止、替代与现实约束的规则，与[第六章](Ch06_Loneliness_First_Aid.md)6.2、6.3一致 | 不适用；无独立疗效验证，不承诺见效时间，不以无效归责读者 |
 | 〔证4〕 | NCCIH冥想与正念的效果与安全性[S03](../SOURCES_SCIENCE.md#s03)、Farias（2020）不良事件综述[S05](../SOURCES_SCIENCE.md#s05) | 中—高（此类练习存在不良体验报告，自行加量可能起反作用）；不支持任何诊断分类，具体个体风险不可预测 |
 | 〔证5〕 | Sonus关于关系内孤独的处境归因立场，与[第五章](Ch05_Loneliness_Audit.md)5.2第四种一致 | 不适用；属立场性主张，不是从研究中推出的结论，不否认个体差异，也不替代关系专业咨询 |
