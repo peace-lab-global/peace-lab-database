@@ -78,6 +78,16 @@
 - [时间之书首页](book/bot/INDEX.md)
 - [随身卡与练习记录](book/bot/Appendix_Quick_Reference.md)
 
+### ⚡ 精力管理之书 (Book of Energy)（新增首版）
+
+> 睡眠、活动、进食、注意力与 AI 信息环境、工作条件如何共同影响精力；含久坐人群腰背颈筋膜放松专章。首版 12 章，体例对齐七书，未纳入六书逐章修订与 E2E。
+
+- [精力管理之书首页](book/boe/INDEX.md)
+- [久坐人群的腰背颈筋膜放松](book/boe/Ch08_久坐腰背颈筋膜放松.md) — 先分诊，再选可停止的自我按摩与活动
+- [注意力与信息负荷（含 AI 垃圾与信息过滤）](book/boe/Ch10_注意力与信息负荷.md) — 任务切换、通知与 AI 批量内容下的验证成本
+- [专注速读卡与低专注工作法（60 秒版 + agent 读取块）](book/boe/Appendix_Focus_Quick_Reference.md) — 专注力不够时的最短入口
+- [随身卡与 10 分钟放松流程](book/boe/Appendix_Quick_Reference.md)
+
 ### 学习路径 (Learning Paths)
 
 > 跨支柱的阶段化学习路线，每条路径贯穿多个知识支柱，提供4阶段/8周的学习指引。
