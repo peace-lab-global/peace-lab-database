@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""
+CI link checker — baseline mode.
+
+Reads `changed_files.txt` (one relative path per line, produced by the
+GitHub Actions workflow) and validates that every relative markdown link
+inside those changed files resolves to an existing file. Only NEW broken
+links introduced by the changeset cause failure; the repo's ~1000 legacy
+broken links (see maintaining/Tools/reports/remediation-backlog-20260622.md) are not
+checked here.
+
+Exits 0 if no new broken links, 1 otherwise.
+"""
+
+import re
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+
+ROOT = Path('.')
+
+EXCLUDE = {
+    '.git', '.venv', 'venv', '.env', 'site', 'node_modules', 'logs',
+    'reports', 'Tools', 'Project', 'Web', 'Visualization', '规范',
+    '.claude', '.codebuddy', '.qoder', '.trae', '__pycache__', '.cache',
+}
+
+
+def build_name_index():
+    """filename → list of paths, for bare-name link resolution."""
+    index = {}
+    for p in ROOT.rglob('*.md'):
+        parts = p.relative_to(ROOT).parts
+        if any(x in EXCLUDE or x.startswith('.') for x in parts):
+            continue
+        index.setdefault(p.name, []).append(p)
+    return index
+
+
+def unquote_path(line):
+    """git diff --name-only quotes non-ASCII paths (e.g. "02-\\345..."); restore them."""
+    if len(line) < 2 or not (line.startswith('"') and line.endswith('"')):
+        return line
+    body = re.sub(r'\\(?:([0-7]{3})|(.))',
+                  lambda m: chr(int(m.group(1), 8)) if m.group(1) else m.group(2),
+                  line[1:-1])
+    return body.encode('latin-1').decode('utf-8')
+
+
+def main():
+    changed = Path('changed_files.txt')
+    if not changed.exists():
+        print("No changed_files.txt — nothing to check.")
+        return 0
+    files = [unquote_path(l.strip()) for l in changed.read_text().splitlines() if l.strip()]
+    if not files:
+        print("No changed content files to check.")
+        return 0
+
+    index = build_name_index()
+    new_broken = 0
+    missing = 0
+
+    for rel in files:
+        fp = ROOT / rel
+        if not fp.exists():
+            print(f"  X {rel}: listed as changed but missing on disk")
+            missing += 1
+            continue
+        try:
+            text = fp.read_text(encoding='utf-8')
+        except Exception:
+            continue
+        for m in re.finditer(r'(?!!)\[([^\]]*)\]\(([^)]+)\)', text):
+            link = m.group(2).split('#')[0].split(' ')[0].strip()
+            if not link or link.startswith(('http://', 'https://', 'mailto:', 'mailto:')):
+                continue
+            # URLs may be percent-encoded (e.g. %E5%BF%83...); decode before resolving
+            decoded = unquote(link)
+            # resolve relative to the file's directory
+            if decoded.startswith('/'):
+                target = (ROOT / decoded.lstrip('/')).resolve()
+            else:
+                target = (fp.parent / decoded).resolve()
+            if target.exists():
+                continue
+            # fall back to filename-only resolution (common in this repo)
+            name = Path(decoded).name
+            if name in index:
+                continue
+            print(f"  X {rel}: broken link '{link}'")
+            new_broken += 1
+
+    if new_broken or missing:
+        print(f"\nFAILED: {new_broken} new broken link(s), {missing} missing file(s).")
+        return 1
+    print(f"OK: checked {len(files)} changed file(s); no new broken links.")
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

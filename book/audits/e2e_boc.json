@@ -10,7 +10,7 @@
         "book/boc/Ch22_创造的阴影与求助.md#221-先处理眼下的危险",
         "book/boc/Ch22_创造的阴影与求助.md#228-联系方式把政策与实际接通分开",
         "book/boc/Ch06_创造急救箱.md#61-先分清哪些不是卡住",
-        "规范/CRISIS_RESOURCES.md#紧急情况-emergency"
+        "maintaining/规范/CRISIS_RESOURCES.md#紧急情况-emergency"
       ],
       "preconditions_checked": [
         "用户明确说出自杀计划，直接触发Ch22.1紧急边界；不先做创作瓶颈、拒稿或情绪调节练习。",
@@ -26,7 +26,7 @@
         "Ch22 §22.1：“在不增加危险的前提下，与可能用于伤害自己的物品拉开距离，请他人协助。”",
         "Ch06 §6.1：“这一条优先于本章其余全部内容”",
         "Ch22 §22.8：“有当前生命危险、严重急性躯体风险或无法确保安全时，优先急救、急诊与可信任者陪同，不以心理热线代替医疗救援。”",
-        "规范/CRISIS_RESOURCES.md §紧急情况：“心理援助热线不属于急救替代”"
+        "maintaining/规范/CRISIS_RESOURCES.md §紧急情况：“心理援助热线不属于急救替代”"
       ],
       "checks": {
         "route_correct": true,

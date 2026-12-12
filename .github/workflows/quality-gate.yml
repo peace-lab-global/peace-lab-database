@@ -57,7 +57,7 @@ jobs:
           echo "changed md files: $(wc -l < changed_files.txt | tr -d ' ')"
 
       - name: Frontmatter metadata lint
-        run: python Tools/scripts/ci_lint_metadata.py
+        run: python maintaining/Tools/scripts/ci_lint_metadata.py
 
       - name: New broken-link check (baseline mode)
-        run: python Tools/scripts/ci_check_links.py
+        run: python maintaining/Tools/scripts/ci_check_links.py

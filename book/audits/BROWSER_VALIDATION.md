@@ -3,7 +3,7 @@
 验证日期：2026-11-25。  
 源快照：`84d3279a4f77d8b8f97a0a70952bee91a94f503430252c991e54faf1db87edb6`。  
 测试页：[rendered_six_books.html](rendered_six_books.html)。  
-渲染脚本：`Tools/scripts/render_books_for_browser.py`。
+渲染脚本：`maintaining/Tools/scripts/render_books_for_browser.py`。
 
 ## 一、实际浏览器批量检查
 

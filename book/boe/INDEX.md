@@ -95,10 +95,10 @@ intent_queries:
 - [附录：专注速读卡与低专注工作法](Appendix_Focus_Quick_Reference.md)：60 秒版、三个问题、低专注日与多 agent 协作约定。
 - [Sonus 修订记录](SONUS_RECOMMENDATIONS.md)：首版范围、取舍、来源状态与未完成事项。
 - [系列来源与可信度说明](../EVIDENCE_GUIDE.md)、[科学来源台账](../SOURCES_SCIENCE.md)、[实践来源台账](../SOURCES_PRACTICE.md)。
-- [危机资源清单](../../规范/CRISIS_RESOURCES.md)。
+- [危机资源清单](../../maintaining/规范/CRISIS_RESOURCES.md)。
 
 姊妹篇：[平静之书](../bop/INDEX.md) · [力量之书](../bos/INDEX.md) · [孤独之书](../bol/INDEX.md) · [意义之书](../bom/INDEX.md) · [身体之书](../bob/INDEX.md) · [创造之书](../boc/INDEX.md) · [时间之书](../bot/INDEX.md)
 
 ---
 
-[返回系列入口](../INDEX.md) · [返回仓库总索引](../../INDEX.md)
+[返回系列入口](../INDEX.md) · [返回仓库总索引](../../wiki/INDEX.md)

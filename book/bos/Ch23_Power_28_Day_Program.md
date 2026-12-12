@@ -189,7 +189,7 @@ intent_queries:
 
 - 继续自主安排：使用第二十一章，不加固定频率。
 - 只读不练：回到[附录](Appendix_Quick_Reference.md)查安全入口和术语。
-- 加深学习：从[职业身心](../../学习路径/Career_Wellbeing_Path.md)或[压力韧性](../../学习路径/Stress_Resilience_Path.md)选取一条路线。
+- 加深学习：从[职业身心](../../reference/学习路径/Career_Wellbeing_Path.md)或[压力韧性](../../reference/学习路径/Stress_Resilience_Path.md)选取一条路线。
 - 暂停或结束：无需补偿，也不需要向任何人证明。
 - 需要支持：直接看第二十二章，不等计划结束。
 
@@ -227,6 +227,6 @@ intent_queries:
 
 ## 深潜（知识库链接）
 
-- [学习路径 · 索引](../../学习路径/INDEX.md)
-- [05-实践成长 · 个人发展总览](../../05-实践成长/个人发展/INDEX.md)
+- [学习路径 · 索引](../../reference/学习路径/INDEX.md)
+- [05-实践成长 · 个人发展总览](../../wiki/05-实践成长/个人发展/INDEX.md)
 - 姊妹篇：[平静之书 · 第二十三章 四周试行](../bop/Ch23_Four_Week_Reset.md)｜[孤独之书 · 第二十三章 四周试行](../bol/Ch23_Loneliness_28_Day_Program.md)

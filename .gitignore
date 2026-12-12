@@ -50,18 +50,18 @@ build/
 
 # Node / 前端依赖
 node_modules/
-Web/visualization/.playwright-cli/
-Web/visualization/node_modules/
+app/Web/visualization/.playwright-cli/
+app/Web/visualization/node_modules/
 
 # MkDocs 构建产物
-Web/site/
+app/Web/site/
 
 # 临时生成图像（本地大图，不入库；已归位 Web/assets/）
-Web/assets/vibe_images/
+app/Web/assets/vibe_images/
 
 # 运行日志
-Tools/logs/
+maintaining/Tools/logs/
 
 # 工具生成报告（大型文件，按需提交）
-Tools/reports/LINK_CHECK_REPORT.md
-Tools/reports/quality_report.json
+maintaining/Tools/reports/LINK_CHECK_REPORT.md
+maintaining/Tools/reports/quality_report.json

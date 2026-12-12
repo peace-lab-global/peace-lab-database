@@ -165,7 +165,7 @@ Fisher 与 Ury 的《谈判力》在当前只有书目和二手摘要。BATNA作
 
 ## 深潜（知识库链接）
 
-- [规范 · 危机资源](../../规范/CRISIS_RESOURCES.md)
-- [05-实践成长 · 沟通专题](../../05-实践成长/沟通/INDEX.md)
-- [02-心智心理 · 亲密关系](../../02-心智心理/心理学/INDEX.md)
+- [规范 · 危机资源](../../maintaining/规范/CRISIS_RESOURCES.md)
+- [05-实践成长 · 沟通专题](../../wiki/05-实践成长/沟通/INDEX.md)
+- [02-心智心理 · 亲密关系](../../wiki/02-心智心理/心理学/INDEX.md)
 - 姊妹篇：[平静之书 · 第十五章 价值观与边界](../bop/Ch15_Values_And_Boundaries.md)｜[平静之书 · 第十九章 关系中的平静](../bop/Ch19_Relationships_Peace.md)

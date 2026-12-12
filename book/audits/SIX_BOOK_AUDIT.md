@@ -359,15 +359,15 @@ last_updated: "2026-11-24"
 | 可读性、可用性、易读性 | 每章独立分数与具体观察 | 已覆盖 |
 | 图示完整性 | 每章图示审计 + 机器量化 + 书级缺口 | 已覆盖 |
 | 横向比较与优先级 | 排名、热力图、门槛失败清单、整改路线 | 已完成 |
-| 分数与链接一致性 | Tools/scripts/verify_book_audits.py；[VERIFICATION.md](VERIFICATION.md) | 138/138，0 错误 |
+| 分数与链接一致性 | maintaining/Tools/scripts/verify_book_audits.py；[VERIFICATION.md](VERIFICATION.md) | 138/138，0 错误 |
 
 ## 复现
 
 ```bash
-python3 Tools/scripts/test_audit_scripts.py
-python3 Tools/scripts/audit_six_books.py
-python3 Tools/scripts/verify_book_audits.py
-python3 Tools/scripts/render_book_audit.py
+python3 maintaining/Tools/scripts/test_audit_scripts.py
+python3 maintaining/Tools/scripts/audit_six_books.py
+python3 maintaining/Tools/scripts/verify_book_audits.py
+python3 maintaining/Tools/scripts/render_book_audit.py
 ```
 
 评估是对当前文本快照的编辑判断；书稿改动后应重新审读相关章节，不应沿用旧分。

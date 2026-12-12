@@ -87,6 +87,6 @@ intent_queries:
 - [随身卡、问题导航与可选记录](Appendix_Quick_Reference.md)
 - [Sonus修订记录](SONUS_RECOMMENDATIONS.md)
 - [系列来源与可信度说明](../EVIDENCE_GUIDE.md)
-- [危机资源清单](../../规范/CRISIS_RESOURCES.md)
+- [危机资源清单](../../maintaining/规范/CRISIS_RESOURCES.md)
 
 *姊妹篇：[平静之书](../bop/INDEX.md) · [力量之书](../bos/INDEX.md) · [孤独之书](../bol/INDEX.md) · [意义之书](../bom/INDEX.md) · [创造之书](../boc/INDEX.md) · [时间之书](../bot/INDEX.md)*

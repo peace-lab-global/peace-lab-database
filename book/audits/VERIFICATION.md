@@ -22,7 +22,7 @@
 
 ## 二、覆盖与结构验证
 
-`python3 Tools/scripts/verify_book_audits.py` 最终输出：
+`python3 maintaining/Tools/scripts/verify_book_audits.py` 最终输出：
 
 ```text
 valid: true
@@ -52,7 +52,7 @@ book_totals:
 
 ## 三、回归测试
 
-`python3 Tools/scripts/test_audit_scripts.py`：6/6 通过。
+`python3 maintaining/Tools/scripts/test_audit_scripts.py`：6/6 通过。
 
 - 10 个等级边界；
 - 七维乘数之和为 20，满分 100；
