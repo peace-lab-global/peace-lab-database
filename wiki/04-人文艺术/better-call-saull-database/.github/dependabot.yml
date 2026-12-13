@@ -1,0 +1,11 @@
+# Dependabot 配置 - 保持 GitHub Actions 更新
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "ci"
+    labels:
+      - "dependencies"

@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbs.db
+Thumbs.db
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node (for docsify build if needed)
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.bak
+*.temp
+
+# Cleanup backups (临时备份目录,清理验证后可删除)
+.cleanup-backup/
+
+# Environment
+.env
+.env.*
+venv/
+.venv/
+
+# Tool metadata
+.claude/
+.crush/
+
+# Exports
+exports/

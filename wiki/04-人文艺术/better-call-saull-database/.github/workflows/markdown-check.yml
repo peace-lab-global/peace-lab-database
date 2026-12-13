@@ -1,0 +1,160 @@
+name: Markdown Link & Lint Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # 本文件曾因缩进错误（step 列表混进上一层）整体无法解析，
+  # Actions 直接不跑这个 workflow，所有门禁静默失效。留一道自检。
+  ci-selfcheck:
+    name: 校验 workflow 语法
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 解析全部 workflow
+        run: |
+          pip install pyyaml --quiet
+          python3 - <<'PY'
+          import pathlib, sys, yaml
+
+          bad = False
+          for f in sorted(pathlib.Path('.github/workflows').glob('*.y*ml')):
+              try:
+                  yaml.safe_load(f.read_text())
+                  print(f'OK   {f}')
+              except Exception as e:
+                  bad = True
+                  print(f'FAIL {f}: {e}')
+          sys.exit(1 if bad else 0)
+          PY
+
+  metadata-validate:
+    name: 校验法规元数据
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 运行 frontmatter 校验
+        run: python3 scripts/export-schema.py --validate-only
+
+  link-check:
+    name: 检查内部链接
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 运行内部链接检查
+        # 单一事实源：与本地一致，使用 scripts/check-links.py
+        # 2026-07-30 死链已清零，此后要求严格为 0。同一脚本还核对侧边栏收录率与
+        # docsify 站点外壳（_404.md、loadSidebar/alias/notFoundPage、插件注册），
+        # 它们失效的表现同样是"链接点不动"，原因却在站点。
+        run: python3 scripts/check-links.py
+
+  site-index-check:
+    name: 检查站点索引是否最新
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 校验 _sidebar.md、_search.json 与封面清单
+        # docs/ 下的索引文件是 scripts/build-site-index.py 的产物且必须入库，
+        # 新增文档却没重新生成会让 Pages 上的侧边栏与搜索漏掉内容。只报错不自动改写。
+        # "有文档没进导航"同样算过期：全量侧边栏是读者唯一的目录，也是
+        # _media/filename-links.js 判定文件名能否解析的路由清单。
+        run: python3 scripts/build-site-index.py --check
+
+  site-scripts-check:
+    name: 校验站点插件脚本
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 设置 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: node --check docs/_media/*.js
+        # 这些插件是站点唯一的执行代码，由 index.html 用 <script> 直接载入。
+        # 少一个括号页面不会有任何提示，只会让相对链接还原、文件名索引、侧边栏折叠
+        # 整块静默消失，读者看到的只是"链接点不动"，所以语法门槛必须硬。
+        # 只查顶层：_media/vendor/ 下是上游产物，改动应当整体替换而非编辑。
+        run: for f in docs/_media/*.js; do node --check "$f"; done
+
+  markdown-lint:
+    name: Markdown 格式检查
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 设置 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 安装 markdownlint-cli
+        # 钉版本：规则集会随小版本新增（如 MD060），装 latest 会让硬门禁在某次
+        # 与仓库无关的 npm 发版后突然变红
+        run: npm install -g markdownlint-cli@0.49.1
+
+      - name: 核心文档硬门禁
+        # 规则覆盖见 .markdownlint.jsonc；docs/_sidebar.md 的放行指令由生成器写入
+        run: markdownlint README.md INDEX.md CONTRIBUTING.md docs/*.md laws/README.md law-cases/README.md forensic-medicine/README.md
+
+      - name: 全仓 Markdown 扫描（告警模式）
+        run: |
+          if markdownlint '**/*.md' --ignore node_modules --ignore .git --ignore .claude --ignore .cleanup-backup --ignore reports; then
+            echo "✅ 全仓 markdownlint 通过"
+          else
+            echo "⚠️ 全仓 markdownlint 仍有存量问题，本次不阻断合并"
+          fi
+
+  stats:
+    name: 项目统计
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成统计报告
+        run: |
+          echo "## 📊 项目统计" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| 模块 | 文件数 | 容量 |" >> $GITHUB_STEP_SUMMARY
+          echo "|------|------:|-----:|" >> $GITHUB_STEP_SUMMARY
+          for d in cemeteries criminal-investigation divorce-affairs drugs elder-law forensic-medicine gambling information-security labor-law law-cases laws legal-media prostitution sex-crimes telecom-fraud; do
+            count=$(find "$d" -type f -name "*.md" 2>/dev/null | wc -l)
+            size=$(du -sh "$d" 2>/dev/null | cut -f1)
+            echo "| $d | $count | $size |" >> $GITHUB_STEP_SUMMARY
+          done
+          total=$(find . -type f -name "*.md" -not -path "./.git/*" -not -path "./.claude/*" -not -path "./.cleanup-backup/*" | wc -l)
+          totalsize=$(du -sh . --exclude=.git --exclude=.claude --exclude=.cleanup-backup 2>/dev/null | cut -f1)
+          echo "| **总计** | **$total** | **$totalsize** |" >> $GITHUB_STEP_SUMMARY
+          cat $GITHUB_STEP_SUMMARY

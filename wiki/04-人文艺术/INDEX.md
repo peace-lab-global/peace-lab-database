@@ -215,6 +215,13 @@ cross_refs:
 
 > 与 `艺术/`、`媒体/`、`文学/` 的分工：本树为**艺术学科本体与课程体系**视角，既有内容为**疗愈应用**视角；本期整体导入，不合并去重。
 
+### 11. ⚖️ 法律知识库与法医学数据库 (better-call-saull-database，导入)
+- [并入说明与目录结构](better-call-saull-database/并入说明.md) — 来源、模块清单、CI 豁免、跨支柱关联与关闭说明（原独立仓库全量并入）
+- [项目索引](better-call-saull-database/INDEX.md) — 法律法规 294 篇、法律案例 220 篇、法医学 82 篇、刑事侦查与 24 个专题（1,100+ 篇）
+- [用户手册](better-call-saull-database/用户手册.md) · [项目总导航](better-call-saull-database/README.md) · [项目评估报告](better-call-saull-database/EVALUATION.md)
+
+> 法律库定位：法学与法医学作为**学科本体**导入；与 `06-临床专题/成瘾`、`02-心智心理`（亲密关系与家庭暴力）、`03-生命科学`（死亡与性学）、`05-实践成长`（自媒体实务）形成交叉引用视角；本期整体导入，不合并去重。
+
 ---
 
 ## 🗺️ 知识图谱

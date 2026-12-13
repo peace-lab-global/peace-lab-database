@@ -1,0 +1,51 @@
+name: Law Updates Monitor
+
+on:
+  schedule:
+    # 每月 1 日 02:00 UTC（北京时间 10:00）
+    - cron: '0 2 1 * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run law updates monitor
+        id: monitor
+        run: |
+          python3 scripts/monitor-law-updates.py > /tmp/law-monitor.md
+          # 到期项/状态异常时 --ci 返回非零，用于决定是否开 issue
+          if python3 scripts/monitor-law-updates.py --ci > /dev/null 2>&1; then
+            echo "needs_attention=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "needs_attention=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Show report
+        run: cat /tmp/law-monitor.md
+
+      - name: Create issue if attention needed
+        if: steps.monitor.outputs.needs_attention == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="法律版本监控提醒 $(date +%Y-%m)"
+          # 同月已有未关闭的监控 issue 则跳过，避免重复
+          EXISTING=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq 'length')
+          if [ "$EXISTING" = "0" ]; then
+            gh issue create --title "$TITLE" --body-file /tmp/law-monitor.md --label "law-monitor" || \
+            gh issue create --title "$TITLE" --body-file /tmp/law-monitor.md
+          else
+            echo "本月监控 issue 已存在，跳过创建。"
+          fi

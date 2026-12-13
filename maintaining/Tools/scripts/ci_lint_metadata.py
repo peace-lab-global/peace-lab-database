@@ -45,6 +45,7 @@ def main():
         'wiki/04-人文艺术/aporia-database/',
         'wiki/04-人文艺术/cinelume-database/',
         'wiki/04-人文艺术/panna-arts-database/',
+        'wiki/04-人文艺术/better-call-saull-database/',
         # fat-looser-database split import (2026-12)
         'wiki/02-心智心理/减脂与体重管理/',
         'wiki/03-生命科学/减脂与体重管理/',

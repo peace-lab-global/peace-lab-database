@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Better Call Saull 法律知识库 —— 法律法规、案例、法医鉴定学、刑事侦查与各专题研究">
+  <title>Better Call Saull - 法律知识库</title>
+  <!--
+    站点资源全部本地 vendor，不走 CDN：
+    避免 CDN 不可达 / 版本漂移（原先 core 钉 4.13.0 而插件不钉）导致整站白屏。
+    升级 docsify 时替换 _media/vendor/ 下文件，并保留 vue.css 中移除 Google Fonts 的改动。
+  -->
+  <link rel="stylesheet" href="_media/vendor/vue.css">
+  <link rel="icon" href="_media/icon.svg">
+  <style>
+    :root {
+      --theme-color: #1890ff;
+      --theme-color-light: rgba(24, 144, 255, 0.1);
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", "Noto Sans CJK SC",
+        sans-serif;
+    }
+    .sidebar-nav > ul > li > a {
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .markdown-section {
+      max-width: 900px;
+    }
+    .app-name-link img {
+      height: 40px;
+    }
+
+    /* ---- 封面专题清单（docs/_coverpage.md 的生成区） ----
+       vue.css 给 .cover a 的样式是 color:inherit 且无下划线，链接画在白底上等于
+       隐形；清单又是生成的，只能在这里补出可点击的观感。末段仍是主题色的成对按钮，
+       由 vue.css 的 .cover-main>p:last-child a 负责。 */
+    .cover-main ul {
+      max-width: 640px;
+    }
+    .cover-main li {
+      display: inline-block;
+      margin: 0 6px 10px;
+    }
+    .cover-main ul a {
+      display: inline-block;
+      padding: 3px 14px;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--theme-color);
+      border: 1px solid rgba(24, 144, 255, 0.45);
+      border-radius: 999px;
+      transition: background-color 0.15s ease-out, border-color 0.15s ease-out;
+    }
+    .cover-main ul a:hover {
+      background: var(--theme-color-light);
+      border-color: var(--theme-color);
+    }
+
+    /* ---- 法规元数据卡片（_media/frontmatter.js） ---- */
+    .fm-card {
+      width: 100%;
+      margin: 1.2em 0 1.8em;
+      border-collapse: collapse;
+      font-size: 0.92em;
+      background: var(--theme-color-light);
+      border-left: 4px solid var(--theme-color);
+    }
+    .fm-card th,
+    .fm-card td {
+      padding: 0.4em 0.8em;
+      border: 0;
+      border-bottom: 1px solid rgba(24, 144, 255, 0.12);
+      text-align: left;
+      vertical-align: top;
+    }
+    .fm-card tr:last-child th,
+    .fm-card tr:last-child td {
+      border-bottom: 0;
+    }
+    .fm-card th {
+      width: 7em;
+      font-weight: 600;
+      color: #5a5a5a;
+      white-space: nowrap;
+    }
+
+    /* ---- 全量搜索（_media/search.js） ---- */
+    .site-search {
+      padding: 0.8em 1.2rem 0.4em;
+    }
+    .ss-field {
+      position: relative;
+    }
+    .ss-input {
+      width: 100%;
+      padding: 0.5em 3.2em 0.5em 0.7em;
+      font-size: 14px;
+      color: inherit;
+      background: #fff;
+      border: 1px solid #e3e3e3;
+      border-radius: 4px;
+      outline: none;
+    }
+    .ss-input:focus {
+      border-color: var(--theme-color);
+      box-shadow: 0 0 0 2px var(--theme-color-light);
+    }
+    .ss-kbd {
+      position: absolute;
+      top: 50%;
+      right: 0.5em;
+      transform: translateY(-50%);
+      font-size: 11px;
+      color: #bbb;
+      border: 0;
+      background: none;
+    }
+    /*
+     * 侧边栏只有 300px（内容宽 240px），一条结果 = 标题 1~2 行 + 路径 2 行 +
+     * 摘要若干行，实测 160~182px。原来的 42vh 在 900px 高的桌面上只装得下 2.3
+     * 条，翻页等于盲滚，而搜索是 997 篇文档的主导航。摘要夹到 3 行、面板放到
+     * 68vh（并设上限，超高屏不至于把面板拉成一堵墙），一屏 4~5 条。
+     * 路径不夹：两篇同名文档要靠模块路径区分，宁可多占一行。
+     */
+    .ss-results {
+      max-height: min(68vh, 620px);
+      overflow-y: auto;
+      margin-top: 0.4em;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      background: #fff;
+    }
+    .ss-item {
+      display: block;
+      padding: 0.5em 0.7em;
+      border-bottom: 1px solid #f4f4f4;
+      text-decoration: none !important;
+      color: inherit;
+    }
+    .ss-item:last-of-type {
+      border-bottom: 0;
+    }
+    .ss-item:hover,
+    .ss-item.is-active {
+      background: var(--theme-color-light);
+    }
+    .ss-title {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #34495b;
+    }
+    .ss-meta {
+      display: block;
+      margin-top: 2px;
+      font-size: 11px;
+      color: #a0a0a0;
+      word-break: break-all;
+    }
+    .ss-snip {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      overflow: hidden;
+      margin-top: 3px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #757575;
+    }
+    .ss-item mark,
+    .ss-snip mark {
+      padding: 0 1px;
+      background: #ffe58f;
+      color: inherit;
+    }
+    .ss-empty,
+    .ss-foot {
+      padding: 0.6em 0.7em;
+      font-size: 12px;
+      color: #999;
+    }
+    /* 空结果的索引边界说明。父级 .ss-empty 是 #999，链接不另上色就看不出可点 */
+    .ss-empty-note {
+      margin: 0.45em 0 0;
+      line-height: 1.65;
+    }
+    .ss-empty-note a {
+      color: var(--theme-color);
+      text-decoration: none;
+      border-bottom: 1px dashed currentColor;
+    }
+    .ss-foot {
+      border-top: 1px solid #f0f0f0;
+      text-align: right;
+    }
+    /* 未命中路由的正文由 docs/_404.md 提供，走 .markdown-section 的通用样式 */
+    .markdown-section code {
+      padding: 1px 5px;
+      font-size: 0.85em;
+      border: 1px solid #ddd;
+      border-bottom-width: 2px;
+      border-radius: 3px;
+    }
+
+    /* ---- 目录清单兜底（_media/search.js） ---- */
+    .ss-dir h1 {
+      margin: 0 0 0.2em;
+      font-size: 1.5em;
+    }
+    .ss-dir h2 {
+      margin: 1.8em 0 0.4em;
+      font-size: 1.15em;
+    }
+    .ss-dir-crumb {
+      margin: 0 0 1.2em;
+      font-size: 0.88em;
+      color: #8a8a8a;
+    }
+    .ss-dir-list {
+      margin: 0;
+      padding-left: 0;
+      list-style: none;
+    }
+    .ss-dir-list li {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1.2em;
+      margin: 0;
+      padding: 0.42em 0;
+      border-bottom: 1px solid #f2f2f2;
+    }
+    .ss-dir-list a {
+      flex: 1 1 auto;
+      min-width: 0;
+      font-weight: 500;
+    }
+    .ss-dir-path {
+      flex: 0 0 auto;
+      font-size: 0.8em;
+      color: #b0b0b0;
+      word-break: break-all;
+      text-align: right;
+    }
+    .ss-dir-github {
+      margin-top: 1.8em;
+      font-size: 0.88em;
+    }
+
+    /* ---- 行内代码文件名链接（_media/filename-links.js） ----
+       vue.css 的 .markdown-section code 自带 color:#e96900，比 .markdown-section a 的
+       主题色更贴合元素本身，包一层 <a> 之后文件名仍是橙色代码，读者看不出可点。
+       下划线不动：正文里 [文本](链接) 一直是带下划线的，这里保持一致。 */
+    .markdown-section a > code {
+      color: var(--theme-color);
+    }
+
+    /* ---- 侧边栏树折叠（_media/sidebar-tree.js） ---- */
+    .sidebar-nav li.st-branch > ul {
+      display: none;
+    }
+    .sidebar-nav li.st-branch.open > ul {
+      display: block;
+    }
+    .sidebar-nav li.st-branch::before {
+      content: '\25b8'; /* ▸ */
+      display: inline-block;
+      margin-right: 4px;
+      font-size: 0.75em;
+      color: #b0b0b0;
+      cursor: pointer;
+      transition: transform 0.15s ease-out;
+    }
+    .sidebar-nav li.st-branch.open::before {
+      transform: rotate(90deg);
+    }
+    .sidebar-nav li.st-branch > p {
+      cursor: pointer;
+    }
+
+    /* ---- 移动端（vue.css 的断点同为 768px） ---- */
+    @media screen and (max-width: 768px) {
+      /*
+       * iOS Safari 聚焦 font-size < 16px 的输入框时会自动放大整页，且失焦后不回落，
+       * 读者点一下搜索框就把正文顶歪了。14px 的输入框实测高 32px，也够不到
+       * 44px 的拇指点击区，所以这两条一起在移动端修。
+       */
+      .ss-input {
+        font-size: 16px;
+        padding: 0.62em 3.4em 0.62em 0.7em;
+      }
+      /* 折叠箭头是纯 ::before 字符，热区只有字形那么宽；移动端补出可点边缘 */
+      .sidebar-nav li.st-branch::before {
+        padding: 0.5em 0.6em 0.5em 0.3em;
+        margin-left: -0.3em;
+      }
+      /*
+       * 树的一行是 line-height: 30px + 链接无 padding，相邻两条链接之间没有空隙，
+       * 拇指按不准（iOS 建议 44pt、Android 48dp）。补上下内边距到约 40px，
+       * 密度不至于崩掉，误触明显减少。
+       */
+      .sidebar-nav a {
+        padding-top: 0.35em;
+        padding-bottom: 0.35em;
+      }
+      /*
+       * 390px 宽实测一条搜索结果 182px（标题 2 行 + 路径 2 行 + 摘要 5 行），
+       * 而面板 max-height 是 42vh ≈ 354px，一屏只见两条，翻页等于盲滚。
+       * 摘要夹到 2 行、路径夹到 1 行，面板放到 60vh，一屏 4~5 条。
+       */
+      .ss-results {
+        max-height: 60vh;
+      }
+      .ss-meta {
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+      }
+      .ss-snip {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+        overflow: hidden;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">加载中...</div>
+  <script>
+    window.$docsify = {
+      name: 'Better Call Saull',
+      repo: 'https://github.com/better-call-saull/better-call-saull-database',
+      // 以仓库根目录为内容根，_sidebar 链接直接指向各模块目录
+      basePath: '../',
+      loadSidebar: 'docs/_sidebar.md',
+      // 侧边栏加载器（_loadSideAndNav → Wn）从当前路径逐级上溯拼
+      // getFile(父目录 + 'docs/_sidebar.md')。上溯本身没问题，问题是它只在某一跳
+      // 取成功时才回调渲染，取不到就静默结束。这里用别名把任意前缀的
+      // docs/_sidebar.md 收敛到唯一一份，第一跳即命中，少一次必然 404 的请求。
+      // 别名在 basePath 拼接之前生效，所以值写成 /docs/... 仍会带上 ../，
+      // 站点挂在子路径（如 GitHub Pages 的 /repo/docs/）下同样解析正确。
+      alias: { '.*/docs/_sidebar\\.md': '/docs/_sidebar.md' },
+      coverpage: 'docs/_coverpage.md',
+      // 未命中的路由必须有内容页，见 docs/_404.md：docsify 的 _renderMain 在内容为
+      // 空时直接 return，既不渲染侧边栏也不触发 doneEach，读者一旦走错地址就
+      // 连同侧边栏、搜索框、折叠状态一起失去。给一个真实页面才能走回正常分支。
+      notFoundPage: 'docs/_404.md',
+      logo: 'docs/_media/icon.svg',
+      themeColor: '#1890ff',
+      auto2top: true,
+      // 侧边栏是由 scripts/build-site-index.py 生成的全量树（997 篇）；折叠由
+      // _media/sidebar-tree.js 实现（docsify 核心没有折叠，sidebarDisplayLevel
+      // 之类的键属于第三方插件，写在这里不会生效）
+      externalLinkTarget: '_blank',
+      externalLinkRel: 'noopener noreferrer',
+      pagination: {
+        previousText: '上一篇',
+        nextText: '下一篇',
+        crossChapter: true
+      },
+      // 必须用包装函数：本段脚本先于插件文件执行，直接取 window 上的引用会是 undefined
+      plugins: [
+        function (hook, vm) { window.DocsifyFrontmatterCard(hook, vm); },
+        function (hook, vm) { window.DocsifySiteSearch(hook, vm); },
+        function (hook, vm) { window.DocsifySidebarTree(hook, vm); },
+        function (hook, vm) { window.DocsifyFilenameLinks(hook, vm); },
+        function (hook, vm) { window.DocsifyRelativeLinks(hook, vm); }
+      ]
+    };
+  </script>
+  <script src="_media/frontmatter.js"></script>
+  <script src="_media/search.js"></script>
+  <script src="_media/sidebar-tree.js"></script>
+  <script src="_media/filename-links.js"></script>
+  <script src="_media/relative-links.js"></script>
+  <script src="_media/vendor/docsify.min.js"></script>
+  <script src="_media/vendor/docsify-pagination.min.js"></script>
+</body>
+</html>
