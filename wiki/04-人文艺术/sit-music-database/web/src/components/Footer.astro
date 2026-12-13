@@ -1,0 +1,46 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-black text-white">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 py-16 md:py-24">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
+      <!-- Brand -->
+      <div class="md:col-span-1">
+        <h3 class="font-display text-2xl md:text-3xl font-bold mb-4">
+          SIT Music
+        </h3>
+        <p class="text-neutral-400 text-sm leading-relaxed max-w-xs">
+          按照专业音乐院校完整知识体系构建的开放音乐学习资源库。
+        </p>
+      </div>
+
+      <!-- Links -->
+      <div>
+        <h4 class="label text-neutral-500 mb-4">导航</h4>
+        <ul class="space-y-2">
+          <li><a href="/" class="text-neutral-300 hover:text-white border-b-0 transition-colors">首页</a></li>
+          <li><a href="/00-music-fundamentals" class="text-neutral-300 hover:text-white border-b-0 transition-colors">基本乐理</a></li>
+          <li><a href="/01-sight-singing-and-ear-training" class="text-neutral-300 hover:text-white border-b-0 transition-colors">视唱练耳</a></li>
+          <li><a href="/02-music-performance" class="text-neutral-300 hover:text-white border-b-0 transition-colors">音乐表演</a></li>
+        </ul>
+      </div>
+
+      <!-- Meta -->
+      <div>
+        <h4 class="label text-neutral-500 mb-4">关于</h4>
+        <ul class="space-y-2">
+          <li><a href="https://github.com/sit-music/sit-music-database" class="text-neutral-300 hover:text-white border-b-0 transition-colors">GitHub</a></li>
+          <li><span class="text-neutral-500 text-sm">CC BY-SA 4.0</span></li>
+          <li><span class="text-neutral-500 text-sm">{year} SIT Music</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-16 pt-8 border-t border-neutral-800">
+      <p class="text-neutral-600 text-xs font-sans tracking-wide">
+        SIT Music Knowledge Database · An open music knowledge base structured around the complete conservatory curriculum.
+      </p>
+    </div>
+  </div>
+</footer>

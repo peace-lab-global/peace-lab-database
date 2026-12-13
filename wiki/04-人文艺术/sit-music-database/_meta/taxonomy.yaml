@@ -1,0 +1,528 @@
+# 音乐知识数据库 — 学科分类法（Taxonomy）
+# 用途：定义知识的层级关系，支持下游检索、推荐和 AI 训练
+# 维护规则：每新增文档必须在此注册
+
+version: "2.3"
+last_updated: "2026-08-26"
+
+taxonomy:
+  - id: "00"
+    name_zh: 基本乐理
+    name_en: Music Fundamentals
+    description: 所有音乐学科的基础理论前置知识
+    difficulty_base: beginner
+    children:
+      - id: "00-01"
+        name_zh: 记谱法
+        name_en: Notation
+        file: 00-Music-Fundamentals/01-Notation/notation-systems.md
+        tags: [五线谱, 简谱, 图形记谱, tablature]
+        children:
+          - { id: "00-01-01", name_zh: 简谱与工尺谱, name_en: Jianpu and Gongche Notation, file: "00-Music-Fundamentals/01-Notation/jianpu-and-gongche.md", tags: [首调唱名, 板眼, 减字谱, 中国记谱法] }
+          - { id: "00-01-02", name_zh: 读谱实战指南, name_en: Score Reading Practice, file: "00-Music-Fundamentals/01-Notation/score-reading-practice.md", tags: [读谱, 视奏, 移调乐器, 内心听觉] }
+      - id: "00-02"
+        name_zh: 音程
+        name_en: Intervals
+        file: 00-Music-Fundamentals/02-Intervals/intervals.md
+        tags: [度数, 协和, 不协和, 转位]
+        children:
+          - { id: "00-02-01", name_zh: 音程听辨方法指南, name_en: Interval Ear Training, file: "00-Music-Fundamentals/02-Intervals/interval-ear-training-guide.md", tags: [音程听辨, 参照歌曲, 纯律, 五度相生律] }
+      - id: "00-03"
+        name_zh: 调与调性
+        name_en: Keys and Tonality
+        file: 00-Music-Fundamentals/03-Keys-and-Tonality/keys-and-tonality.md
+        tags: [调号, 大调, 小调, 转调, 调性]
+        children:
+          - { id: "00-03-01", name_zh: 教会调式, name_en: Church Modes, file: "00-Music-Fundamentals/03-Keys-and-Tonality/church-modes.md", tags: [中古调式, 多利亚, 混合利底亚, 格里高利圣咏] }
+          - { id: "00-03-02", name_zh: 中国五声调式与宫调基础, name_en: Chinese Pentatonic Modes, file: "00-Music-Fundamentals/03-Keys-and-Tonality/chinese-pentatonic-modes.md", tags: [宫商角徵羽, 三分损益, 同宫系统, 七声音阶] }
+          - { id: "00-03-03", name_zh: 调关系与转调基础, name_en: Key Relationships and Modulation, file: "00-Music-Fundamentals/03-Keys-and-Tonality/key-relationships.md", tags: [五度圈, 近关系调, 转调, 移宫] }
+      - id: "00-04"
+        name_zh: 拍号与速度
+        name_en: Time Signatures and Tempo
+        file: 00-Music-Fundamentals/04-Time-Signatures-and-Tempo/time-and-tempo.md
+        tags: [拍号, 速度标记, BPM, 节拍器]
+        children:
+          - { id: "00-04-01", name_zh: 常用节奏型分类, name_en: Rhythm Patterns, file: "00-Music-Fundamentals/04-Time-Signatures-and-Tempo/rhythm-patterns.md", tags: [节奏型, 切分音, 附点节奏, 三连音] }
+          - { id: "00-04-02", name_zh: 板腔体与板式, name_en: Banqiang System and Banshi, file: "00-Music-Fundamentals/04-Time-Signatures-and-Tempo/banqiang-and-banshi.md", tags: [板腔体, 板式, 板眼, 曲牌体] }
+      - id: "00-05"
+        name_zh: 音乐术语大全
+        name_en: Musical Terms Glossary
+        file: 00-Music-Fundamentals/05-Musical-Terms/musical-terms-glossary.md
+        tags: [意大利语, 德语, 法语, 速度术语, 力度术语, 表情术语]
+      - id: "00-06"
+        name_zh: 和声学基础
+        name_en: Harmony Primer
+        children:
+          - { id: "00-06-01", name_zh: 和声学导论, name_en: Introduction to Harmony, file: "00-Music-Fundamentals/06-Harmony-Primer/harmony-introduction.md", tags: [三和弦, 功能进行, 终止式, 调内和弦] }
+          - { id: "00-06-02", name_zh: 协和理论, name_en: Consonance and Dissonance, file: "00-Music-Fundamentals/06-Harmony-Primer/consonance-dissonance.md", tags: [泛音列, 频率比, 拍音, 音腔] }
+      - id: "00-07"
+        name_zh: 旋律基础
+        name_en: Melody Basics
+        children:
+          - { id: "00-07-01", name_zh: 旋律写作基础, name_en: Melody Writing Basics, file: "00-Music-Fundamentals/07-Melody-Basics/melody-writing-basics.md", tags: [动机, 乐句, 级进跳进, 起承转合] }
+          - { id: "00-07-02", name_zh: 中国旋法特征, name_en: Chinese Melodic Idioms, file: "00-Music-Fundamentals/07-Melody-Basics/chinese-melodic-idioms.md", tags: [腔音, 润腔, 鱼咬尾, 加花] }
+
+  - id: "01"
+    name_zh: 视唱练耳基础
+    name_en: Sight-Singing and Ear Training
+    description: 所有音乐专业的公共基础课
+    difficulty_base: beginner
+    prerequisite: ["00"]
+    children:
+      - id: "01-00"
+        name_zh: 什么是音乐
+        name_en: What is Music
+        file: 01-Sight-Singing-and-Ear-Training/what-is-music.md
+        tags: [音乐定义, 音乐本质]
+      - id: "01-01"
+        name_zh: 音高训练
+        name_en: Pitch Training
+        children:
+          - id: "01-01-01"
+            name_zh: 声音的属性
+            name_en: Sound Properties
+            file: 01-Sight-Singing-and-Ear-Training/01-Pitch-Training/sound-properties.md
+            tags: [频率, 振幅, 波形, 泛音]
+          - id: "01-01-02"
+            name_zh: 音高与音名
+            name_en: Pitch and Note Names
+            file: 01-Sight-Singing-and-Ear-Training/01-Pitch-Training/pitch-and-note-names.md
+            tags: [唱名, 音名, 十二平均律]
+      - id: "01-02"
+        name_zh: 节奏训练
+        name_en: Rhythm Training
+        file: 01-Sight-Singing-and-Ear-Training/02-Rhythm-Training/rhythm-and-meter.md
+        tags: [拍号, 节奏型, 律动]
+      - id: "01-03"
+        name_zh: 旋律听写
+        name_en: Melodic Dictation
+        file: 01-Sight-Singing-and-Ear-Training/03-Melodic-Dictation/melodic-dictation.md
+        tags: [听写, 旋律, 音高记忆]
+      - id: "01-04"
+        name_zh: 和声听辨
+        name_en: Harmonic Ear Training
+        file: 01-Sight-Singing-and-Ear-Training/04-Harmonic-Ear-Training/harmonic-ear-training.md
+        tags: [和弦辨别, 和声色彩]
+      - id: "01-05"
+        name_zh: 读谱基础
+        name_en: Score Reading
+        file: 01-Sight-Singing-and-Ear-Training/05-Score-Reading/musical-elements.md
+        tags: [旋律, 和声, 节奏, 音色, 力度, 织体]
+
+  - id: "02"
+    name_zh: 音乐表演
+    name_en: Music Performance
+    description: 乐器演奏与声乐表演技术
+    difficulty_base: intermediate
+    prerequisite: ["00", "01"]
+    children:
+      - id: "02-01"
+        name_zh: 声乐
+        name_en: Vocal
+        file: 02-Music-Performance/01-Vocal/vocal-overview.md
+        tags: [美声, 民族唱法, 流行唱法, 音乐剧]
+      - id: "02-02"
+        name_zh: 键盘乐器
+        name_en: Keyboard Instruments
+        children:
+          - id: "02-02-01"
+            name_zh: 钢琴
+            name_en: Piano
+            file: 02-Music-Performance/02-Keyboard-Instruments/01-Piano/piano.md
+            tags: [钢琴, 演奏技法, 踏板, 练习方法]
+          - id: "02-02-02"
+            name_zh: 手风琴
+            name_en: Accordion
+            file: 02-Music-Performance/02-Keyboard-Instruments/02-Accordion/accordion.md
+          - id: "02-02-03"
+            name_zh: 管风琴
+            name_en: Organ
+            file: 02-Music-Performance/02-Keyboard-Instruments/03-Organ/organ.md
+          - id: "02-02-04"
+            name_zh: 电子键盘
+            name_en: Electronic Keyboard
+            file: 02-Music-Performance/02-Keyboard-Instruments/04-Electronic-Keyboard/electronic-keyboard.md
+          - id: "02-02-05"
+            name_zh: 合成器
+            name_en: Synthesizer
+            file: 02-Music-Performance/02-Keyboard-Instruments/05-Synthesizer/synthesizer.md
+            tags: [合成器, 音色设计, 模块合成, 减法合成]
+      - id: "02-03"
+        name_zh: 弦乐器
+        name_en: String Instruments
+        children:
+          - id: "02-03-01"
+            name_zh: 提琴族
+            name_en: Violin Family
+            children:
+              - { id: "02-03-01-01", name_zh: 小提琴, name_en: Violin, file: "02-Music-Performance/03-String-Instruments/01-Violin-Family/01-Violin/violin.md" }
+              - { id: "02-03-01-02", name_zh: 中提琴, name_en: Viola, file: "02-Music-Performance/03-String-Instruments/01-Violin-Family/02-Viola/viola.md" }
+              - { id: "02-03-01-03", name_zh: 大提琴, name_en: Cello, file: "02-Music-Performance/03-String-Instruments/01-Violin-Family/03-Cello/cello.md" }
+              - { id: "02-03-01-04", name_zh: 低音提琴, name_en: Double Bass, file: "02-Music-Performance/03-String-Instruments/01-Violin-Family/04-Double-Bass/double-bass.md" }
+          - id: "02-03-02"
+            name_zh: 吉他族
+            name_en: Guitar Family
+            children:
+              - { id: "02-03-02-00", name_zh: 吉他族概述, name_en: Guitar Family Overview, file: "02-Music-Performance/03-String-Instruments/02-Guitar-Family/guitar-family-overview.md" }
+              - { id: "02-03-02-01", name_zh: 古典吉他, name_en: Classical Guitar, file: "02-Music-Performance/03-String-Instruments/02-Guitar-Family/01-Classical-Guitar/classical-guitar.md" }
+              - { id: "02-03-02-02", name_zh: 民谣吉他, name_en: Acoustic Guitar, file: "02-Music-Performance/03-String-Instruments/02-Guitar-Family/02-Acoustic-Guitar/acoustic-guitar.md" }
+              - { id: "02-03-02-03", name_zh: 电吉他, name_en: Electric Guitar, file: "02-Music-Performance/03-String-Instruments/02-Guitar-Family/03-Electric-Guitar/electric-guitar.md" }
+              - { id: "02-03-02-04", name_zh: 电贝斯, name_en: Bass Guitar, file: "02-Music-Performance/03-String-Instruments/02-Guitar-Family/04-Bass-Guitar/bass-guitar.md" }
+              - { id: "02-03-02-05", name_zh: 尤克里里, name_en: Ukulele, file: "02-Music-Performance/03-String-Instruments/02-Guitar-Family/05-Ukulele/ukulele.md" }
+          - id: "02-03-03"
+            name_zh: 竖琴
+            name_en: Harp
+            file: 02-Music-Performance/03-String-Instruments/03-Harp/harp.md
+          - id: "02-03-04"
+            name_zh: 中国民乐弦乐器
+            name_en: Chinese String Instruments
+            children:
+              - { id: "02-03-04-01", name_zh: 二胡, name_en: Erhu, file: "02-Music-Performance/03-String-Instruments/04-Chinese-String-Instruments/01-Erhu/erhu.md" }
+              - { id: "02-03-04-02", name_zh: 琵琶, name_en: Pipa, file: "02-Music-Performance/03-String-Instruments/04-Chinese-String-Instruments/02-Pipa/pipa.md" }
+              - { id: "02-03-04-03", name_zh: 古筝, name_en: Guzheng, file: "02-Music-Performance/03-String-Instruments/04-Chinese-String-Instruments/03-Guzheng/guzheng.md" }
+      - id: "02-04"
+        name_zh: 木管乐器
+        name_en: Woodwind Instruments
+        children:
+          - { id: "02-04-01", name_zh: 长笛, name_en: Flute, file: "02-Music-Performance/04-Woodwind-Instruments/01-Flute/flute.md" }
+          - { id: "02-04-02", name_zh: 双簧管, name_en: Oboe, file: "02-Music-Performance/04-Woodwind-Instruments/02-Oboe/oboe.md" }
+          - { id: "02-04-03", name_zh: 单簧管, name_en: Clarinet, file: "02-Music-Performance/04-Woodwind-Instruments/03-Clarinet/clarinet.md" }
+          - { id: "02-04-04", name_zh: 大管, name_en: Bassoon, file: "02-Music-Performance/04-Woodwind-Instruments/04-Bassoon/bassoon.md" }
+          - { id: "02-04-05", name_zh: 萨克斯, name_en: Saxophone, file: "02-Music-Performance/04-Woodwind-Instruments/05-Saxophone/saxophone.md" }
+          - { id: "02-04-06", name_zh: 中国民乐管乐, name_en: Chinese Woodwinds, file: "02-Music-Performance/04-Woodwind-Instruments/06-Chinese-Woodwinds/chinese-woodwinds.md", tags: [笛子, 箫, 唢呐, 笙] }
+          - { id: "02-04-07", name_zh: 木管演奏大师与经典录音, name_en: Woodwind Performance Masters, file: "02-Music-Performance/04-Woodwind-Instruments/woodwind-performance-masters.md", tags: [朗帕尔, 霍利格, 布莱默, 经典录音] }
+      - id: "02-05"
+        name_zh: 铜管乐器
+        name_en: Brass Instruments
+        children:
+          - { id: "02-05-01", name_zh: 圆号, name_en: French Horn, file: "02-Music-Performance/05-Brass-Instruments/01-French-Horn/french-horn.md" }
+          - { id: "02-05-02", name_zh: 小号, name_en: Trumpet, file: "02-Music-Performance/05-Brass-Instruments/02-Trumpet/trumpet.md" }
+          - { id: "02-05-03", name_zh: 长号, name_en: Trombone, file: "02-Music-Performance/05-Brass-Instruments/03-Trombone/trombone.md" }
+          - { id: "02-05-04", name_zh: 大号, name_en: Tuba, file: "02-Music-Performance/05-Brass-Instruments/04-Tuba/tuba.md" }
+          - { id: "02-05-05", name_zh: 铜管演奏大师与经典录音, name_en: Brass Performance Masters, file: "02-Music-Performance/05-Brass-Instruments/brass-performance-masters.md", tags: [布莱恩, 马萨利斯, 经典录音] }
+      - id: "02-06"
+        name_zh: 打击乐器
+        name_en: Percussion
+        children:
+          - { id: "02-06-01", name_zh: 定音鼓, name_en: Timpani, file: "02-Music-Performance/06-Percussion/01-Timpani/timpani.md" }
+          - { id: "02-06-02", name_zh: 小军鼓, name_en: Snare Drum, file: "02-Music-Performance/06-Percussion/02-Snare-Drum/snare-drum.md" }
+          - { id: "02-06-03", name_zh: 马林巴, name_en: Marimba, file: "02-Music-Performance/06-Percussion/03-Marimba/marimba.md" }
+          - { id: "02-06-04", name_zh: 爵士鼓, name_en: Drum Set, file: "02-Music-Performance/06-Percussion/04-Drum-Set/drum-set.md" }
+          - { id: "02-06-05", name_zh: 中国打击乐, name_en: Chinese Percussion, file: "02-Music-Performance/06-Percussion/05-Chinese-Percussion/chinese-percussion.md" }
+          - { id: "02-06-06", name_zh: 打击乐演奏大师与经典录音, name_en: Percussion Performance Masters, file: "02-Music-Performance/06-Percussion/percussion-performance-masters.md", tags: [格拉辛格, 安倍圭子, 经典录音] }
+      - id: "02-07"
+        name_zh: 室内乐
+        name_en: Chamber Music
+        children:
+          - { id: "02-07-01", name_zh: 室内乐概述, name_en: Chamber Music Overview, file: "02-Music-Performance/07-Chamber-Music/chamber-music-overview.md" }
+          - { id: "02-07-02", name_zh: 室内乐实践指南, name_en: Chamber Music Guide, file: "02-Music-Performance/07-Chamber-Music/chamber-music-guide.md", tags: [弦乐四重奏, 钢琴三重奏, 排练方法] }
+      - id: "02-08"
+        name_zh: 乐队合奏
+        name_en: Ensemble
+        children:
+          - { id: "02-08-01", name_zh: 乐队合奏概述, name_en: Ensemble Overview, file: "02-Music-Performance/08-Ensemble/ensemble-overview.md" }
+          - { id: "02-08-02", name_zh: 乐队合奏实践, name_en: Ensemble Performance Practice, file: "02-Music-Performance/08-Ensemble/ensemble-performance-practice.md", tags: [交响乐团, 管乐团, 排练, 声部平衡] }
+
+  - id: "03"
+    name_zh: 作曲与作曲技术理论
+    name_en: Composition and Music Theory
+    description: 作曲技法与音乐理论体系
+    difficulty_base: intermediate
+    prerequisite: ["00", "01"]
+    children:
+      - { id: "03-01", name_zh: 作曲基础, name_en: Composition Fundamentals, file: "03-Composition-and-Music-Theory/01-Composition-Fundamentals/composition-fundamentals.md" }
+      - id: "03-02"
+        name_zh: 和声学
+        name_en: Harmony
+        children:
+          - { id: "03-02-01", name_zh: 和弦基础, name_en: Chord Fundamentals, file: "03-Composition-and-Music-Theory/02-Harmony/chord-fundamentals.md" }
+          - { id: "03-02-02", name_zh: 调式与音阶, name_en: Modes and Scales, file: "03-Composition-and-Music-Theory/02-Harmony/modes-and-scales.md" }
+          - { id: "03-02-03", name_zh: 和声进行, name_en: Harmonic Progression, file: "03-Composition-and-Music-Theory/02-Harmony/harmonic-progression.md" }
+      - id: "03-03"
+        name_zh: 曲式与作品分析
+        name_en: Form and Analysis
+        file: 03-Composition-and-Music-Theory/03-Form-and-Analysis/musical-form-analysis.md
+        children:
+          - { id: "03-03-01", name_zh: 巴赫英国组曲赏析, name_en: Bach English Suites Analysis, file: "03-Composition-and-Music-Theory/03-Form-and-Analysis/bach-english-suites-analysis.md", tags: [巴赫, 巴洛克, 舞曲套曲, 作品分析] }
+      - { id: "03-04", name_zh: 配器法, name_en: Orchestration, file: "03-Composition-and-Music-Theory/04-Orchestration/orchestration.md" }
+      - { id: "03-05", name_zh: 对位法, name_en: Counterpoint, file: "03-Composition-and-Music-Theory/05-Counterpoint/counterpoint.md" }
+      - { id: "03-06", name_zh: 现代作曲技法, name_en: Modern Composition Techniques, file: "03-Composition-and-Music-Theory/06-Modern-Composition-Techniques/modern-techniques.md" }
+      - { id: "03-07", name_zh: 电子音乐作曲, name_en: Electronic Music Composition, file: "03-Composition-and-Music-Theory/07-Electronic-Music-Composition/electronic-music-composition.md" }
+      - { id: "03-08", name_zh: 影视配乐, name_en: Film Scoring, file: "03-Composition-and-Music-Theory/08-Film-Scoring/film-scoring.md" }
+      - { id: "03-09", name_zh: 歌曲创作, name_en: Songwriting, file: "03-Composition-and-Music-Theory/09-Songwriting/songwriting.md" }
+
+  - id: "04"
+    name_zh: 音乐学
+    name_en: Musicology
+    description: 音乐史、音乐理论及交叉学科研究
+    difficulty_base: intermediate
+    prerequisite: ["00", "01"]
+    children:
+      - id: "04-01"
+        name_zh: 中国音乐史
+        name_en: Chinese Music History
+        children:
+          - { id: "04-01-01", name_zh: 中国古代音乐, name_en: Ancient Chinese Music, file: "04-Musicology/01-Chinese-Music-History/ancient-music.md" }
+          - { id: "04-01-02", name_zh: 中国近现代音乐, name_en: Modern Chinese Music, file: "04-Musicology/01-Chinese-Music-History/modern-music.md" }
+          - { id: "04-01-03", name_zh: 当代中国音乐, name_en: Contemporary Chinese Music, file: "04-Musicology/01-Chinese-Music-History/contemporary-music.md" }
+      - id: "04-02"
+        name_zh: 西方音乐史
+        name_en: Western Music History
+        children:
+          - { id: "04-02-01", name_zh: 古代与中世纪, name_en: Ancient and Medieval, file: "04-Musicology/02-Western-Music-History/ancient-and-medieval.md" }
+          - { id: "04-02-02", name_zh: 文艺复兴, name_en: Renaissance, file: "04-Musicology/02-Western-Music-History/renaissance.md" }
+          - { id: "04-02-03", name_zh: 巴洛克, name_en: Baroque, file: "04-Musicology/02-Western-Music-History/baroque.md" }
+          - { id: "04-02-04", name_zh: 古典主义, name_en: Classical Period, file: "04-Musicology/02-Western-Music-History/classical-period.md" }
+          - { id: "04-02-05", name_zh: 浪漫主义, name_en: Romanticism, file: "04-Musicology/02-Western-Music-History/romanticism.md" }
+          - { id: "04-02-06", name_zh: 20世纪现代古典, name_en: Modern Classical, file: "04-Musicology/02-Western-Music-History/20th-century/modern-classical.md" }
+          - { id: "04-02-07", name_zh: 爵士乐, name_en: Jazz, file: "04-Musicology/02-Western-Music-History/20th-century/jazz.md" }
+          - { id: "04-02-08", name_zh: 摇滚乐, name_en: Rock Music, file: "04-Musicology/02-Western-Music-History/20th-century/rock-music.md" }
+          - { id: "04-02-09", name_zh: 电子音乐, name_en: Electronic Music, file: "04-Musicology/02-Western-Music-History/20th-century/electronic-music.md" }
+      - id: "04-03"
+        name_zh: 世界音乐
+        name_en: World Music
+        children:
+          - { id: "04-03-01", name_zh: 亚洲音乐, name_en: Asian Music, file: "04-Musicology/03-World-Music/asian-music.md" }
+          - { id: "04-03-02", name_zh: 非洲音乐, name_en: African Music, file: "04-Musicology/03-World-Music/african-music.md" }
+          - { id: "04-03-03", name_zh: 拉丁美洲音乐, name_en: Latin American Music, file: "04-Musicology/03-World-Music/latin-american-music.md" }
+          - { id: "04-03-04", name_zh: 欧洲民间音乐, name_en: European Folk Music, file: "04-Musicology/03-World-Music/european-folk-music.md" }
+      - id: "04-04"
+        name_zh: 音乐美学
+        name_en: Music Aesthetics
+        children:
+          - { id: "04-04-01", name_zh: 音乐美学总论, name_en: Music Aesthetics Overview, file: "04-Musicology/04-Music-Aesthetics/music-aesthetics.md" }
+          - { id: "04-04-02", name_zh: 阿多诺音乐美学, name_en: Adorno Music Aesthetics, file: "04-Musicology/04-Music-Aesthetics/adorno-music-aesthetics.md", tags: [阿多诺, 新音乐哲学, 文化工业, 否定辩证法] }
+      - id: "04-05"
+        name_zh: 民族音乐学
+        name_en: Ethnomusicology
+        children:
+          - { id: "04-05-01", name_zh: 民族音乐学总论, name_en: Ethnomusicology Overview, file: "04-Musicology/05-Ethnomusicology/ethnomusicology.md" }
+          - { id: "04-05-02", name_zh: 数字时代田野工作, name_en: Digital Fieldwork, file: "04-Musicology/05-Ethnomusicology/ethnomusicology-digital-fieldwork.md", tags: [数字人文, 在线田野, 数据库, 远程录音] }
+      - id: "04-06"
+        name_zh: 音乐社会学
+        name_en: Music Sociology
+        children:
+          - { id: "04-06-01", name_zh: 音乐社会学总论, name_en: Music Sociology Overview, file: "04-Musicology/06-Music-Sociology/music-sociology.md" }
+          - { id: "04-06-02", name_zh: 数字时代音乐社会学, name_en: Music Sociology Digital Age, file: "04-Musicology/06-Music-Sociology/music-sociology-digital-age.md", tags: [流媒体, 算法推荐, 数字劳动, 平台经济] }
+      - id: "04-07"
+        name_zh: 音乐心理学
+        name_en: Music Psychology
+        children:
+          - { id: "04-07-01", name_zh: 音乐心理学总论, name_en: Music Psychology Overview, file: "04-Musicology/07-Music-Psychology/music-psychology.md" }
+          - { id: "04-07-02", name_zh: 音乐认知与情绪, name_en: Music Cognition and Emotion, file: "04-Musicology/07-Music-Psychology/music-cognition-emotion.md", tags: [音乐认知, 情绪唤起, 期待理论, 神经美学] }
+      - { id: "04-08", name_zh: 音乐文献学, name_en: Music Bibliography, file: "04-Musicology/08-Music-Bibliography/music-bibliography.md" }
+      - { id: "04-09", name_zh: 流行音乐研究, name_en: Popular Music Studies, file: "04-Musicology/09-Popular-Music-Studies/popular-music-studies.md" }
+      - id: "04-10"
+        name_zh: 音乐批评
+        name_en: Music Criticism
+        children:
+          - { id: "04-10-01", name_zh: 音乐批评总论, name_en: Music Criticism Overview, file: "04-Musicology/10-Music-Criticism/music-criticism.md" }
+          - { id: "04-10-02", name_zh: 音乐批评写作实践, name_en: Music Criticism Practice, file: "04-Musicology/10-Music-Criticism/music-criticism-practice.md", tags: [乐评写作, 音乐会评论, 录音评论, 新媒体乐评] }
+      - id: "04-11"
+        name_zh: 音乐哲学
+        name_en: Music Philosophy
+        children:
+          - { id: "04-11-01", name_zh: 音乐哲学总论, name_en: Music Philosophy Overview, file: "04-Musicology/11-Music-Philosophy/music-philosophy.md" }
+          - { id: "04-11-02", name_zh: 音乐现象学, name_en: Music Phenomenology, file: "04-Musicology/11-Music-Philosophy/music-phenomenology.md", tags: [胡塞尔, 海德格尔, 梅洛-庞蒂, 时间意识, 身体性] }
+      - id: "04-12"
+        name_zh: 东亚流行音乐
+        name_en: East Asian Popular Music
+        file: 04-Musicology/12-East-Asian-Popular-Music/README.md
+        tags: [K-pop, J-pop, 韩国乐坛, 日本乐坛]
+      - id: "04-13"
+        name_zh: 华语流行音乐
+        name_en: Chinese Language Popular Music
+        file: 04-Musicology/13-Chinese-Language-Popular-Music/README.md
+        tags: [华语流行, 港台, 内地, 音乐人档案]
+      - id: "04-14"
+        name_zh: 古典唱片厂牌研究
+        name_en: Classical Record Labels
+        file: 04-Musicology/16-Classical-Record-Labels/README.md
+        tags: [古典音乐, 唱片厂牌, 录音版本]
+      - id: "04-15"
+        name_zh: 摇滚与金属研究
+        name_en: Rock and Metal Studies
+        file: 04-Musicology/14-Rock-and-Metal-Studies/README.md
+        tags: [摇滚, 金属, 流派史, 乐队档案]
+      - id: "04-16"
+        name_zh: 伟大作曲家
+        name_en: Great Composers
+        file: 04-Musicology/15-Great-Composers/README.md
+        tags: [作曲家, 传记, 作品分析]
+      - id: "04-17"
+        name_zh: 古典音乐与影视
+        name_en: Classical Music on Screen
+        file: 04-Musicology/17-Classical-Music-on-Screen/README.md
+        tags: [电影配乐, 古典音乐, 影视, 纪录片]
+
+  - id: "05"
+    name_zh: 音乐教育
+    name_en: Music Education
+    description: 音乐教学理论与方法体系
+    difficulty_base: intermediate
+    prerequisite: ["00", "01"]
+    children:
+      - { id: "05-01", name_zh: 音乐教学法总论, name_en: Music Pedagogy, file: "05-Music-Education/01-Music-Pedagogy/music-pedagogy.md" }
+      - { id: "05-02", name_zh: 幼儿音乐教育, name_en: Early Childhood Music, file: "05-Music-Education/02-Early-Childhood-Music/early-childhood-music.md" }
+      - { id: "05-03", name_zh: 音乐教育心理学, name_en: Music Education Psychology, file: "05-Music-Education/03-Music-Education-Psychology/music-education-psychology.md" }
+      - { id: "05-04", name_zh: 音乐课程设计, name_en: Curriculum Design, file: "05-Music-Education/04-Curriculum-Design/curriculum-design.md" }
+      - { id: "05-05", name_zh: 音乐教育评估, name_en: Music Education Assessment, file: "05-Music-Education/05-Music-Education-Assessment/music-education-assessment.md" }
+      - { id: "05-06", name_zh: 柯达伊教学法, name_en: Kodály Method, file: "05-Music-Education/06-Kodaly-Method/kodaly-method.md" }
+      - { id: "05-07", name_zh: 奥尔夫教学法, name_en: Orff Approach, file: "05-Music-Education/07-Orff-Approach/orff-approach.md" }
+      - { id: "05-08", name_zh: 达尔克罗兹体态律动, name_en: Dalcroze Eurhythmics, file: "05-Music-Education/08-Dalcroze-Eurhythmics/dalcroze-eurhythmics.md" }
+
+  - id: "06"
+    name_zh: 音乐科技
+    name_en: Music Technology
+    description: 录音、制作、编程及前沿音频技术
+    difficulty_base: intermediate
+    children:
+      - { id: "06-01", name_zh: 录音技术, name_en: Recording Technology, file: "06-Music-Technology/01-Recording-Technology/recording-technology.md" }
+      - { id: "06-01b", name_zh: 麦克风技术详解, name_en: Microphone Techniques, file: "06-Music-Technology/01-Recording-Technology/microphone-techniques.md", tags: [电容麦, 动圈麦, 拾音方式, 立体声制式] }
+      - { id: "06-02", name_zh: 混音与母带处理, name_en: Mixing and Mastering, file: "06-Music-Technology/02-Mixing-and-Mastering/mixing-and-mastering.md" }
+      - { id: "06-02b", name_zh: 混音与母带工作流, name_en: Mixing Mastering Workflow, file: "06-Music-Technology/02-Mixing-and-Mastering/mixing-mastering-workflow.md", tags: [EQ, 压缩, 母带链, 响度标准] }
+      - id: "06-03"
+        name_zh: 音乐制作软件
+        name_en: Music Production Software
+        children:
+          - { id: "06-03-01", name_zh: DAW概述, name_en: DAW Overview, file: "06-Music-Technology/03-Music-Production-Software/01-DAW/daw-overview.md" }
+          - { id: "06-03-02", name_zh: 音频编辑, name_en: Audio Editing, file: "06-Music-Technology/03-Music-Production-Software/02-Audio-Editing/audio-editing.md" }
+          - { id: "06-03-03", name_zh: 虚拟乐器, name_en: Virtual Instruments, file: "06-Music-Technology/03-Music-Production-Software/03-Virtual-Instruments/virtual-instruments.md" }
+          - { id: "06-03-04", name_zh: DAW对比选购指南, name_en: DAW Comparison Guide, file: "06-Music-Technology/03-Music-Production-Software/daw-comparison-guide.md", tags: [Ableton, Logic, Pro Tools, FL Studio, Cubase] }
+      - { id: "06-04", name_zh: 声学, name_en: Acoustics, file: "06-Music-Technology/04-Acoustics/acoustics.md" }
+      - { id: "06-04b", name_zh: 录音室声学设计, name_en: Studio Acoustics Design, file: "06-Music-Technology/04-Acoustics/studio-acoustics-design.md", tags: [隔声, 吸声, 扩散, 房间模式] }
+      - { id: "06-05", name_zh: 音频设备, name_en: Audio Equipment, file: "06-Music-Technology/05-Audio-Equipment/audio-equipment.md" }
+      - { id: "06-05b", name_zh: 音频设备选购指南, name_en: Audio Equipment Guide, file: "06-Music-Technology/05-Audio-Equipment/audio-equipment-guide.md", tags: [声卡, 监听音箱, 耳机, 话放] }
+      - { id: "06-06", name_zh: MIDI技术, name_en: MIDI Technology, file: "06-Music-Technology/06-MIDI-Technology/midi-technology.md" }
+      - { id: "06-06b", name_zh: MIDI协议与控制器, name_en: MIDI Protocol and Controllers, file: "06-Music-Technology/06-MIDI-Technology/midi-protocol-and-controllers.md", tags: [MIDI 2.0, 控制器, 键盘, 打击垫] }
+      - { id: "06-07", name_zh: 音乐信息检索, name_en: Music Information Retrieval, file: "06-Music-Technology/07-Music-Information-Retrieval/music-information-retrieval.md" }
+      - { id: "06-07b", name_zh: MIR算法与应用, name_en: MIR Algorithms and Applications, file: "06-Music-Technology/07-Music-Information-Retrieval/mir-algorithms-applications.md", tags: [节拍追踪, 音高检测, 音乐分类, 指纹识别] }
+      - { id: "06-08", name_zh: 计算机音乐编程, name_en: Computer Music Programming, file: "06-Music-Technology/08-Computer-Music-Programming/computer-music-programming.md" }
+      - { id: "06-08b", name_zh: 创意编程实践, name_en: Creative Coding Practice, file: "06-Music-Technology/08-Computer-Music-Programming/creative-coding-practice.md", tags: [SuperCollider, Max/MSP, Sonic Pi, 算法作曲] }
+      - { id: "06-09", name_zh: AI与音乐, name_en: AI and Music, file: "06-Music-Technology/09-AI-and-Music/ai-music.md", tags: [AI作曲, 音乐生成, MusicLM, Suno] }
+      - { id: "06-09b", name_zh: AI音乐创作, name_en: AI Music Creation, file: "06-Music-Technology/09-AI-and-Music/ai-music-creation.md", tags: [生成模型, 风格迁移, 人机协作, 伦理] }
+      - { id: "06-09c", name_zh: Suno心流专注音乐提示词设计, name_en: Suno Flow-State Music Prompt Design, file: "06-Music-Technology/09-AI-and-Music/suno-flow-state-prompt-design.md", tags: [提示词工程, 心流状态, 颂钵, 磬, 环境音乐] }
+      - { id: "06-10", name_zh: 空间音频, name_en: Spatial Audio, file: "06-Music-Technology/10-Spatial-Audio/spatial-audio.md", tags: [Dolby Atmos, Ambisonics, 沉浸式音频] }
+      - { id: "06-10b", name_zh: 空间音频制作, name_en: Spatial Audio Production, file: "06-Music-Technology/10-Spatial-Audio/spatial-audio-production.md", tags: [Atmos制作, 双耳渲染, 对象音频, 沉浸式混音] }
+      - { id: "06-11", name_zh: 现场扩声, name_en: Live Sound, file: "06-Music-Technology/11-Live-Sound/live-sound.md", tags: [PA系统, 调音台, 现场混音] }
+      - { id: "06-11b", name_zh: 现场扩声工程, name_en: Live Sound Engineering, file: "06-Music-Technology/11-Live-Sound/live-sound-engineering.md", tags: [系统调校, 监听, 反馈抑制, 数字调音台] }
+      - id: "06-12"
+        name_zh: 电子舞曲
+        name_en: Electronic Dance Music
+        file: 06-Music-Technology/12-EDM/README.md
+        tags: [EDM, 电子舞曲, 艺人档案, 厂牌档案, House, Techno, Trance]
+        children:
+          - { id: "06-12-01", name_zh: EDM艺人档案, name_en: EDM Artist Profiles, file: "06-Music-Technology/12-EDM/artists/README.md" }
+          - { id: "06-12-02", name_zh: EDM厂牌档案, name_en: EDM Label Profiles, file: "06-Music-Technology/12-EDM/labels/README.md" }
+
+  - id: "07"
+    name_zh: 音乐产业与管理
+    name_en: Music Industry and Management
+    description: 音乐商业运营与行业管理
+    difficulty_base: intermediate
+    children:
+      - { id: "07-01", name_zh: 音乐营销, name_en: Music Marketing, file: "07-Music-Industry-and-Management/01-Music-Marketing/music-marketing.md" }
+      - { id: "07-02", name_zh: 音乐版权与法律, name_en: Music Copyright and Law, file: "07-Music-Industry-and-Management/02-Music-Copyright-and-Law/music-copyright.md" }
+      - { id: "07-03", name_zh: 艺人经纪, name_en: Artist Management, file: "07-Music-Industry-and-Management/03-Artist-Management/artist-management.md" }
+      - { id: "07-04", name_zh: 音乐出版, name_en: Music Publishing, file: "07-Music-Industry-and-Management/04-Music-Publishing/music-publishing.md" }
+      - { id: "07-05", name_zh: 演出制作, name_en: Concert Production, file: "07-Music-Industry-and-Management/05-Concert-Production/concert-production.md" }
+      - { id: "07-06", name_zh: 音乐流媒体, name_en: Music Streaming, file: "07-Music-Industry-and-Management/06-Music-Streaming/music-streaming.md" }
+      - { id: "07-07", name_zh: 音乐节, name_en: Music Festivals, file: "07-Music-Industry-and-Management/07-Music-Festivals/music-festivals.md" }
+
+  - id: "08"
+    name_zh: 指挥
+    name_en: Conducting
+    description: 管弦乐、合唱及管乐团指挥艺术
+    difficulty_base: advanced
+    prerequisite: ["00", "01", "02", "03"]
+    children:
+      - { id: "08-01", name_zh: 管弦乐指挥, name_en: Orchestral Conducting, file: "08-Conducting/01-Orchestral-Conducting/orchestral-conducting.md" }
+      - { id: "08-02", name_zh: 合唱指挥, name_en: Choral Conducting, file: "08-Conducting/02-Choral-Conducting/choral-conducting.md" }
+      - { id: "08-03", name_zh: 管乐团指挥, name_en: Band Conducting, file: "08-Conducting/03-Band-Conducting/band-conducting.md" }
+      - { id: "08-04", name_zh: 指挥技术, name_en: Conducting Technique, file: "08-Conducting/04-Conducting-Technique/conducting-technique.md" }
+      - id: "08-05"
+        name_zh: 伟大指挥家
+        name_en: Great Conductors
+        file: 08-Conducting/05-Great-Conductors/README.md
+        tags: [指挥家, 大师, 录音版本]
+
+  - id: "09"
+    name_zh: 音乐治疗
+    name_en: Music Therapy
+    description: 音乐在临床治疗与康复中的应用
+    difficulty_base: advanced
+    prerequisite: ["00", "01", "04"]
+    children:
+      - { id: "09-01", name_zh: 音乐治疗基础, name_en: Music Therapy Foundations, file: "09-Music-Therapy/01-Foundations/music-therapy-foundations.md" }
+      - { id: "09-02", name_zh: 临床方法, name_en: Clinical Methods, file: "09-Music-Therapy/02-Clinical-Methods/clinical-methods.md" }
+      - { id: "09-03", name_zh: 神经学音乐治疗, name_en: Neurologic Music Therapy, file: "09-Music-Therapy/03-Neurologic-Music-Therapy/neurologic-music-therapy.md" }
+      - { id: "09-04", name_zh: 儿童音乐治疗, name_en: Children Music Therapy, file: "09-Music-Therapy/04-Music-Therapy-for-Children/children-music-therapy.md" }
+      - { id: "09-05", name_zh: 老年音乐治疗, name_en: Elderly Music Therapy, file: "09-Music-Therapy/05-Music-Therapy-for-Elderly/elderly-music-therapy.md" }
+
+  - id: "10"
+    name_zh: 歌单分类
+    name_en: Playlist
+    description: 按场景、情绪、乐器、年代、榜单组织的音乐推荐集合
+    difficulty_base: beginner
+    children:
+      - { id: "10-01", name_zh: 流派与体裁, name_en: Genres and Styles, file: "10-Playlist/01-Genres-and-Styles/README.md" }
+      - { id: "10-02", name_zh: 乐器维度, name_en: Instruments, file: "10-Playlist/02-Instruments/README.md" }
+      - { id: "10-03", name_zh: 场景与情绪, name_en: Scenes and Moods, file: "10-Playlist/03-Scenes-and-Moods/README.md" }
+      - { id: "10-04", name_zh: 年代与地域, name_en: Era and Region, file: "10-Playlist/04-Era-and-Region/README.md" }
+      - { id: "10-05", name_zh: 特别专题, name_en: Special Collections, file: "10-Playlist/05-Special-Collections/README.md" }
+
+  - id: "11"
+    name_zh: 脑波科学
+    name_en: Brainwave Science
+    description: 音乐与大脑节律互动的科学原理与应用
+    difficulty_base: intermediate
+    prerequisite: ["00", "01", "09"]
+    children:
+      - { id: "11-01", name_zh: 脑波神经科学基础, name_en: Brainwave Neuroscience Fundamentals, file: "11-Brainwave-Science/01-Brainwave-Neuroscience-Fundamentals/brainwave-neuroscience-fundamentals.md" }
+      - { id: "11-02", name_zh: 脑波夹带技术, name_en: Brainwave Entrainment Technologies, file: "11-Brainwave-Science/02-Brainwave-Entrainment-Technologies/brainwave-entrainment-technologies.md" }
+      - { id: "11-03", name_zh: 脑波与专注工作, name_en: Brainwave and Focus Work, file: "11-Brainwave-Science/03-Brainwave-and-Focus-Work/brainwave-focus-work.md" }
+      - { id: "11-04", name_zh: 脑波与睡眠冥想疗愈, name_en: Brainwave Sleep Meditation Healing, file: "11-Brainwave-Science/04-Brainwave-Sleep-Meditation-Healing/brainwave-sleep-meditation-healing.md" }
+      - { id: "11-05", name_zh: 脑波音乐工程, name_en: Brainwave Music Engineering, file: "11-Brainwave-Science/05-Brainwave-Music-Engineering/brainwave-music-engineering.md" }
+      - { id: "11-06", name_zh: 声学刺激与脑波, name_en: Acoustic Stimuli and Brainwave, file: "11-Brainwave-Science/06-Acoustic-Stimuli-Noise-ASMR-Frequencies/acoustic-stimuli-noise-asmr-frequencies.md" }
+
+  - id: "14"
+    name_zh: 爵士音乐学院
+    name_en: Jazz School
+    description: 爵士乐从基础理论到即兴演奏的系统课程
+    difficulty_base: intermediate
+    prerequisite: ["00", "01", "03"]
+    children:
+      - { id: "14-01", name_zh: 基础学科, name_en: Foundations, file: "14-Jazz-School/01-Foundations/jazz-school-foundations.md" }
+      - { id: "14-02", name_zh: 理论与和声, name_en: Theory and Harmony, file: "14-Jazz-School/02-Theory-and-Harmony/jazz-theory-comprehensive.md" }
+      - { id: "14-03", name_zh: 即兴演奏, name_en: Improvisation, file: "14-Jazz-School/03-Improvisation/jazz-improvisation-system.md" }
+      - { id: "14-04", name_zh: 历史与曲目, name_en: History and Repertoire, file: "14-Jazz-School/04-History-and-Repertoire/jazz-history-comprehensive.md" }
+      - { id: "14-05", name_zh: 编曲与作曲, name_en: Arranging and Composition, file: "14-Jazz-School/05-Arranging-and-Composition/jazz-arranging-composition.md" }
+      - { id: "14-06", name_zh: 器乐表演, name_en: Instrumental Performance, file: "14-Jazz-School/06-Instrumental-Performance/jazz-instrumental-performance.md" }
+      - { id: "14-07", name_zh: 合奏, name_en: Ensembles, file: "14-Jazz-School/07-Ensembles-and-Combos/jazz-ensembles.md" }
+      - { id: "14-08", name_zh: 教学法与研究, name_en: Pedagogy and Research, file: "14-Jazz-School/08-Pedagogy-and-Research/jazz-pedagogy-research.md" }
+      - { id: "14-09", name_zh: 科技与制作, name_en: Technology and Production, file: "14-Jazz-School/09-Technology-and-Production/jazz-technology-production.md" }
+
+  - id: "15"
+    name_zh: 摇滚音乐学院
+    name_en: Rock School
+    description: 摇滚乐从理论、技巧、创作到历史的系统课程
+    difficulty_base: intermediate
+    prerequisite: ["00", "01", "03"]
+    children:
+      - { id: "15-01", name_zh: 基础学科, name_en: Foundations, file: "15-Rock-School/01-Foundations/rock-school-foundations.md" }
+      - { id: "15-02", name_zh: 理论与和声, name_en: Theory and Harmony, file: "15-Rock-School/02-Theory-and-Harmony/rock-theory-comprehensive.md" }
+      - { id: "15-03", name_zh: 器乐技巧, name_en: Instrumental Techniques, file: "15-Rock-School/03-Instrumental-Techniques/rock-guitar-method.md" }
+      - { id: "15-04", name_zh: 歌曲创作与作曲, name_en: Songwriting and Composition, file: "15-Rock-School/04-Songwriting-and-Composition/rock-songwriting.md" }
+      - { id: "15-05", name_zh: 历史与流派, name_en: History and Genres, file: "15-Rock-School/05-History-and-Genres/rock-history-comprehensive.md" }
+      - { id: "15-06", name_zh: 制作与工程, name_en: Production and Engineering, file: "15-Rock-School/06-Production-and-Engineering/rock-production-engineering.md" }
+      - { id: "15-07", name_zh: 表演与舞台艺术, name_en: Performance and Stagecraft, file: "15-Rock-School/07-Performance-and-Stagecraft/rock-performance-stagecraft.md" }
+      - { id: "15-08", name_zh: 产业与商业, name_en: Industry and Business, file: "15-Rock-School/08-Industry-and-Business/rock-industry-business.md" }
+
+  - id: "appendix-a"
+    name_zh: 音乐院校
+    name_en: Music Institutions
+    description: 国内外音乐院校信息（附录）
+    type: appendix
+    children:
+      - { id: "aa-01", name_zh: 中国音乐院校, name_en: Chinese Conservatories, file: "Appendix-A-Music-Institutions/01-Chinese-Conservatories/chinese-conservatories.md" }
+      - { id: "aa-02", name_zh: 国际音乐院校, name_en: International Conservatories, file: "Appendix-A-Music-Institutions/02-International-Conservatories/international-conservatories.md" }

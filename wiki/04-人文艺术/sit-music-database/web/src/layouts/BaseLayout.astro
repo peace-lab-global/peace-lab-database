@@ -1,0 +1,28 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  class?: string;
+}
+
+const { title, description = 'SIT Music Knowledge Database — 按照专业音乐院校完整知识体系构建的开放音乐学习资源库', class: className } = Astro.props;
+const pageTitle = title === 'SIT Music' ? title : `${title} — SIT Music`;
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <title>{pageTitle}</title>
+  <style is:global>
+    @import '../styles/global.css';
+  </style>
+</head>
+<body class={className}>
+  <slot />
+</body>
+</html>

@@ -1,0 +1,48 @@
+---
+import { getAllArticles } from '../utils/taxonomy';
+import type { TaxonomyNode } from '../utils/taxonomy';
+
+interface Props {
+  module: TaxonomyNode;
+}
+
+const { module } = Astro.props;
+const articles = getAllArticles(module);
+const articleCount = articles.length;
+const modSlug = `/${module.id}-${module.name_en.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '')}`;
+---
+
+<a href={modSlug} class="card group block no-underline border-b-0">
+  <div class="flex items-start justify-between mb-6">
+    <span class="font-display text-5xl md:text-6xl font-bold leading-none opacity-20 group-hover:opacity-40 transition-opacity">
+      {module.id}
+    </span>
+    <span class="label text-xs">
+      {articleCount} 篇文档
+    </span>
+  </div>
+  
+  <h3 class="font-serif text-xl md:text-2xl font-semibold mb-2 leading-tight">
+    {module.name_zh}
+  </h3>
+  
+  <p class="font-display text-sm italic text-neutral-500 group-hover:text-neutral-300 transition-colors mb-4">
+    {module.name_en}
+  </p>
+  
+  {module.description && (
+    <p class="text-sm text-neutral-600 group-hover:text-neutral-300 transition-colors leading-relaxed line-clamp-2">
+      {module.description}
+    </p>
+  )}
+  
+  {module.difficulty_base && (
+    <div class="mt-4 pt-4 border-t border-neutral-200 group-hover:border-neutral-700 transition-colors">
+      <span class="label text-xs">
+        难度: {module.difficulty_base === 'beginner' ? '入门' : 
+               module.difficulty_base === 'intermediate' ? '中级' : 
+               module.difficulty_base === 'advanced' ? '进阶' : '专家'}
+      </span>
+    </div>
+  )}
+</a>

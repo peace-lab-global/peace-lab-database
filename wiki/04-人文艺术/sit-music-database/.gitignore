@@ -1,0 +1,63 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Web build artifacts
+web/dist/
+web/.astro/
+
+# Node.js
+web/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Web logs
+web/build.log
+web/preview.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Common best-practice additions
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+
+# Python virtual envs & caches
+.venv/
+venv/
+env/
+ENV/
+*$py.class
+*.so
+.Python
+*.egg-info/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# OS
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.log
+.cache/

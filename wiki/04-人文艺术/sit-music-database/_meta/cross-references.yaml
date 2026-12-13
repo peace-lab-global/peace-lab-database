@@ -1,0 +1,159 @@
+# 音乐知识数据库 — 交叉引用关系
+# 定义文档间的语义关联，支持知识图谱构建
+
+version: "1.1"
+last_updated: "2026-07-19"
+
+# 关系类型定义
+relation_types:
+  prerequisite: "前置知识"
+  builds_on: "在此基础上扩展"
+  related: "相关主题"
+  applies_to: "应用于"
+  part_of: "属于"
+  contrasts_with: "对比参照"
+
+# 核心知识链路
+knowledge_chains:
+  - name: "音乐理论主线"
+    path:
+      - 00-Music-Fundamentals/01-Notation/notation-systems.md
+      - 00-Music-Fundamentals/02-Intervals/intervals.md
+      - 00-Music-Fundamentals/03-Keys-and-Tonality/keys-and-tonality.md
+      - 03-Composition-and-Music-Theory/02-Harmony/chord-fundamentals.md
+      - 03-Composition-and-Music-Theory/02-Harmony/modes-and-scales.md
+      - 03-Composition-and-Music-Theory/02-Harmony/harmonic-progression.md
+      - 03-Composition-and-Music-Theory/05-Counterpoint/counterpoint.md
+      - 03-Composition-and-Music-Theory/04-Orchestration/orchestration.md
+
+  - name: "音乐史时间线"
+    path:
+      - 04-Musicology/02-Western-Music-History/ancient-and-medieval.md
+      - 04-Musicology/02-Western-Music-History/renaissance.md
+      - 04-Musicology/02-Western-Music-History/baroque.md
+      - 04-Musicology/02-Western-Music-History/classical-period.md
+      - 04-Musicology/02-Western-Music-History/romanticism.md
+      - 04-Musicology/02-Western-Music-History/20th-century/modern-classical.md
+
+  - name: "音乐制作全流程"
+    path:
+      - 06-Music-Technology/06-MIDI-Technology/midi-technology.md
+      - 06-Music-Technology/03-Music-Production-Software/01-DAW/daw-overview.md
+      - 06-Music-Technology/03-Music-Production-Software/03-Virtual-Instruments/virtual-instruments.md
+      - 06-Music-Technology/01-Recording-Technology/recording-technology.md
+      - 06-Music-Technology/02-Mixing-and-Mastering/mixing-and-mastering.md
+      - 06-Music-Technology/10-Spatial-Audio/spatial-audio.md
+
+  - name: "音乐教育方法论"
+    path:
+      - 05-Music-Education/01-Music-Pedagogy/music-pedagogy.md
+      - 05-Music-Education/03-Music-Education-Psychology/music-education-psychology.md
+      - 05-Music-Education/06-Kodaly-Method/kodaly-method.md
+      - 05-Music-Education/07-Orff-Approach/orff-approach.md
+      - 05-Music-Education/08-Dalcroze-Eurhythmics/dalcroze-eurhythmics.md
+
+  - name: "爵士乐完整课程"
+    path:
+      - 14-Jazz-School/01-Foundations/jazz-school-foundations.md
+      - 14-Jazz-School/02-Theory-and-Harmony/jazz-theory-comprehensive.md
+      - 14-Jazz-School/03-Improvisation/jazz-improvisation-system.md
+      - 14-Jazz-School/04-History-and-Repertoire/jazz-history-comprehensive.md
+      - 14-Jazz-School/05-Arranging-and-Composition/jazz-arranging-composition.md
+      - 14-Jazz-School/06-Instrumental-Performance/jazz-instrumental-performance.md
+      - 14-Jazz-School/07-Ensembles-and-Combos/jazz-ensembles.md
+
+  - name: "摇滚乐完整课程"
+    path:
+      - 15-Rock-School/01-Foundations/rock-school-foundations.md
+      - 15-Rock-School/02-Theory-and-Harmony/rock-theory-comprehensive.md
+      - 15-Rock-School/03-Instrumental-Techniques/rock-guitar-method.md
+      - 15-Rock-School/04-Songwriting-and-Composition/rock-songwriting.md
+      - 15-Rock-School/05-History-and-Genres/rock-history-comprehensive.md
+      - 15-Rock-School/06-Production-and-Engineering/rock-production-engineering.md
+      - 15-Rock-School/07-Performance-and-Stagecraft/rock-performance-stagecraft.md
+
+  - name: "音乐治疗临床路径"
+    path:
+      - 09-Music-Therapy/01-Foundations/music-therapy-foundations.md
+      - 09-Music-Therapy/02-Clinical-Methods/clinical-methods.md
+      - 09-Music-Therapy/03-Neurologic-Music-Therapy/neurologic-music-therapy.md
+      - 09-Music-Therapy/04-Music-Therapy-for-Children/children-music-therapy.md
+      - 09-Music-Therapy/05-Music-Therapy-for-Elderly/elderly-music-therapy.md
+
+  - name: "指挥艺术精修"
+    path:
+      - 08-Conducting/04-Conducting-Technique/conducting-technique.md
+      - 08-Conducting/01-Orchestral-Conducting/orchestral-conducting.md
+      - 08-Conducting/02-Choral-Conducting/choral-conducting.md
+      - 08-Conducting/03-Band-Conducting/band-conducting.md
+
+  - name: "音乐科技深度实践"
+    path:
+      - 06-Music-Technology/01-Recording-Technology/microphone-techniques.md
+      - 06-Music-Technology/03-Music-Production-Software/daw-comparison-guide.md
+      - 06-Music-Technology/02-Mixing-and-Mastering/mixing-mastering-workflow.md
+      - 06-Music-Technology/04-Acoustics/studio-acoustics-design.md
+      - 06-Music-Technology/10-Spatial-Audio/spatial-audio-production.md
+      - 06-Music-Technology/11-Live-Sound/live-sound-engineering.md
+
+# 跨模块关联
+cross_module_links:
+  - source: 03-Composition-and-Music-Theory/04-Orchestration/orchestration.md
+    targets:
+      - { file: "02-Music-Performance/08-Ensemble/ensemble-overview.md", relation: applies_to }
+      - { file: "08-Conducting/01-Orchestral-Conducting/orchestral-conducting.md", relation: related }
+
+  - source: 04-Musicology/07-Music-Psychology/music-psychology.md
+    targets:
+      - { file: "09-Music-Therapy/01-Foundations/music-therapy-foundations.md", relation: builds_on }
+      - { file: "05-Music-Education/03-Music-Education-Psychology/music-education-psychology.md", relation: related }
+
+  - source: 03-Composition-and-Music-Theory/07-Electronic-Music-Composition/electronic-music-composition.md
+    targets:
+      - { file: "06-Music-Technology/03-Music-Production-Software/01-DAW/daw-overview.md", relation: applies_to }
+      - { file: "06-Music-Technology/09-AI-and-Music/ai-music.md", relation: related }
+
+  - source: 00-Music-Fundamentals/02-Intervals/intervals.md
+    targets:
+      - { file: "03-Composition-and-Music-Theory/02-Harmony/chord-fundamentals.md", relation: builds_on }
+      - { file: "01-Sight-Singing-and-Ear-Training/04-Harmonic-Ear-Training/harmonic-ear-training.md", relation: applies_to }
+
+  - source: 08-Conducting/02-Choral-Conducting/choral-conducting.md
+    targets:
+      - { file: "02-Music-Performance/01-Vocal/vocal-overview.md", relation: related }
+      - { file: "03-Composition-and-Music-Theory/05-Counterpoint/counterpoint.md", relation: prerequisite }
+
+  - source: 14-Jazz-School/05-Arranging-and-Composition/jazz-arranging-composition.md
+    targets:
+      - { file: "03-Composition-and-Music-Theory/04-Orchestration/orchestration.md", relation: builds_on }
+      - { file: "14-Jazz-School/02-Theory-and-Harmony/jazz-theory-comprehensive.md", relation: prerequisite }
+
+  - source: 15-Rock-School/06-Production-and-Engineering/rock-production-engineering.md
+    targets:
+      - { file: "06-Music-Technology/01-Recording-Technology/recording-technology.md", relation: builds_on }
+      - { file: "06-Music-Technology/02-Mixing-and-Mastering/mixing-and-mastering.md", relation: builds_on }
+
+  - source: 06-Music-Technology/09-AI-and-Music/ai-music-creation.md
+    targets:
+      - { file: "06-Music-Technology/08-Computer-Music-Programming/creative-coding-practice.md", relation: related }
+      - { file: "03-Composition-and-Music-Theory/07-Electronic-Music-Composition/electronic-music-composition.md", relation: applies_to }
+
+  - source: 04-Musicology/04-Music-Aesthetics/adorno-music-aesthetics.md
+    targets:
+      - { file: "04-Musicology/06-Music-Sociology/adorno-culture-industry.md", relation: related }
+      - { file: "04-Musicology/10-Music-Criticism/music-criticism.md", relation: applies_to }
+
+  - source: 04-Musicology/07-Music-Psychology/music-cognition-emotion.md
+    targets:
+      - { file: "09-Music-Therapy/03-Neurologic-Music-Therapy/neurologic-music-therapy.md", relation: builds_on }
+      - { file: "11-Brainwave-Science/01-Brainwave-Neuroscience-Fundamentals/brainwave-neuroscience-fundamentals.md", relation: related }
+
+  - source: 02-Music-Performance/07-Chamber-Music/chamber-music-guide.md
+    targets:
+      - { file: "08-Conducting/04-Conducting-Technique/conducting-technique.md", relation: related }
+      - { file: "03-Composition-and-Music-Theory/03-Form-and-Analysis/musical-form-analysis.md", relation: prerequisite }
+
+  - source: 06-Music-Technology/11-Live-Sound/live-sound-engineering.md
+    targets:
+      - { file: "06-Music-Technology/04-Acoustics/studio-acoustics-design.md", relation: related }
+      - { file: "06-Music-Technology/05-Audio-Equipment/audio-equipment-guide.md", relation: builds_on }

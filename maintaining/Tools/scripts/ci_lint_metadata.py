@@ -38,6 +38,11 @@ def main():
         print("No changed_files.txt — nothing to lint.")
         return 0
     files = [unquote_path(l.strip()) for l in changed.read_text().splitlines() if l.strip()]
+    # imported standalone projects keep their own frontmatter conventions
+    imported_prefixes = (
+        'wiki/04-人文艺术/sit-music-database/',
+    )
+    files = [f for f in files if not f.startswith(imported_prefixes)]
     # only lint content files: wiki/industry/research pillars plus skills/ and career/ (extracted from pillars)
     files = [f for f in files if re.match(r'^(wiki/0[1-6]|industry/07|research/08|skills/0[1-8]|career/0[1-8])-', f)]
     if not files:

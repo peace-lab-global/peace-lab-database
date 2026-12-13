@@ -1,0 +1,80 @@
+---
+import { loadTaxonomy, getAllModules } from '../utils/taxonomy';
+
+const taxonomy = loadTaxonomy();
+const modules = getAllModules(taxonomy.taxonomy);
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="sticky top-0 z-50 bg-white border-b border-black">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="/" class="flex items-center gap-3 no-underline border-b-0 group">
+        <span class="font-display text-xl md:text-2xl font-bold tracking-tight">
+          SIT Music
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-1">
+        {modules.slice(0, 10).map((mod) => {
+          const modSlug = `/${mod.id}-${mod.name_en.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '')}`;
+          const isActive = currentPath.startsWith(modSlug);
+          return (
+            <a
+              href={modSlug}
+              class={`px-3 py-2 text-sm font-sans tracking-wide transition-colors ${
+                isActive 
+                  ? 'bg-black text-white' 
+                  : 'text-neutral-700 hover:text-black hover:bg-neutral-100'
+              }`}
+            >
+              <span class="font-display text-xs mr-1 opacity-60">{mod.id}</span>
+              {mod.name_zh}
+            </a>
+          );
+        })}
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button 
+        id="menu-toggle"
+        class="lg:hidden p-2 border border-black hover:bg-black hover:text-white transition-colors"
+        aria-label="Toggle menu"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Nav -->
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-black bg-white">
+    <nav class="max-w-7xl mx-auto px-6 py-4 space-y-1">
+      {modules.map((mod) => {
+        const modSlug = `/${mod.id}-${mod.name_en.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '')}`;
+        return (
+          <a
+            href={modSlug}
+            class="block px-4 py-3 text-sm font-sans border border-black hover:bg-black hover:text-white transition-colors"
+          >
+            <span class="font-display text-xs mr-2 opacity-60">{mod.id}</span>
+            {mod.name_zh}
+            <span class="block text-xs text-neutral-500 mt-1 font-display italic">{mod.name_en}</span>
+          </a>
+        );
+      })}
+    </nav>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  toggle?.addEventListener('click', () => {
+    menu?.classList.toggle('hidden');
+  });
+</script>

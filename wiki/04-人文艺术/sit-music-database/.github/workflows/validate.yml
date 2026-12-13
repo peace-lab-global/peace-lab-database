@@ -1,0 +1,51 @@
+name: Validate Knowledge Base
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  validate-content:
+    name: 内容校验（frontmatter / 死链 / category）
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run validate.py
+        run: python scripts/validate.py
+
+      - name: Check macOS duplicate files（"xxx 2.md"）
+        run: |
+          DUPES=$(find . -name "* 2.md" -not -path "./web/node_modules/*" || true)
+          if [ -n "$DUPES" ]; then
+            echo "发现 macOS 复制产生的重复文件（CONTRIBUTING.md 规定必须合并删除）："
+            echo "$DUPES"
+            exit 1
+          fi
+
+  build-web:
+    name: Web 构建冒烟测试
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install dependencies
+        working-directory: web
+        run: npm ci
+
+      - name: Build
+        working-directory: web
+        run: npm run build

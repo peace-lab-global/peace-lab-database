@@ -1,0 +1,559 @@
+# 音乐知识数据库 — 统一术语表
+# 格式：中文 → 英文 / 意大利语 / 德语 / 法语 对照
+# 用途：保证全库术语翻译一致性，支持多语言检索
+
+version: "2.0"
+last_updated: "2026-05-19"
+
+# ============================================================
+# 力度术语（Dynamics）
+# ============================================================
+dynamics:
+  - { zh: 极弱, en: pianissimo, it: pianissimo, abbr: pp }
+  - { zh: 弱, en: piano, it: piano, abbr: p }
+  - { zh: 中弱, en: mezzo piano, it: mezzo piano, abbr: mp }
+  - { zh: 中强, en: mezzo forte, it: mezzo forte, abbr: mf }
+  - { zh: 强, en: forte, it: forte, abbr: f }
+  - { zh: 极强, en: fortissimo, it: fortissimo, abbr: ff }
+  - { zh: 渐强, en: crescendo, it: crescendo, abbr: "cresc." }
+  - { zh: 渐弱, en: decrescendo, it: decrescendo, abbr: "decresc." }
+  - { zh: 渐弱, en: diminuendo, it: diminuendo, abbr: "dim." }
+  - { zh: 突强, en: sforzando, it: sforzando, abbr: sfz }
+  - { zh: 强后即弱, en: fortepiano, it: fortepiano, abbr: fp }
+  - { zh: 特强, en: sforzatissimo, it: sforzatissimo, abbr: sffz }
+  - { zh: 突弱, en: subito piano, it: subito piano, abbr: sp }
+  - { zh: 最强, en: fortississimo, it: fortissimo, abbr: fff }
+  - { zh: 最弱, en: pianississimo, it: pianissimo, abbr: ppp }
+
+# ============================================================
+# 速度术语（Tempo）
+# ============================================================
+tempo:
+  - { zh: 极缓板, en: grave, it: grave, bpm: "20-40" }
+  - { zh: 广板, en: largo, it: largo, bpm: "40-60" }
+  - { zh: 缓板, en: lento, it: lento, bpm: "45-60" }
+  - { zh: 柔板, en: adagio, it: adagio, bpm: "66-76" }
+  - { zh: 行板, en: andante, it: andante, bpm: "76-108" }
+  - { zh: 小行板, en: andantino, it: andantino, bpm: "80-108" }
+  - { zh: 中板, en: moderato, it: moderato, bpm: "108-120" }
+  - { zh: 小快板, en: allegretto, it: allegretto, bpm: "112-120" }
+  - { zh: 快板, en: allegro, it: allegro, bpm: "120-156" }
+  - { zh: 活板, en: vivace, it: vivace, bpm: "156-176" }
+  - { zh: 急板, en: presto, it: presto, bpm: "168-200" }
+  - { zh: 最急板, en: prestissimo, it: prestissimo, bpm: "200+" }
+  - { zh: 渐快, en: accelerando, it: accelerando, abbr: "accel." }
+  - { zh: 渐慢, en: ritardando, it: ritardando, abbr: "rit." }
+  - { zh: 自由速度, en: rubato, it: tempo rubato }
+  - { zh: 原速, en: tempo primo, it: tempo primo, abbr: "tempo I" }
+  - { zh: 稍慢, en: ritenuto, it: ritenuto, abbr: "riten." }
+  - { zh: 渐快渐慢, en: stringendo, it: stringendo }
+  - { zh: 渐慢渐弱, en: morendo, it: morendo }
+  - { zh: 不变, en: a tempo, it: a tempo }
+  - { zh: 保持, en: sostenuto, it: sostenuto }
+
+# ============================================================
+# 表情术语（Expression）
+# ============================================================
+expression:
+  - { zh: 如歌的, en: cantabile, it: cantabile }
+  - { zh: 柔和的, en: dolce, it: dolce }
+  - { zh: 热情的, en: appassionato, it: appassionato }
+  - { zh: 庄严的, en: maestoso, it: maestoso }
+  - { zh: 优雅的, en: grazioso, it: grazioso }
+  - { zh: 有力的, en: energico, it: energico }
+  - { zh: 轻巧的, en: leggiero, it: leggiero }
+  - { zh: 深情的, en: espressivo, it: espressivo, abbr: "espr." }
+  - { zh: 辉煌的, en: brillante, it: brillante }
+  - { zh: 安静的, en: tranquillo, it: tranquillo }
+  - { zh: 神秘的, en: misterioso, it: misterioso }
+  - { zh: 狂热的, en: frenetico, it: frenetico }
+  - { zh: 哀怨的, en: lacrimoso, it: lacrimoso }
+  - { zh: 诙谐的, en: scherzando, it: scherzando }
+  - { zh: 虔诚的, en: religioso, it: religioso }
+  - { zh: 庄严地, en: solennemente, it: solennemente }
+  - { zh: 悲痛的, en: doloroso, it: doloroso }
+  - { zh: 激动的, en: agitato, it: agitato }
+  - { zh: 平静的, en: calmo, it: calmo }
+  - { zh: 流畅的, en: scorrevole, it: scorrevole }
+  - { zh: 粗犷的, en: rustico, it: rustico }
+  - { zh: 戏剧性的, en: drammatico, it: drammatico }
+  - { zh: 田园风的, en: pastorale, it: pastorale }
+  - { zh: 进行曲风格的, en: marziale, it: marziale }
+  - { zh: 葬礼风格的, en: funebre, it: funebre }
+
+# ============================================================
+# 演奏法术语（Articulation）
+# ============================================================
+articulation:
+  - { zh: 连奏, en: legato, it: legato }
+  - { zh: 断奏, en: staccato, it: staccato }
+  - { zh: 保持音, en: tenuto, it: tenuto }
+  - { zh: 重音, en: accent, it: marcato }
+  - { zh: 滑奏, en: glissando, it: glissando }
+  - { zh: 拨奏, en: pizzicato, it: pizzicato, abbr: "pizz." }
+  - { zh: 弓奏, en: arco, it: arco }
+  - { zh: 颤音, en: vibrato, it: vibrato }
+  - { zh: 颤弓, en: tremolo, it: tremolo }
+  - { zh: 琶音, en: arpeggio, it: arpeggio }
+  - { zh: 冲弓, en: staccatissimo, it: staccatissimo, abbr: "stacc." }
+  - { zh: 半连奏, en: half touch, en2: portato }
+  - { zh: 音头, en: attack, en2: atacante }
+  - { zh: 泛音, en: harmonic, it: armonica }
+  - { zh: 弓杆击弦, en: col legno, it: col legno }
+  - { zh: 靠近琴马奏, en: sul ponticello, it: sul ponticello }
+  - { zh: 靠近指板奏, en: sul tasto, it: sul tasto }
+  - { zh: 弱音器, en: mute, it: con sordino, abbr: "con sord." }
+  - { zh: 取下弱音器, en: senza sordino, it: senza sordino, abbr: "senza sord." }
+  - { zh: 弓背击弦, en: batim, it: batim }
+  - { zh: 双音, en: double stop, it: doppio suono }
+  - { zh: 拨弦交替, en: pizzicato alternato, it: pizzicato alternato }
+
+# ============================================================
+# 音程与和弦（Intervals & Chords）
+# ============================================================
+intervals:
+  - { zh: 纯一度, en: perfect unison, abbr: P1, semitones: 0 }
+  - { zh: 小二度, en: minor second, abbr: m2, semitones: 1 }
+  - { zh: 大二度, en: major second, abbr: M2, semitones: 2 }
+  - { zh: 小三度, en: minor third, abbr: m3, semitones: 3 }
+  - { zh: 大三度, en: major third, abbr: M3, semitones: 4 }
+  - { zh: 纯四度, en: perfect fourth, abbr: P4, semitones: 5 }
+  - { zh: 增四度, en: augmented fourth, abbr: A4, semitones: 6 }
+  - { zh: 三全音, en: tritone, abbr: TT, semitones: 6 }
+  - { zh: 减五度, en: diminished fifth, abbr: d5, semitones: 6 }
+  - { zh: 纯五度, en: perfect fifth, abbr: P5, semitones: 7 }
+  - { zh: 小六度, en: minor sixth, abbr: m6, semitones: 8 }
+  - { zh: 大六度, en: major sixth, abbr: M6, semitones: 9 }
+  - { zh: 小七度, en: minor seventh, abbr: m7, semitones: 10 }
+  - { zh: 大七度, en: major seventh, abbr: M7, semitones: 11 }
+  - { zh: 纯八度, en: perfect octave, abbr: P8, semitones: 12 }
+  - { zh: 小九度, en: minor ninth, abbr: m9, semitones: 13 }
+  - { zh: 大九度, en: major ninth, abbr: M9, semitones: 14 }
+  - { zh: 纯十一度, en: perfect eleventh, abbr: P11, semitones: 17 }
+  - { zh: 十三度, en: thirteenth, abbr: 13, semitones: 21 }
+
+chords:
+  - { zh: 大三和弦, en: major triad }
+  - { zh: 小三和弦, en: minor triad }
+  - { zh: 增三和弦, en: augmented triad }
+  - { zh: 减三和弦, en: diminished triad }
+  - { zh: 属七和弦, en: dominant seventh chord }
+  - { zh: 大七和弦, en: major seventh chord }
+  - { zh: 小七和弦, en: minor seventh chord }
+  - { zh: 减七和弦, en: diminished seventh chord }
+  - { zh: 半减七和弦, en: half-diminished seventh chord }
+  - { zh: 增七和弦, en: augmented seventh chord }
+  - { zh: 大九和弦, en: major ninth chord }
+  - { zh: 小九和弦, en: minor ninth chord }
+  - { zh: 属九和弦, en: dominant ninth chord }
+  - { zh: 十一和弦, en: eleventh chord }
+  - { zh: 十三和弦, en: thirteenth chord }
+  - { zh: 六和弦, en: sixth chord }
+  - { zh: 增和弦, en: augmented chord }
+  - { zh: 减和弦, en: diminished chord }
+  - { zh: 那波里六和弦, en: Neapolitan sixth chord }
+  - { zh: 终止四六和弦, en: cadence six-four chord }
+  - { zh: 挂留和弦, en: suspended chord }
+  - { zh: 副属和弦, en: secondary dominant chord }
+  - { zh: 离调和弦, en: tonicized chord }
+
+# ============================================================
+# 曲式术语（Form）
+# ============================================================
+form:
+  - { zh: 奏鸣曲式, en: sonata form, de: Sonatenform }
+  - { zh: 回旋曲式, en: rondo form }
+  - { zh: 变奏曲式, en: variation form, de: Variationsform }
+  - { zh: 赋格, en: fugue, it: fuga, de: Fuge }
+  - { zh: 二段体, en: binary form }
+  - { zh: 三段体, en: ternary form }
+  - { zh: 华彩段, en: cadenza, it: cadenza }
+  - { zh: 尾声, en: coda, it: coda }
+  - { zh: 序曲, en: overture, fr: ouverture }
+  - { zh: 呈示部, en: exposition, it: esposizione }
+  - { zh: 展开部, en: development, it: sviluppo }
+  - { zh: 再现部, en: recapitulation, it: riformulazione }
+  - { zh: 连接部, en: transition, it: ponte }
+  - { zh: 主题群, en: theme group }
+  - { zh: 第二主题, en: second theme, it: secondo tema }
+  - { zh: 结束主题, en: closing theme }
+  - { zh: 假再现, en: false recapitulation }
+  - { zh: 尾声, en: coda, it: coda }
+  - { zh: 引子, en: introduction, it: introduzione }
+  - { zh: 尾声, en: finale, it: finale }
+  - { zh: 谐谑曲, en: scherzo, it: scherzo }
+  - { zh: 小步舞曲, en: minuet, fr: menuet }
+  - { zh: 进行曲, en: march, fr: marche }
+  - { zh: 叙事曲, en: ballade, fr: ballade }
+  - { zh: 即兴曲, en: impromptu, fr: impromptu }
+  - { zh: 间奏曲, en: intermezzo, it: intermezzo }
+  - { zh: 前奏曲, en: prelude, fr: prelude }
+  - { zh: 练习曲, en: etude, fr: etude }
+  - { zh: 夜曲, en: nocturne, fr: nocturne }
+  - { zh: 叙事曲, en: ballade, fr: ballade }
+  - { zh: 幻想曲, en: fantasia, it: fantasia }
+  - { zh: 随想曲, en: capriccio, it: capriccio }
+  - { zh: 狂想曲, en: rhapsody, fr: rhapsodie }
+
+# ============================================================
+# 乐器名称（Instruments）
+# ============================================================
+instruments:
+  # 键盘
+  - { zh: 钢琴, en: piano, it: pianoforte, category: keyboard }
+  - { zh: 管风琴, en: organ, it: organo, category: keyboard }
+  - { zh: 手风琴, en: accordion, it: fisarmonica, category: keyboard }
+  - { zh: 羽管键琴, en: harpsichord, it: clavicembalo, category: keyboard }
+  - { zh: 大键琴, en: harpsichord, it: clavicembalo, category: keyboard }
+  - { zh: 电子琴, en: electric piano, category: keyboard }
+  - { zh: 合成器, en: synthesizer, category: keyboard }
+  # 弦乐
+  - { zh: 小提琴, en: violin, it: violino, category: string }
+  - { zh: 中提琴, en: viola, it: viola, category: string }
+  - { zh: 大提琴, en: cello, it: violoncello, category: string }
+  - { zh: 低音提琴, en: double bass, it: contrabbasso, category: string }
+  - { zh: 竖琴, en: harp, it: arpa, category: string }
+  - { zh: 吉他, en: guitar, category: string }
+  - { zh: 古典吉他, en: classical guitar, category: string }
+  - { zh: 电吉他, en: electric guitar, category: string }
+  - { zh: 贝斯, en: bass guitar, category: string }
+  # 木管
+  - { zh: 长笛, en: flute, it: flauto, category: woodwind }
+  - { zh: 短笛, en: piccolo, it: ottavino, category: woodwind }
+  - { zh: 双簧管, en: oboe, it: oboe, category: woodwind }
+  - { zh: 英国管, en: English horn, it: cor anglais, category: woodwind }
+  - { zh: 单簧管, en: clarinet, it: clarinetto, category: woodwind }
+  - { zh: 低音单簧管, en: bass clarinet, it: clarinetto basso, category: woodwind }
+  - { zh: 大管, en: bassoon, it: fagotto, category: woodwind }
+  - { zh: 低音大管, en: contrabassoon, it: contrabbasso, category: woodwind }
+  - { zh: 萨克斯, en: saxophone, category: woodwind }
+  - { zh: 竖笛, en: recorder, category: woodwind }
+  # 铜管
+  - { zh: 圆号, en: French horn, de: Horn, category: brass }
+  - { zh: 小号, en: trumpet, it: tromba, category: brass }
+  - { zh: 长号, en: trombone, it: trombone, category: brass }
+  - { zh: 大号, en: tuba, it: tuba, category: brass }
+  # 打击乐
+  - { zh: 定音鼓, en: timpani, it: timpani, category: percussion }
+  - { zh: 小军鼓, en: snare drum, category: percussion }
+  - { zh: 大鼓, en: bass drum, category: percussion }
+  - { zh: 钹, en: cymbals, category: percussion }
+  - { zh: 三角铁, en: triangle, category: percussion }
+  - { zh: 铃鼓, en: tambourine, category: percussion }
+  - { zh: 马林巴, en: marimba, category: percussion }
+  - { zh: 木琴, en: xylophone, category: percussion }
+  - { zh: 钟琴, en: glockenspiel, category: percussion }
+  - { zh: 颤音琴, en: vibraphone, category: percussion }
+  # 中国民乐
+  - { zh: 二胡, en: erhu, pinyin: èrhú, category: chinese }
+  - { zh: 琵琶, en: pipa, pinyin: pípa, category: chinese }
+  - { zh: 古筝, en: guzheng, pinyin: gǔzhēng, category: chinese }
+  - { zh: 笛子, en: dizi, pinyin: dízi, category: chinese }
+  - { zh: 箫, en: xiao, pinyin: xiāo, category: chinese }
+  - { zh: 唢呐, en: suona, pinyin: suǒnà, category: chinese }
+  - { zh: 笙, en: sheng, pinyin: shēng, category: chinese }
+  - { zh: 古琴, en: guqin, pinyin: gǔqín, category: chinese }
+  - { zh: 扬琴, en: yangqin, category: chinese }
+
+# ============================================================
+# 声乐术语（Vocal）
+# ============================================================
+vocal:
+  - { zh: 女高音, en: soprano, it: soprano }
+  - { zh: 女中音, en: mezzo-soprano, it: mezzo-soprano }
+  - { zh: 女低音, en: alto, it: contralto }
+  - { zh: 男高音, en: tenor, it: tenore }
+  - { zh: 男中音, en: baritone, it: baritono }
+  - { zh: 男低音, en: bass, it: basso }
+  - { zh: 假声, en: falsetto, it: falsetto }
+  - { zh: 阉人歌手, en: castrato, it: castrato }
+  - { zh: 咏叹调, en: aria, it: aria }
+  - { zh: 宣叙调, en: recitative, it: recitativo }
+  - { zh: 重唱, en: ensemble, it: ensemble }
+  - { zh: 合唱, en: chorus, it: coro }
+  - { zh: 独唱, en: solo, it: solo }
+  - { zh: 二重唱, en: duet, it: duo }
+  - { zh: 三重唱, en: trio, it: terzetto }
+  - { zh: 四重唱, en: quartet, it: quartetto }
+  - { zh: 花腔, en: coloratura, it: coloratura }
+  - { zh: 美声, en: bel canto, it: bel canto }
+  - { zh: 音域, en: vocal range, it: registro }
+  - { zh: 颤音, en: trillo, it: trillo }
+  - { zh: 滑音, en: portamento, it: portamento }
+
+# ============================================================
+# 歌剧术语（Opera）
+# ============================================================
+opera:
+  - { zh: 正歌剧, en: opera seria, it: opera seria }
+  - { zh: 喜歌剧, en: opera buffa, it: opera buffa }
+  - { zh: 大歌剧, en: grand opera, fr: opera grande }
+  - { zh: 轻歌剧, en: operetta, fr: operette }
+  - { zh: 乐剧, en: music drama, de: Musikdrama }
+  - { zh: 抒情歌剧, en: lyrico opera, fr: opera lyrique }
+  - { zh: 幕, en: act, it: atto }
+  - { zh: 场, en: scene, it: scena }
+  - { zh: 终场, en: finale, it: finale }
+  - { zh: 舞台, en: stage, it: palco }
+  - { zh: 布景, en: set, it: scena }
+  - { zh: 清唱剧, en: oratorio, it: oratorio }
+  - { zh: 康塔塔, en: cantata, it: cantata }
+  - { zh: 受难曲, en: passion, it: passione }
+  - { zh: 弥撒, en: mass, it: messa }
+  - { zh: 安魂曲, en: requiem, it: requiem }
+  - { zh: 经文歌, en: motet, fr: motet }
+  - { zh: 牧歌, en: madrigal, it: madrigale }
+
+# ============================================================
+# 体裁术语（Genre）
+# ============================================================
+genre:
+  - { zh: 交响曲, en: symphony, it: sinfonia }
+  - { zh: 协奏曲, en: concerto, it: concerto }
+  - { zh: 奏鸣曲, en: sonata, it: sonata }
+  - { zh: 室内乐, en: chamber music, it: musica da camera }
+  - { zh: 弦乐四重奏, en: string quartet, it: quartetto d'archi }
+  - { zh: 钢琴三重奏, en: piano trio, it: trio con piano }
+  - { zh: 五重奏, en: quintet, it: quintetto }
+  - { zh: 艺术歌曲, en: lied, de: Lied, plural: Lieder }
+  - { zh: 歌剧, en: opera, it: opera }
+  - { zh: 管弦乐, en: orchestral music }
+  - { zh: 巴洛克音乐, en: baroque music }
+  - { zh: 古典音乐, en: classical music }
+  - { zh: 浪漫主义音乐, en: romantic music }
+  - { zh: 爵士乐, en: jazz }
+  - { zh: 流行音乐, en: popular music, pop music }
+  - { zh: 摇滚乐, en: rock music }
+  - { zh: 电子音乐, en: electronic music }
+
+# ============================================================
+# 音乐史时期（Historical Periods）
+# ============================================================
+periods:
+  - { zh: 中世纪, en: Medieval Period, years: "500-1400" }
+  - { zh: 文艺复兴, en: Renaissance, years: "1400-1600" }
+  - { zh: 巴洛克, en: Baroque, years: "1600-1750" }
+  - { zh: 古典主义, en: Classical Period, years: "1750-1820" }
+  - { zh: 浪漫主义, en: Romantic Period, years: "1820-1900" }
+  - { zh: 20世纪现代, en: 20th Century Modern, years: "1900-2000" }
+  - { zh: 当代, en: Contemporary, years: "1970-present" }
+  - { zh: 印象派, en: Impressionism, years: "1890-1920" }
+  - { zh: 表现主义, en: Expressionism, years: "1900-1930" }
+  - { zh: 序列主义, en: Serialism, years: "1945-1970" }
+  - { zh: 极简主义, en: Minimalism, years: "1960-present" }
+
+# ============================================================
+# 音乐理论术语（Theory）
+# ============================================================
+theory:
+  - { zh: 对位法, en: counterpoint, it: contrappunto }
+  - { zh: 和声学, en: harmony, it: armonia }
+  - { zh: 调性, en: tonality, it: tonalita }
+  - { zh: 调式, en: mode, it: modo }
+  - { zh: 音阶, en: scale, it: scala }
+  - { zh: 主音, en: tonic, it: tonica }
+  - { zh: 属音, en: dominant, it: dominante }
+  - { zh: 下属音, en: subdominant, it: sottodominante }
+  - { zh: 导音, en: leading tone, it: sensibile }
+  - { zh: 音级, en: pitch class, it: grado }
+  - { zh: 转调, en: modulation, it: modulazione }
+  - { zh: 离调, en: tonicization, it: momentanea }
+  - { zh: 和弦进行, en: chord progression, it: progresso dell'accordo }
+  - { zh: 终止式, en: cadence, it: cadenza }
+  - { zh: 属七和弦, en: dominant seventh chord, it: accordo di settima di dominante }
+  - { zh: 数字低音, en: figured bass, it: basso numerato }
+  - { zh: 通奏低音, en: basso continuo, it: basso continuo }
+  - { zh: 三度叠置, en: tertian, it: per terze }
+  - { zh: 五度循环, en: circle of fifths, it: circolo delle quinte }
+  - { zh: 近关系调, en: closely related key }
+  - { zh: 远关系调, en: remotely related key }
+
+# ============================================================
+# 配器与乐器法（Orchestration）
+# ============================================================
+orchestration:
+  - { zh: 配器法, en: orchestration, fr: orchestration }
+  - { zh: 总谱, en: score, it: partitura }
+  - { zh: 分谱, en: part, it: parte }
+  - { zh: 全奏, en: tutti, it: tutti }
+  - { zh: 独奏, en: solo, it: solo }
+  - { zh: 齐奏, en: unison, it: unisono }
+  - { zh: 分部, en: divisi, it: divisi }
+  - { zh: 木管, en: woodwind, it: legni }
+  - { zh: 铜管, en: brass, it: ottoni }
+  - { zh: 弦乐, en: strings, it: archi }
+  - { zh: 打击乐, en: percussion, it: percussioni }
+  - { zh: 音域, en: range, it: registro }
+  - { zh: 最高音, en: register, it: registro }
+  - { zh: 音色, en: timbre, it: timbro }
+  - { zh: 力度, en: dynamics, it: dinamiche }
+  - { zh: 叠加, en: doubling, it: rafforzare }
+  - { zh: 融合, en: blending, it: fusione }
+  - { zh: 对比, en: contrast, it: contrasto }
+  - { zh: 平衡, en: balance, it: equilibrio }
+  - { zh: 织体, en: texture, it: tessitura }
+
+# ============================================================
+# 音乐表演术语（Performance）
+# ============================================================
+performance:
+  - { zh: 独奏家, en: soloist, it: strumentista }
+  - { zh: 指挥, en: conductor, it: direttore }
+  - { zh: 首席, en: concertmaster, it: primo violino }
+  - { zh: 乐团, en: orchestra, it: orchestra }
+  - { zh: 合唱团, en: choir, it: coro }
+  - { zh: 室内乐团, en: chamber orchestra, it: orchestra da camera }
+  - { zh: 首演, en: premiere, fr: premiere }
+  - { zh: 录音, en: recording, it: incisione }
+  - { zh: 现场, en: live, it: dal vivo }
+  - { zh: 背谱, en: from memory, it: a memoria }
+  - { zh: 看谱, en: sight-reading, it: a prima vista }
+  - { zh: 即兴演奏, en: improvisation, it: improvvisazione }
+  - { zh: 揉弦, en: vibrato, it: vibrato }
+  - { zh: 颤音, en: tremolo, it: tremolo }
+  - { zh: 弓法, en: bowing, it: arcata }
+  - { zh: 指法, en: fingering, it: diteggiatura }
+  - { zh: 踏板, en: pedal, it: pedale }
+  - { zh: 延音踏板, en: sustain pedal, it: pedale del sustain }
+  - { zh: 柔音踏板, en: soft pedal, it: pedale una corda }
+  - { zh: 录音室, en: studio, it: studio }
+
+# ============================================================
+# 德语重要术语
+# ============================================================
+german_terms:
+  - { zh: 艺术歌曲, de: Lied, plural: Lieder }
+  - { zh: 主导动机, de: Leitmotiv }
+  - { zh: 总体艺术作品, de: Gesamtkunstwerk }
+  - { zh: 乐队, de: Kapelle }
+  - { zh: 音乐, de: Musik }
+  - { zh: 作曲家, de: Komponist }
+  - { zh: 演奏家, de: Interpret }
+  - { zh: 作品编号, de: Opusz }
+  - { zh: 作品号, de: Werknummer }
+  - { zh: 即兴演奏, de: Improvisation }
+  - { zh: 主导动机系统, de: Motivierung }
+  - { zh: 青年风格, de: Jugendstil }
+  - { zh: 表现主义, de: Expressionismus }
+  - { zh: 华尔兹, de: Walzer }
+  - { zh: 进行曲, de: Marsch }
+  - { zh: 交响诗, de: Tondichtung }
+  - { zh: 变奏曲, de: Variationen }
+  - { zh: 无调性, de: Atonalitat }
+  - { zh: 序列音乐, de: Zwölftonmusik }
+  - { zh: 新古典主义, de: Neoklassizismus }
+  - { zh: 晚期浪漫主义, de: Spatromantik }
+
+# ============================================================
+# 法语重要术语
+# ============================================================
+french_terms:
+  - { zh: 芭蕾, fr: ballet }
+  - { zh: 练习曲, fr: etude }
+  - { zh: 安可, fr: encore }
+  - { zh: 首演, fr: premiere }
+  - { zh: 即兴曲, fr: impromptu }
+  - { zh: 小品, fr: piece }
+  - { zh: 交响曲, fr: symphonie }
+  - { zh: 协奏曲, fr: concerto }
+  - { zh: 室内乐, fr: musique de chambre }
+  - { zh: 浪漫主义, fr: romantisme }
+  - { zh: 新古典主义, fr: neoclassicisme }
+  - { zh: 印象派, fr: impressionnisme }
+  - { zh: 表现主义, fr: expressionnisme }
+  - { zh: 六人团, fr: Les Six }
+  - { zh: 调式, fr: mode }
+  - { zh: 终止式, fr: cadence }
+  - { zh: 和弦, fr: accord }
+  - { zh: 旋律, fr: melodie }
+  - { zh: 和声, fr: harmonie }
+  - { zh: 进行, fr: progression }
+
+# ============================================================
+# 意大利语重要术语
+# ============================================================
+italian_terms:
+  - { zh: 奏鸣曲, it: sonata }
+  - { zh: 协奏曲, it: concerto }
+  - { zh: 交响曲, it: sinfonia }
+  - { zh: 小夜曲, it: serenata }
+  - { zh: 嬉游曲, it: divertimento }
+  - { zh: 奏鸣曲式, it: forma sonata }
+  - { zh: 回旋曲式, it: forma rondò }
+  - { zh: 变奏曲式, it: forma a variazioni }
+  - { zh: 华彩段, it: cadenza }
+  - { zh: 尾声, it: coda }
+  - { zh: 展开部, it: sviluppo }
+  - { zh: 终止式, it: cadenza }
+  - { zh: 柔板, it: adagio }
+  - { zh: 快板, it: allegro }
+  - { zh: 广板, it: largo }
+  - { zh: 庄板, it: grave }
+  - { zh: 小快板, it: allegretto }
+  - { zh: 活板, it: vivace }
+  - { zh: 急板, it: presto }
+  - { zh: 如歌, it: cantabile }
+  - { zh: 热情, it: appassionato }
+  - { zh: 庄严, it: maestoso }
+  - { zh: 优雅, it: grazioso }
+  - { zh: 辉煌, it: brillante }
+  - { zh: 轻巧, it: leggiero }
+  - { zh: 连奏, it: legato }
+  - { zh: 断奏, it: staccato }
+  - { zh: 保持, it: tenuto }
+  - { zh: 滑奏, it: glissando }
+  - { zh: 颤音, it: tremolo }
+  - { zh: 拨奏, it: pizzicato }
+  - { zh: 弱音器, it: sordino }
+  - { zh: 颤音, it: vibrato }
+  - { zh: 琶音, it: arpeggio }
+  - { zh: 渐强, it: crescendo }
+  - { zh: 渐弱, it: decrescendo }
+  - { zh: 渐快, it: accelerando }
+  - { zh: 渐慢, it: ritardando }
+  - { zh: 回原速, it: a tempo }
+  - { zh: 延长, it: rallentando }
+
+# ============================================================
+# 音乐体裁术语（详细）
+# ============================================================
+genre_detailed:
+  # 键盘音乐
+  - { zh: 前奏曲, en: prelude }
+  - { zh: 赋格, en: fugue }
+  - { zh: 组曲, en: suite }
+  - { zh: 帕蒂塔, en: partita }
+  - { zh: 平均律, en: well-tempered clavier }
+  - { zh: 托卡塔, en: toccata }
+  - { zh: 恰空, en: chaconne }
+  - { zh: 帕萨卡利亚, en: passacaglia }
+  - { zh: 变奏曲, en: variation }
+  - { zh: 奏鸣曲, en: sonata }
+  - { zh: 幻想曲, en: fantasia }
+  # 声乐
+  - { zh: 弥撒, en: mass }
+  - { zh: 安魂曲, en: requiem }
+  - { zh: 清唱剧, en: oratorio }
+  - { zh: 康塔塔, en: cantata }
+  - { zh: 经文歌, en: motet }
+  - { zh: 赞美诗, en: hymn }
+  - { zh: 圣咏, en: chant }
+  - { zh: 格里高利圣咏, en: Gregorian chant }
+  - { zh: 艺术歌曲, en: lied }
+  - { zh: 香颂, en: chanson }
+  - { zh: 牧歌, en: madrigal }
+  # 管弦乐
+  - { zh: 交响曲, en: symphony }
+  - { zh: 交响诗, en: symphonic poem }
+  - { zh: 序曲, en: overture }
+  - { zh: 协奏曲, en: concerto }
+  - { zh: 幻想交响曲, en: fantasia symphony }
+  - { zh: 标题音乐, en: program music }
+  - { zh: 绝对音乐, en: absolute music }
+  # 室内乐
+  - { zh: 弦乐四重奏, en: string quartet }
+  - { zh: 钢琴五重奏, en: piano quintet }
+  - { zh: 钢琴三重奏, en: piano trio }
+  - { zh: 木管五重奏, en: wind quintet }
+  - { zh: 奏鸣曲, en: sonata }
+  - { zh: 三重奏鸣曲, en: trio sonata }

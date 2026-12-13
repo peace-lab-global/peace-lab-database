@@ -188,6 +188,11 @@ cross_refs:
 - [阅读障碍干预 (Reading Disorders)](阅读/阅读Disorders干预.md)
 - [文学交叉索引系统 (Cross Reference)](%E6%96%87%E5%AD%A6/%E8%B7%A8%E5%8F%82%E8%80%83System.md)
 
+### 7. 🎵 音乐学院知识体系 (sit-music-database，导入)
+- [并入说明与目录结构](sit-music-database/并入说明.md) — 来源、模块清单、CI 豁免与关闭说明（原独立仓库全量并入）
+- [完整文档索引](sit-music-database/INDEX.md) — 基本乐理、视唱练耳、音乐表演、作曲理论、音乐学、音乐教育、音乐科技、音乐产业、指挥、音乐治疗、歌单分类、脑波科学、爵士/摇滚学院、音乐院校（1,400+ 篇）
+- [项目自述与学习路径](sit-music-database/README.md)
+
 ---
 
 ## 🗺️ 知识图谱

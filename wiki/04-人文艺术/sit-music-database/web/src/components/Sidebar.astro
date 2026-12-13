@@ -1,0 +1,83 @@
+---
+import { loadTaxonomy, findModuleById, getAllArticles, slugifyFilePath } from '../utils/taxonomy';
+import type { TaxonomyNode } from '../utils/taxonomy';
+
+interface Props {
+  currentModuleId?: string;
+  currentFilePath?: string;
+}
+
+const { currentModuleId, currentFilePath } = Astro.props;
+
+const taxonomy = loadTaxonomy();
+
+function getModuleSlug(node: TaxonomyNode): string {
+  return `/${node.id}-${node.name_en.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '')}`;
+}
+
+function renderTree(nodes: TaxonomyNode[], depth = 0) {
+  return nodes.map(node => {
+    const modSlug = getModuleSlug(node);
+    const articles = getAllArticles(node);
+    const hasChildren = node.children && node.children.length > 0;
+    const isActive = currentModuleId === node.id || 
+      (currentFilePath && articles.some(a => a.file === currentFilePath));
+    
+    return {
+      ...node,
+      slug: modSlug,
+      depth,
+      isActive,
+      articles,
+      hasChildren,
+      children: hasChildren ? renderTree(node.children!, depth + 1) : [],
+    };
+  });
+}
+
+const tree = renderTree(taxonomy.taxonomy);
+---
+
+<aside class="hidden lg:block w-72 shrink-0">
+  <div class="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto pr-4">
+    <h3 class="label mb-4 text-neutral-400">目录</h3>
+    <nav class="space-y-1">
+      {tree.map(node => (
+        <div>
+          <a
+            href={node.slug}
+            class={`block px-3 py-2 text-sm font-sans transition-colors border-l-2 ${
+              node.isActive
+                ? 'border-black bg-neutral-50 font-medium'
+                : 'border-transparent hover:bg-neutral-50 hover:border-neutral-300'
+            }`}
+          >
+            <span class="font-display text-xs mr-1.5 opacity-50">{node.id}</span>
+            {node.name_zh}
+          </a>
+          
+          {node.isActive && node.articles.length > 0 && (
+            <div class="ml-2 mt-1 space-y-0.5">
+              {node.articles.map(article => {
+                const articleSlug = '/' + slugifyFilePath(article.file || '');
+                const isCurrentArticle = currentFilePath === article.file;
+                return (
+                  <a
+                    href={articleSlug}
+                    class={`block px-3 py-1.5 text-xs transition-colors border-l-2 ${
+                      isCurrentArticle
+                        ? 'border-black text-black font-medium'
+                        : 'border-transparent text-neutral-500 hover:text-black hover:border-neutral-300'
+                    }`}
+                  >
+                    {article.name_zh}
+                  </a>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      ))}
+    </nav>
+  </div>
+</aside>

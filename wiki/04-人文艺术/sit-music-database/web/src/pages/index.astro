@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ModuleCard from '../components/ModuleCard.astro';
+import { loadTaxonomy, getAllModules, getAllArticles } from '../utils/taxonomy';
+import { getCollection } from 'astro:content';
+
+const taxonomy = loadTaxonomy();
+const modules = getAllModules(taxonomy.taxonomy);
+
+const allDocs = await getCollection('docs');
+const totalArticles = allDocs.length;
+const totalModules = modules.length;
+---
+
+<BaseLayout title="SIT Music" description="按照专业音乐院校完整知识体系构建的开放音乐学习资源库">
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="border-b border-black">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 py-20 md:py-32 lg:py-40">
+        <div class="max-w-4xl">
+          <p class="label mb-6">SIT Music Knowledge Database</p>
+          <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] tracking-tight mb-8">
+            SIT<br/>Music
+          </h1>
+          <p class="font-serif text-xl md:text-2xl text-neutral-700 leading-relaxed max-w-2xl mb-4">
+            按照专业音乐院校完整知识体系构建的开放音乐学习资源库
+          </p>
+          <p class="font-display text-lg italic text-neutral-500 max-w-xl">
+            An open music knowledge base structured around the complete conservatory curriculum
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="border-b border-black">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
+        <div class="grid grid-cols-2 md:grid-cols-4 divide-x divide-black border-b border-black">
+          <div class="py-8 md:py-12 px-4 md:px-6">
+            <p class="font-display text-4xl md:text-5xl lg:text-6xl font-bold">{totalArticles}+</p>
+            <p class="label mt-2">专业文档</p>
+          </div>
+          <div class="py-8 md:py-12 px-4 md:px-6">
+            <p class="font-display text-4xl md:text-5xl lg:text-6xl font-bold">{totalModules}</p>
+            <p class="label mt-2">专业模块</p>
+          </div>
+          <div class="py-8 md:py-12 px-4 md:px-6">
+            <p class="font-display text-4xl md:text-5xl lg:text-6xl font-bold">10+</p>
+            <p class="label mt-2">学科方向</p>
+          </div>
+          <div class="py-8 md:py-12 px-4 md:px-6">
+            <p class="font-display text-4xl md:text-5xl lg:text-6xl font-bold">CC</p>
+            <p class="label mt-2">BY-SA 4.0</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules Grid -->
+    <section class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 py-20 md:py-28">
+      <div class="mb-16">
+        <h2 class="font-display text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+          知识模块
+        </h2>
+        <p class="text-neutral-500 font-serif text-lg max-w-xl">
+          从基本乐理到音乐治疗，十大专业方向全覆盖
+        </p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-black">
+        {modules.map((mod) => (
+          <div class="bg-white">
+            <ModuleCard module={mod} />
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Inverted CTA Section -->
+    <section class="section-inverted">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 py-20 md:py-28">
+        <div class="max-w-3xl">
+          <h2 class="font-display text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            开始学习
+          </h2>
+          <p class="text-neutral-400 text-lg leading-relaxed mb-8 font-serif">
+            无论你是零基础的音乐爱好者，还是希望深化专业知识的音乐学生，这里都有适合你的学习路径。
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="/00-music-fundamentals" class="btn-primary bg-white text-black border-white hover:bg-black hover:text-white hover:border-white">
+              从零开始
+            </a>
+            <a href="/02-music-performance" class="btn-secondary border-white text-white hover:bg-white hover:text-black">
+              音乐表演
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</BaseLayout>

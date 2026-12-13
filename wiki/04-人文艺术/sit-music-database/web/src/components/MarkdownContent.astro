@@ -1,0 +1,54 @@
+---
+import MarkdownIt from 'markdown-it';
+import { rehypeRewriteLinks } from '../utils/links';
+
+interface Props {
+  content: string;
+  currentFilePath?: string;
+}
+
+const { content, currentFilePath } = Astro.props;
+
+const md = new MarkdownIt({
+  html: true,
+  linkify: true,
+  typographer: true,
+});
+
+let html = md.render(content);
+
+// Rewrite internal .md links if file path is provided
+if (currentFilePath) {
+  // Simple regex-based replacement for relative .md links
+  html = html.replace(/href="([^"]*\.md)"/g, (match, href) => {
+    if (href.startsWith('http') || href.startsWith('#') || href.startsWith('/')) {
+      return match;
+    }
+    // Resolve relative path
+    const currentDir = currentFilePath.replace(/\/[^\/]+$/, '');
+    let targetPath: string;
+    if (href.startsWith('./') || href.startsWith('../')) {
+      const parts = currentDir.split('/');
+      let hrefParts = href.split('/');
+      for (const part of hrefParts) {
+        if (part === '..') {
+          parts.pop();
+        } else if (part !== '.' && part !== '') {
+          parts.push(part);
+        }
+      }
+      targetPath = parts.join('/');
+    } else {
+      targetPath = currentDir + '/' + href;
+    }
+    // Convert to slug
+    const slug = targetPath
+      .replace(/\.md$/, '')
+      .toLowerCase()
+      .replace(/_/g, '-');
+    return `href="/${slug}"`;
+  });
+}
+---
+
+<div set:html={html} />

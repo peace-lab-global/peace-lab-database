@@ -1,0 +1,134 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import Sidebar from '../components/Sidebar.astro';
+import { loadTaxonomy, findModuleById, getAllArticles, getAllModules, slugifyFilePath } from '../utils/taxonomy';
+
+export async function getStaticPaths() {
+  const taxonomy = loadTaxonomy();
+  const modules = getAllModules(taxonomy.taxonomy);
+  
+  return modules.map(mod => {
+    const slug = `${mod.id}-${mod.name_en.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '')}`;
+    return {
+      params: { moduleId: slug },
+      props: { moduleId: mod.id },
+    };
+  });
+}
+
+const { moduleId } = Astro.props;
+const taxonomy = loadTaxonomy();
+const mod = findModuleById(taxonomy.taxonomy, moduleId);
+
+if (!mod) {
+  return Astro.redirect('/404');
+}
+
+const articles = getAllArticles(mod);
+const modSlug = `/${mod.id}-${mod.name_en.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '')}`;
+
+// Get all docs from content collection for metadata
+import { getCollection } from 'astro:content';
+const allDocs = await getCollection('docs');
+
+function findDocMeta(filePath: string) {
+  const slug = slugifyFilePath(filePath);
+  return allDocs.find(d => {
+    const docSlug = d.id.replace(/\.md$/, '').toLowerCase().replace(/_/g, '-');
+    return slug.includes(docSlug) || docSlug.includes(slug.replace(/^.*\//, ''));
+  });
+}
+
+const difficultyMap: Record<string, string> = {
+  beginner: '入门',
+  intermediate: '中级',
+  advanced: '进阶',
+  expert: '专家',
+};
+---
+
+<BaseLayout title={`${mod.name_zh} — ${mod.name_en}`} description={mod.description}>
+  <Header />
+  
+  <main class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
+    <div class="flex gap-12">
+      <div class="flex-1 min-w-0">
+        <Breadcrumb items={[
+          { label: mod.name_zh },
+        ]} />
+        
+        <!-- Module Header -->
+        <header class="py-12 md:py-16 border-b border-black">
+          <div class="flex items-start gap-6 md:gap-8 mb-6">
+            <span class="font-display text-6xl md:text-8xl font-bold leading-none opacity-10">
+              {mod.id}
+            </span>
+            <div>
+              <p class="label mb-2">{mod.name_en}</p>
+              <h1 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
+                {mod.name_zh}
+              </h1>
+            </div>
+          </div>
+          
+          {mod.description && (
+            <p class="text-lg text-neutral-600 leading-relaxed max-w-2xl ml-0 md:ml-24">
+              {mod.description}
+            </p>
+          )}
+          
+          <div class="flex flex-wrap items-center gap-4 mt-6 ml-0 md:ml-24 text-sm font-sans">
+            <span class="px-3 py-1 border border-black">
+              {articles.length} 篇文档
+            </span>
+            {mod.difficulty_base && (
+              <span class="px-3 py-1 border border-neutral-300 text-neutral-600">
+                难度: {difficultyMap[mod.difficulty_base] || mod.difficulty_base}
+              </span>
+            )}
+            {mod.prerequisite && mod.prerequisite.length > 0 && (
+              <span class="text-neutral-500">
+                前置: {mod.prerequisite.join(', ')}
+              </span>
+            )}
+          </div>
+        </header>
+
+        <!-- Articles List -->
+        <section class="py-8 md:py-12">
+          <h2 class="font-display text-2xl md:text-3xl font-bold mb-8">
+            文档列表
+          </h2>
+          
+          {articles.length > 0 ? (
+            <div class="divide-y divide-neutral-200">
+              {articles.map(article => {
+                const slug = '/' + slugifyFilePath(article.file || '');
+                const docMeta = article.file ? findDocMeta(article.file) : undefined;
+                return (
+                  <ArticleCard
+                    title={article.name_zh}
+                    slug={slug}
+                    category={docMeta?.data?.category}
+                    difficulty={docMeta?.data?.difficulty}
+                    lastUpdated={docMeta?.data?.last_updated}
+                  />
+                );
+              })}
+            </div>
+          ) : (
+            <p class="text-neutral-500 py-8">此模块下暂无文档。</p>
+          )}
+        </section>
+      </div>
+      
+      <Sidebar currentModuleId={moduleId} />
+    </div>
+  </main>
+  
+  <Footer />
+</BaseLayout>

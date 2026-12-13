@@ -53,6 +53,12 @@ def main():
         print("No changed_files.txt — nothing to check.")
         return 0
     files = [unquote_path(l.strip()) for l in changed.read_text().splitlines() if l.strip()]
+    # imported standalone projects keep their original link graph;
+    # their legacy broken links are baselined at import time
+    imported_prefixes = (
+        'wiki/04-人文艺术/sit-music-database/',
+    )
+    files = [f for f in files if not f.startswith(imported_prefixes)]
     if not files:
         print("No changed content files to check.")
         return 0
