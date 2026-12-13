@@ -1,0 +1,80 @@
+---
+import Layout from './Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Sidebar from '../components/Sidebar.astro';
+
+export interface Props {
+  title: string;
+  description?: string;
+  category?: string;
+  subcategory?: string;
+  categorySlug?: string;
+  subcategorySlug?: string;
+  lastUpdated?: string;
+  tags?: string[];
+  refSchools?: string[];
+  docType?: string;
+}
+
+const { title, description, category, subcategory, categorySlug, subcategorySlug, lastUpdated, tags, refSchools, docType } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title={title} description={description}>
+  <Header />
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
+      <aside class="hidden lg:block w-60 shrink-0 pt-12">
+        <Sidebar currentCategory={categorySlug} currentSubcategory={subcategorySlug} />
+      </aside>
+      <main class="flex-1 min-w-0 pt-8 lg:pt-12 pb-16">
+        {(category || subcategory) && (
+          <nav class="flex items-center gap-2 text-xs mb-8 tracking-wide" style="color: var(--text-muted);">
+            <a href={`${base}/`} class="transition-colors" style="color: var(--text-muted);">首页</a>
+            {category && categorySlug && (
+              <>
+                <span style="color: var(--border-color);">/</span>
+                <a href={`${base}/${categorySlug}/`} class="transition-colors" style="color: var(--text-secondary);">{category}</a>
+              </>
+            )}
+            {subcategory && subcategorySlug && (
+              <>
+                <span style="color: var(--border-color);">/</span>
+                <a href={`${base}/${categorySlug}/${subcategorySlug}/`} class="transition-colors" style="color: var(--text-secondary);">{subcategory}</a>
+              </>
+            )}
+          </nav>
+        )}
+
+        <article class="prose max-w-none">
+          <h1 class="mb-4" style="font-size: clamp(2rem, 4vw, 3rem);">{title}</h1>
+
+          {(docType || lastUpdated || (tags && tags.length > 0) || (refSchools && refSchools.length > 0)) && (
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm mb-10 pb-8" style="color: var(--text-secondary); border-bottom: 1px solid var(--border-color);">
+              {docType && (
+                <span class="px-3 py-1 text-xs tracking-wider" style="background-color: var(--bg-secondary); color: var(--accent); border: 1px solid var(--border-color);">{docType}</span>
+              )}
+              {lastUpdated && (
+                <span class="text-xs">{lastUpdated}</span>
+              )}
+              {refSchools && refSchools.length > 0 && (
+                <span class="text-xs" style="color: var(--text-muted);">参考: {refSchools.join(' · ')}</span>
+              )}
+              {tags && tags.length > 0 && (
+                <div class="flex flex-wrap gap-2">
+                  {tags.map((tag) => (
+                    <span class="px-2 py-0.5 text-xs" style="background-color: var(--bg-secondary); color: var(--text-secondary);">{tag}</span>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          <slot />
+        </article>
+      </main>
+    </div>
+  </div>
+  <Footer />
+</Layout>

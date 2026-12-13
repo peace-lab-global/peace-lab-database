@@ -1,0 +1,56 @@
+---
+import { categories } from '../lib/navigation';
+
+export interface Props {
+  currentCategory?: string;
+  currentSubcategory?: string;
+}
+
+const { currentCategory, currentSubcategory } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<div class="sticky top-28">
+  <div class="mb-8">
+    <a href={`${base}/search/`} class="flex items-center gap-2 w-full px-4 py-3 text-sm transition-colors" style="border: 1px solid var(--border-color); color: var(--text-secondary);">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.3-4.3"></path>
+      </svg>
+      <span>搜索文档...</span>
+    </a>
+  </div>
+
+  <nav class="space-y-5 max-h-[calc(100vh-10rem)] overflow-y-auto pr-2">
+    {categories.map((cat) => {
+      const isActive = currentCategory === cat.slug;
+      return (
+        <div>
+          <a
+            href={`${base}/${cat.slug}/`}
+            class="block font-serif text-sm mb-2 transition-colors"
+            style={`color: ${isActive ? 'var(--text-primary)' : 'var(--text-secondary)'}; font-weight: ${isActive ? '500' : '400'};`}
+          >
+            {cat.title}
+          </a>
+          {isActive && (
+            <div class="space-y-0.5 ml-1 pl-3" style="border-left: 1px solid var(--border-color);">
+              {cat.subcategories.map((sub) => {
+                const isSubActive = currentSubcategory === sub.slug;
+                return (
+                  <a
+                    href={`${base}/${cat.slug}/${sub.slug}/`}
+                    class="block text-xs py-1 transition-colors"
+                    style={`color: ${isSubActive ? 'var(--accent)' : 'var(--text-secondary)'}; font-weight: ${isSubActive ? '500' : '400'};`}
+                  >
+                    {sub.title}
+                  </a>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      );
+    })}
+  </nav>
+</div>

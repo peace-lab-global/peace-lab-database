@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Asset working files
+assets/*.tmp
+assets/*.psd
+
+# 版权敏感资源：仅本地参考，绝不提交到公开仓库（博物馆藏品图等）
+assets/images/_restricted/
+# 原图归档：体积大，压缩缩略图已替代，按需保留本地
+assets/images/_originals/
+
+# Build outputs
+dist/
+.venv/
+__pycache__/
+*.pyc
+
+# Generated content (prebuild copies from top-level dirs)
+src/content/
+!src/content/.gitkeep
+
+# Node.js
+node_modules/
+.astro/

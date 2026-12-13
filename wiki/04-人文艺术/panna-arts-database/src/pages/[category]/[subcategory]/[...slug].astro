@@ -1,0 +1,40 @@
+---
+import DocLayout from '../../../layouts/DocLayout.astro';
+import { allDocs, getDoc } from '../../../lib/content';
+import { categorySlugMap, subcategorySlugMap, getCategoryById, getSubcategoryById } from '../../../lib/navigation';
+
+export function getStaticPaths() {
+  return allDocs.map((doc) => {
+    const catSlug = categorySlugMap[doc.categoryId] || doc.categoryId.toLowerCase().replace(/_/g, '-');
+    const subSlug = subcategorySlugMap[doc.subcategoryId] || doc.subcategoryId.toLowerCase().replace(/_/g, '-');
+    return {
+      params: {
+        category: catSlug,
+        subcategory: subSlug,
+        slug: doc.slug,
+      },
+      props: { doc },
+    };
+  });
+}
+
+const { doc } = Astro.props;
+const category = getCategoryById(doc.categoryId);
+const subcategory = getSubcategoryById(doc.categoryId, doc.subcategoryId);
+const { Content } = doc;
+---
+
+<DocLayout
+  title={doc.title}
+  description={doc.frontmatter.doc_type}
+  category={category?.title}
+  subcategory={subcategory?.title}
+  categorySlug={category?.slug}
+  subcategorySlug={subcategory?.slug}
+  lastUpdated={doc.frontmatter.last_updated}
+  tags={doc.frontmatter.tags}
+  refSchools={doc.frontmatter.ref_schools}
+  docType={doc.frontmatter.doc_type}
+>
+  <Content />
+</DocLayout>

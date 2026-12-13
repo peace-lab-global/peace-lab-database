@@ -1,0 +1,54 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="搜索 — Panna Arts">
+  <Header />
+  <div class="max-w-4xl mx-auto px-6 lg:px-8 py-16 lg:py-24">
+    <div class="max-w-2xl mb-12">
+      <p class="text-xs tracking-[0.4em] uppercase mb-4" style="color: var(--accent);">Search</p>
+      <h1 class="font-serif mb-6" style="color: var(--text-primary); font-size: clamp(2.5rem, 5vw, 3.5rem);">搜索文档</h1>
+      <div class="gold-line w-16 mb-6"></div>
+      <p style="color: var(--text-secondary);">在知识库中查找专业文档、课程资料与艺术教育资源。</p>
+    </div>
+
+    <div id="search" data-base={base}></div>
+  </div>
+  <Footer />
+</Layout>
+
+<script>
+  import { PagefindUI } from '@pagefind/default-ui';
+
+  const searchEl = document.getElementById('search');
+  const base = searchEl?.getAttribute('data-base') || '';
+
+  new PagefindUI({
+    element: '#search',
+    baseUrl: base,
+    pageSize: 10,
+    showSubResults: true,
+    showEmptyFilters: false,
+    excerptLength: 24,
+    translations: {
+      placeholder: '输入关键词搜索...',
+      clear_search: '清除',
+      load_more: '加载更多结果',
+      search_label: '搜索',
+      filters_label: '筛选',
+      zero_results: '未找到相关结果',
+      many_results: '找到 [COUNT] 个结果',
+      one_result: '找到 1 个结果',
+      alt_search: '未找到 [SEARCH] 的结果。改为显示 [DIFFERENT] 的结果。',
+      search_suggestion: '未找到 [SEARCH] 的结果。请尝试以下搜索：',
+      searching: '正在搜索 [SEARCH]...',
+    },
+  });
+</script>
+
+<style is:global>
+  @import '@pagefind/default-ui/css/ui.css';
+</style>

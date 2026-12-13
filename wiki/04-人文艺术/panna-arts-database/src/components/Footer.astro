@@ -1,0 +1,36 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+
+<footer class="mt-24" style="border-top: 1px solid var(--border-color);">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 lg:py-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+      <div>
+        <a href={`${base}/`} class="font-serif text-2xl tracking-tight block mb-4" style="color: var(--text-primary);">Panna Arts</a>
+        <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
+          全球顶尖艺术院校专业文档知识库<br />
+          参照 RISD、Yale、RCA、UAL 等院校课程体系
+        </p>
+      </div>
+      <div>
+        <h3 class="font-serif text-sm tracking-[0.25em] uppercase mb-4" style="color: var(--text-muted);">导航</h3>
+        <div class="space-y-2">
+          <a href={`${base}/`} class="block text-sm transition-colors" style="color: var(--text-secondary);">首页</a>
+          <a href={`${base}/search/`} class="block text-sm transition-colors" style="color: var(--text-secondary);">搜索</a>
+          <a href="https://github.com/panna-arts/panna-arts-database" target="_blank" rel="noopener" class="block text-sm transition-colors" style="color: var(--text-secondary);">GitHub</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-serif text-sm tracking-[0.25em] uppercase mb-4" style="color: var(--text-muted);">关于</h3>
+        <p class="text-sm leading-relaxed" style="color: var(--text-secondary);">
+          本项目涵盖 11 个学科门类、51 个专业方向、314 篇文档，为艺术教育提供系统化的知识参考。
+        </p>
+      </div>
+    </div>
+    <div class="gold-line mt-12"></div>
+    <div class="mt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-xs" style="color: var(--text-muted);">&copy; 2026 Panna Arts. All rights reserved.</p>
+      <p class="text-xs" style="color: var(--text-muted);">Built with Astro</p>
+    </div>
+  </div>
+</footer>
