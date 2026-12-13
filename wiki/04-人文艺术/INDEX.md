@@ -188,6 +188,11 @@ cross_refs:
 - [阅读障碍干预 (Reading Disorders)](阅读/阅读Disorders干预.md)
 - [文学交叉索引系统 (Cross Reference)](%E6%96%87%E5%AD%A6/%E8%B7%A8%E5%8F%82%E8%80%83System.md)
 
+### 6. 📚 文学院课程体系知识库 (lonely-reader-database，导入)
+- [项目首页与目录结构](lonely-reader-database/INDEX.md) — 中国语言文学、外文、新传、戏影、创写、书单、书架、读书会与中华经典（原独立仓库全量并入）
+- [自述（完整导航）](lonely-reader-database/自述.md)
+- [写作规范](lonely-reader-database/写作规范.md) · [代理指南](lonely-reader-database/代理指南.md)
+
 ### 7. 🎵 音乐学院知识体系 (sit-music-database，导入)
 - [并入说明与目录结构](sit-music-database/并入说明.md) — 来源、模块清单、CI 豁免与关闭说明（原独立仓库全量并入）
 - [完整文档索引](sit-music-database/INDEX.md) — 基本乐理、视唱练耳、音乐表演、作曲理论、音乐学、音乐教育、音乐科技、音乐产业、指挥、音乐治疗、歌单分类、脑波科学、爵士/摇滚学院、音乐院校（1,400+ 篇）
@@ -202,6 +207,13 @@ cross_refs:
 - [并入说明与目录结构](cinelume-database/并入说明.md) — 来源、内容清单、CI 豁免与关闭说明（原独立仓库全量并入）
 - [项目索引](cinelume-database/INDEX.md) — 电影基础、九大制作工种、影评、影片信息卡、视频论文、剧集专题、电影理论等 21 门类 1,410 篇
 - [项目总导航](cinelume-database/README.md) · [目录地图](cinelume-database/目录地图.md) · [研究台 Console](cinelume-database/console/README.md)
+
+### 10. 🖌️ 艺术学院专业课程体系 (panna-arts-database，导入)
+- [并入说明与目录结构](panna-arts-database/并入说明.md) — 来源、模块清单、CI 豁免、资产与版权核验说明（原独立仓库全量并入）
+- [专业文档索引](panna-arts-database/README.md) — 12 大类、60 个专业方向与专题、368 篇课程/技法/院校文档（参照 RISD、Yale、RCA、UAL、Slade、Parsons、CalArts、MIT Media Lab、Juilliard、Tisch）
+- [项目评估报告](panna-arts-database/ASSESSMENT.md) · [变更日志](panna-arts-database/CHANGELOG.md) · [贡献约定](panna-arts-database/CONTRIBUTING.md)
+
+> 与 `艺术/`、`媒体/`、`文学/` 的分工：本树为**艺术学科本体与课程体系**视角，既有内容为**疗愈应用**视角；本期整体导入，不合并去重。
 
 ---
 

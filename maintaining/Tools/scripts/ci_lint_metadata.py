@@ -40,9 +40,15 @@ def main():
     files = [unquote_path(l.strip()) for l in changed.read_text().splitlines() if l.strip()]
     # imported standalone projects keep their own frontmatter conventions
     imported_prefixes = (
+        'wiki/04-人文艺术/lonely-reader-database/',
         'wiki/04-人文艺术/sit-music-database/',
         'wiki/04-人文艺术/aporia-database/',
         'wiki/04-人文艺术/cinelume-database/',
+        'wiki/04-人文艺术/panna-arts-database/',
+        # fat-looser-database split import (2026-12)
+        'wiki/02-心智心理/减脂与体重管理/',
+        'wiki/03-生命科学/减脂与体重管理/',
+        'wiki/06-临床专题/减脂与体重管理/',
     )
     files = [f for f in files if not f.startswith(imported_prefixes)]
     # only lint content files: wiki/industry/research pillars plus skills/ and career/ (extracted from pillars)

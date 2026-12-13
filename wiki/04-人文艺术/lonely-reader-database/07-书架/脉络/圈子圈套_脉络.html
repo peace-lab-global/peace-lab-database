@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圈子圈套 · 脉络 — 王强 | 孤独读者</title>
+<style>
+:root{
+  --paper:#f3ecdc;
+  --paper-2:#ece3cf;
+  --paper-3:#f7f1e3;
+  --ink:#211e17;
+  --ink-soft:#4b463a;
+  --mute:#6f6652;
+  --line:rgba(33,30,23,.16);
+  --line-soft:rgba(33,30,23,.09);
+  --red:#9a2e1e;
+  --red-2:#c35540;
+  --gold:#8c6b3a;
+  --dark:#16130c;
+  --dark-2:#1e1a11;
+  --dark-text:#eee5cf;
+  --dark-mute:rgba(238,229,207,.62);
+  --dark-line:rgba(238,229,207,.16);
+  --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+  --kai:"Kaiti SC","STKaiti","KaiTi","Noto Serif SC","Songti SC",serif;
+  --didot:"Didot","Bodoni 72","Georgia","Times New Roman",serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:16px;
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+::selection{background:var(--red);color:var(--paper)}
+a{color:inherit;text-decoration:none}
+::focus-visible{outline:2px solid var(--red-2);outline-offset:3px}
+.grain{
+  position:fixed;inset:0;z-index:120;pointer-events:none;
+  opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* ---------- top bar ---------- */
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  height:56px;padding:0 clamp(18px,4vw,46px);
+  background:rgba(243,236,220,.86);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:1px solid transparent;
+  transition:border-color .4s ease;
+}
+.topbar.scrolled{border-bottom-color:var(--line-soft)}
+.brand{display:flex;align-items:baseline;gap:10px;font-size:13.5px;letter-spacing:.14em;white-space:nowrap}
+.brand-cn{font-weight:600}
+.brand-sep{color:var(--mute);font-size:11px}
+.brand-sub{font-family:var(--kai);color:var(--red);letter-spacing:.22em}
+.topnav{display:flex;gap:clamp(14px,2.2vw,30px);font-family:var(--kai);font-size:13px;letter-spacing:.22em;color:var(--ink-soft)}
+.topnav a{position:relative;padding:4px 0;transition:color .3s}
+.topnav a::after{content:"";position:absolute;left:50%;bottom:-1px;width:0;height:1px;background:var(--red);transition:all .35s ease}
+.topnav a:hover{color:var(--red)}
+.topnav a:hover::after{left:0;width:100%}
+@media(max-width:860px){.topnav{display:none}}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:100vh;min-height:100svh;
+  display:flex;flex-direction:column;
+  padding:clamp(88px,12vh,124px) clamp(20px,5vw,64px) clamp(18px,3vh,30px);
+  overflow:hidden;
+}
+.hero-rules{
+  position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/12 - 1px),rgba(33,30,23,.045) calc(100%/12 - 1px),rgba(33,30,23,.045) calc(100%/12));
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 86%,transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 86%,transparent 100%);
+}
+.hero-dao{
+  position:absolute;left:-9vw;top:52%;transform:translateY(-50%);
+  font-family:var(--serif);font-weight:700;font-size:64vmin;line-height:1;
+  color:rgba(33,30,23,.025);-webkit-text-stroke:1px rgba(33,30,23,.07);
+  pointer-events:none;user-select:none;z-index:0;
+}
+.hero-inner{
+  position:relative;z-index:2;flex:1;
+  display:flex;align-items:center;justify-content:space-between;gap:clamp(24px,5vw,80px);
+}
+.hero-left{
+  display:flex;flex-direction:column;justify-content:space-between;
+  align-self:stretch;padding:clamp(4px,1.6vh,18px) 0 clamp(8px,3vh,36px);
+  max-width:330px;
+}
+.hero-kicker{display:flex;align-items:center;gap:12px;font-family:var(--kai);font-size:13px;letter-spacing:.3em;color:var(--ink-soft)}
+.hero-kicker::before{content:"";width:7px;height:7px;background:var(--red);flex:none}
+.hero-kicker span{font-family:var(--didot);font-size:10px;letter-spacing:.32em;color:var(--mute)}
+.hero-meta{margin-top:clamp(18px,3vh,30px);font-size:12.5px;line-height:2.15;letter-spacing:.1em;color:var(--mute)}
+.hero-meta p::before{content:"—";margin-right:10px;color:rgba(154,46,30,.55)}
+.hero-quote{margin-top:auto;padding-top:clamp(28px,6vh,60px)}
+.hero-quote-text{font-family:var(--kai);font-size:clamp(17px,1.55vw,21px);line-height:2.05;letter-spacing:.14em;color:var(--ink-soft)}
+.hero-quote-attr{margin-top:14px;font-size:11.5px;letter-spacing:.16em;color:var(--mute)}
+.hero-quote-attr::before{content:"";display:inline-block;width:26px;height:1px;background:var(--line);margin-right:10px;vertical-align:middle}
+.hero-right{display:flex;align-items:flex-start;gap:clamp(14px,2vw,26px);align-self:stretch;padding-top:clamp(0px,2vh,24px)}
+.title-side{
+  writing-mode:vertical-rl;font-size:11.5px;letter-spacing:.52em;color:var(--mute);
+  padding-top:6px;user-select:none;
+}
+.hero-title{
+  writing-mode:vertical-rl;
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(54px,10.5vh,132px);
+  line-height:1.06;letter-spacing:.02em;color:var(--ink);
+  display:block;
+}
+.hero-title span{display:inline-block;opacity:0;filter:blur(7px);transform:translateY(-14px);animation:inkIn 1.15s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(.18s + var(--i)*.09s)}
+@keyframes inkIn{to{opacity:1;filter:blur(0);transform:none}}
+.hero-seal-wrap{display:flex;align-items:flex-end;gap:18px;margin-top:22px}
+.seal{
+  display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  width:62px;padding:7px 0;background:linear-gradient(150deg,#a4341f,#872415);
+  color:var(--paper);font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.18;
+  border-radius:5px;letter-spacing:.02em;
+  box-shadow:inset 0 0 0 2px rgba(243,236,220,.5),0 3px 10px rgba(33,30,23,.16);
+  transform:rotate(-4deg);user-select:none;
+}
+.seal.small{width:44px;font-size:15px;padding:5px 0;border-radius:4px}
+.hero-seal{opacity:0;animation:stamp .55s ease-out .95s forwards}
+@keyframes stamp{0%{opacity:0;transform:rotate(-4deg) scale(1.7)}60%{opacity:1;transform:rotate(-4deg) scale(.95)}100%{opacity:1;transform:rotate(-4deg) scale(1)}}
+.hero-foot{
+  position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  border-top:1px solid var(--line);margin-top:clamp(18px,3.2vh,36px);padding-top:clamp(14px,2.6vh,22px);
+}
+.hero-toc{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,42px);font-family:var(--kai);font-size:13.5px;letter-spacing:.2em;color:var(--ink-soft)}
+.hero-toc a{display:inline-flex;align-items:baseline;gap:8px;padding:4px 0;border-bottom:1px solid transparent;transition:all .3s}
+.hero-toc a:hover{color:var(--red);border-bottom-color:rgba(154,46,30,.35)}
+.hero-toc i{font-style:normal;font-size:10.5px;color:var(--red);letter-spacing:.1em;font-family:var(--kai)}
+.scroll-cue{display:inline-flex;flex-direction:column;align-items:center;gap:8px;font-size:10.5px;letter-spacing:.3em;color:var(--mute)}
+.cue-line{position:relative;width:1px;height:42px;background:var(--line);overflow:hidden}
+.cue-line::after{content:"";position:absolute;left:0;top:-14px;width:1px;height:14px;background:var(--red);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%{top:-14px}70%{top:42px}100%{top:42px}}
+@media(max-width:820px){
+  .hero{justify-content:flex-start}
+  .hero-inner{display:flex;flex-direction:column}
+  .hero-left{display:contents}
+  .hero-head{order:1;width:100%}
+  .hero-right{order:2;display:flex;align-self:stretch;padding-top:0;margin:clamp(22px,4.5vh,34px) 0 4px}
+  .hero-bottom{order:3;width:100%}
+  .title-side{display:none}
+  .hero-title{
+    writing-mode:horizontal-tb;display:flex;flex-wrap:nowrap;
+    font-size:clamp(38px,12.5vw,68px);letter-spacing:.04em;
+  }
+  .hero-quote{margin-top:clamp(20px,4vh,30px);padding-top:0}
+  .hero-dao{font-size:88vmin;left:-26vw;top:56%;opacity:.8}
+  .hero-toc{gap:14px 22px}
+  .scroll-cue{display:none}
+}
+/* ---------- shared section ---------- */
+.section{padding:clamp(84px,12vh,136px) 0;position:relative}
+.wrap{max-width:1060px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.wide{max-width:1200px}
+.kicker{display:flex;align-items:center;gap:12px;font-family:var(--kai);font-size:13px;letter-spacing:.3em;color:var(--ink-soft)}
+.kdot{width:7px;height:7px;background:var(--red);flex:none}
+.ken{font-family:var(--didot);font-size:10px;letter-spacing:.34em;color:var(--mute);border-left:1px solid var(--line);padding-left:14px;margin-left:4px}
+h2{font-size:clamp(30px,4.2vw,50px);font-weight:600;line-height:1.32;letter-spacing:.02em;margin-top:20px;text-wrap:balance}
+.sec-sub{margin-top:16px;max-width:680px;color:var(--ink-soft);font-size:15px;line-height:1.95}
+.lead{font-size:clamp(17px,1.9vw,21px);line-height:1.95;color:var(--ink-soft);max-width:820px;text-align:justify;text-justify:inter-ideograph}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero-title span,.hero-seal{animation:none;opacity:1;filter:none;transform:none}.cue-line::after{animation:none}}
+/* ---------- chapter one : overture ---------- */
+.threads{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(40px,6vh,64px)}
+.thread{
+  position:relative;background:var(--paper-3);border:1px solid var(--line);
+  padding:30px 26px 24px;display:flex;flex-direction:column;
+  transition:transform .45s cubic-bezier(.22,1,.36,1),border-color .45s,box-shadow .45s;
+}
+.thread::before,.thread::after{content:"";position:absolute;width:12px;height:12px;pointer-events:none;opacity:.65}
+.thread::before{top:8px;left:8px;border-top:1px solid var(--gold);border-left:1px solid var(--gold)}
+.thread::after{bottom:8px;right:8px;border-bottom:1px solid var(--gold);border-right:1px solid var(--gold)}
+.thread:hover{transform:translateY(-6px);border-color:rgba(154,46,30,.4);box-shadow:0 22px 44px -24px rgba(33,30,23,.28)}
+.thread-badge{
+  width:48px;height:48px;display:grid;place-items:center;margin-bottom:20px;
+  border:1px solid var(--red);color:var(--red);font-family:var(--kai);font-size:22px;
+  transform:rotate(-2deg);background:rgba(154,46,30,.04);
+}
+.thread h3{font-size:19px;font-weight:600;letter-spacing:.04em;display:flex;align-items:baseline;gap:10px}
+.thread h3 small{font-family:var(--kai);font-size:12px;color:var(--mute);letter-spacing:.2em;font-weight:400}
+.thread p{margin-top:12px;font-size:14.5px;line-height:1.95;color:var(--ink-soft);text-align:justify;text-justify:inter-ideograph}
+.thread-nodes{margin-top:auto;padding-top:16px;border-top:1px dashed var(--line);font-family:var(--kai);font-size:12px;letter-spacing:.08em;color:var(--mute)}
+.thread-nodes span+span::before{content:" · ";color:rgba(154,46,30,.55);margin:0 2px}
+.pullquote{
+  margin:clamp(56px,9vh,88px) auto 0;max-width:780px;text-align:center;
+  padding:clamp(24px,4vh,36px) 10px 0;position:relative;
+}
+.pullquote::before{content:"";display:block;width:56px;height:1px;background:var(--line);margin:0 auto 26px}
+.pullquote blockquote{font-family:var(--kai);font-size:clamp(20px,2.5vw,27px);line-height:1.95;letter-spacing:.06em;color:var(--ink);position:relative}
+.pullquote blockquote::before{content:"“";position:absolute;left:-.5em;top:-.35em;font-family:var(--serif);font-size:2.2em;color:rgba(154,46,30,.25);line-height:1}
+.pullquote figcaption{margin-top:16px;font-size:12px;letter-spacing:.22em;color:var(--mute)}
+@media(max-width:900px){.threads{grid-template-columns:1fr}}
+/* ---------- chapter two : cast ---------- */
+.cast{background:var(--paper-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.cast-intro{margin-top:18px;max-width:720px;color:var(--ink-soft);font-size:14.5px;line-height:1.95}
+.chart-wrap{
+  margin-top:clamp(30px,5vh,46px);
+  background:radial-gradient(120% 90% at 50% 0%,#221d12 0%,var(--dark) 58%,#12100a 100%);
+  border:1px solid rgba(33,30,23,.5);
+  padding:clamp(14px,2.6vw,30px) clamp(10px,2.2vw,26px) clamp(10px,1.8vw,16px);
+  position:relative;overflow:hidden;
+  box-shadow:0 30px 70px -40px rgba(22,19,12,.55);
+}
+.legend{display:flex;flex-wrap:wrap;gap:14px 26px;padding:2px 6px 14px;font-family:var(--kai);font-size:11.5px;letter-spacing:.1em;color:rgba(238,229,207,.62)}
+.legend span{display:inline-flex;align-items:center;gap:9px}
+.ln{display:inline-block;width:30px;height:1px;background:rgba(238,229,207,.55)}
+.ln-love{background:#c35540;height:2px}
+.ln-gold{background:#b58f52;height:2px}
+.ln-red{background:repeating-linear-gradient(90deg,#c35540 0 6px,transparent 6px 11px)}
+.ln-dot{background:repeating-linear-gradient(90deg,#b58f52 0 2px,transparent 2px 6px)}
+.constellation{width:100%;height:auto;display:block;font-family:var(--serif)}
+.constellation text{pointer-events:none}
+.edge{fill:none;stroke-linecap:round;transition:opacity .35s ease}
+.e-love{stroke:#c35540;stroke-width:2.2}
+.e-ink{stroke:rgba(238,229,207,.58);stroke-width:1.2}
+.e-thin{stroke:rgba(238,229,207,.34);stroke-width:1}
+.e-gray{stroke:rgba(238,229,207,.2);stroke-width:1}
+.e-gold{stroke:#b58f52;stroke-width:1.5}
+.e-gold-thin{stroke:rgba(181,143,82,.66);stroke-width:1}
+.e-gold-dot{stroke:#b58f52;stroke-width:1.2;stroke-dasharray:2 5}
+.e-red{stroke:#c35540;stroke-width:1.4;stroke-dasharray:6 5;opacity:.85}
+.e-red-bold{stroke:#c35540;stroke-width:1.8;stroke-dasharray:8 5}
+.e-dash-ink{stroke:rgba(238,229,207,.5);stroke-width:1.1;stroke-dasharray:4 5}
+.edge-label{font-family:var(--kai);font-size:12px;letter-spacing:.14em;fill:rgba(238,229,207,.55)}
+.edge-label.red{fill:#d0694f}
+.edge-label.gold{fill:#c09a5e}
+.group-label{font-family:var(--kai);font-size:11px;letter-spacing:.24em;fill:rgba(238,229,207,.4)}
+.node{cursor:pointer;outline:none;transition:opacity .35s ease}
+.node .shape{fill:#1e1a10;stroke:rgba(238,229,207,.72);stroke-width:1.2;transition:fill .28s,stroke .28s,stroke-width .28s}
+.node .nname{fill:#efe7d4;font-weight:600;transition:fill .28s}
+.node .nsub{fill:rgba(238,229,207,.52);font-size:11.5px;letter-spacing:.04em;transition:fill .28s}
+.node.hollow .shape{fill:transparent;stroke:rgba(192,154,94,.85);stroke-dasharray:3 3}
+.node.entity .shape{stroke:rgba(238,229,207,.55)}
+.node:hover .shape,.node:focus-visible .shape{stroke:#d0694f;stroke-width:1.8}
+.node:focus-visible .shape{stroke-width:2.4}
+.constellation.is-focus .node.is-dim{opacity:.16}
+.constellation.is-focus .node.is-neighbor{opacity:.95}
+.constellation.is-focus .edge.is-dim{opacity:.08}
+.constellation.is-focus .edge.is-active{opacity:1}
+.node.is-active .shape{fill:#a43624;stroke:#e07a5f;stroke-width:2.2}
+.node.is-active .nname{fill:#f7efdd}
+.node.is-active .nsub{fill:rgba(247,239,221,.85)}
+.chart-caption{
+  margin-top:6px;padding:12px 8px 2px;border-top:1px solid rgba(238,229,207,.16);
+  font-family:var(--kai);font-size:12.5px;letter-spacing:.06em;line-height:1.8;color:rgba(238,229,207,.6);
+  min-height:56px;transition:color .3s;
+}
+.chart-caption.is-live{color:rgba(247,239,221,.92)}
+.chart-mobile-note{display:none;margin-top:22px;font-family:var(--kai);font-size:13px;color:var(--mute);letter-spacing:.06em;border-left:2px solid rgba(154,46,30,.45);padding-left:14px}
+@media(max-width:900px){
+  .chart-wrap{display:none}
+  .chart-mobile-note{display:block}
+}
+.cast-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px;margin-top:clamp(36px,6vh,56px)}
+.person{
+  position:relative;border-top:1px solid var(--line);padding:24px 2px 26px;
+  transition:background .35s;overflow:hidden;
+}
+.person:hover{background:rgba(255,255,255,.32)}
+.person::after{
+  content:attr(data-n);position:absolute;right:2px;bottom:-6px;
+  font-family:var(--didot);font-size:64px;line-height:1;color:rgba(33,30,23,.055);
+  pointer-events:none;
+}
+.person-head{display:flex;align-items:baseline;gap:12px}
+.person-head h3{font-size:21px;font-weight:600;letter-spacing:.08em}
+.tag{font-family:var(--kai);font-size:11.5px;letter-spacing:.18em;color:var(--red);border:1px solid rgba(154,46,30,.4);padding:2px 8px}
+.person-rel{margin-top:12px;font-size:14px;line-height:1.9;color:var(--ink-soft);text-align:justify;text-justify:inter-ideograph}
+.person-end{margin-top:10px;font-size:13px;line-height:1.85;color:var(--mute)}
+.person-end b{font-family:var(--kai);font-weight:400;color:var(--red);margin-right:8px;letter-spacing:.14em;font-size:12px}
+@media(max-width:960px){.cast-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.cast-grid{grid-template-columns:1fr;gap:0}}
+/* ---------- chapter three : timeline ---------- */
+.timeline{position:relative;margin-top:clamp(48px,7vh,72px);padding-bottom:6px}
+.timeline::before{content:"";position:absolute;top:8px;bottom:120px;left:50%;width:1px;background:var(--line)}
+.act{position:relative;display:grid;grid-template-columns:1fr 120px 1fr;margin-bottom:clamp(56px,8vh,88px)}
+.act:last-of-type{margin-bottom:32px}
+.act-card{grid-column:1;padding-right:56px;text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.act:nth-child(even) .act-card{grid-column:3;padding-right:0;padding-left:56px;text-align:left;align-items:flex-start}
+.act-marker{grid-column:2;grid-row:1;justify-self:center;position:relative;z-index:2}
+.act-marker span{
+  display:grid;place-items:center;width:52px;height:52px;
+  background:var(--paper);border:1px solid var(--ink);color:var(--red);
+  font-family:var(--kai);font-size:21px;transform:rotate(2deg);
+  box-shadow:0 0 0 6px var(--paper);
+}
+.act:nth-child(even) .act-marker span{transform:rotate(-2deg)}
+.act-kicker{font-family:var(--kai);font-size:12px;letter-spacing:.28em;color:var(--red)}
+.act-card h3{font-size:clamp(22px,2.4vw,28px);font-weight:600;line-height:1.4;margin-top:10px;letter-spacing:.03em;text-wrap:balance}
+.act-body{margin-top:14px;font-size:14.5px;line-height:2;color:var(--ink-soft);text-align:justify;text-justify:inter-ideograph;max-width:430px}
+.act-quote{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--kai);font-size:14.5px;line-height:1.9;color:var(--ink);max-width:430px}
+.act-quote::before{content:"「";color:var(--red);margin-right:2px}
+.act-quote cite{display:block;margin-top:8px;font-style:normal;font-family:var(--serif);font-size:11.5px;letter-spacing:.16em;color:var(--mute);text-align:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;justify-content:flex-end;max-width:430px}
+.act:nth-child(even) .chips{justify-content:flex-start}
+.chips span{font-size:11px;letter-spacing:.12em;color:var(--mute);border:1px solid var(--line);padding:3px 10px}
+.act-featured .act-card{
+  position:relative;background:var(--paper-3);border:1px solid var(--line);
+  padding:30px 32px;margin-top:-10px;box-shadow:0 26px 50px -38px rgba(33,30,23,.3);
+}
+.act-featured .act-card::before{content:"";position:absolute;width:12px;height:12px;border-top:1px solid var(--gold);border-left:1px solid var(--gold);top:8px;left:8px;opacity:.6}
+.diff{display:inline-block;font-family:var(--kai);font-size:11.5px;letter-spacing:.08em;color:var(--red);border:1px dashed rgba(154,46,30,.5);padding:1px 8px;margin-left:4px;transform:translateY(-1px)}
+.timeline-end{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;padding-bottom:10px}
+.timeline-end .seal{transform:rotate(-3deg)}
+.timeline-end p{font-family:var(--kai);font-size:13px;letter-spacing:.16em;color:var(--mute);text-align:center}
+@media(max-width:860px){
+  .timeline::before{left:22px}
+  .act{grid-template-columns:56px 1fr;margin-bottom:52px}
+  .act-card,.act:nth-child(even) .act-card{grid-column:2;padding:0 0 0 22px;text-align:left;align-items:flex-start}
+  .act-marker{grid-column:1;grid-row:1;justify-self:start}
+  .act-marker span{width:44px;height:44px;font-size:18px;box-shadow:0 0 0 5px var(--paper)}
+  .act-card h3{font-size:20px}
+  .chips,.act:nth-child(even) .chips{justify-content:flex-start}
+  .act-featured .act-card{padding:22px 20px}
+  .act-body,.act-quote,.chips{max-width:none}
+}
+/* ---------- chapter four : decode (dark) ---------- */
+.way{
+  background:radial-gradient(120% 80% at 80% 0%,#201b10 0%,var(--dark) 55%,#100e08 100%);
+  color:var(--dark-text);overflow:hidden;
+}
+.way .kicker{color:rgba(238,229,207,.7)}
+.way .ken{color:rgba(238,229,207,.4);border-color:var(--dark-line)}
+.way h2{color:var(--dark-text)}
+.way .sec-sub{color:var(--dark-mute)}
+.way .lead{color:rgba(238,229,207,.78)}
+.way-ghost{
+  position:absolute;right:-6vw;top:8%;writing-mode:vertical-rl;
+  font-family:var(--serif);font-weight:700;font-size:38vmin;line-height:1.1;
+  color:transparent;-webkit-text-stroke:1px rgba(238,229,207,.045);
+  pointer-events:none;user-select:none;letter-spacing:.02em;
+}
+.layers{margin-top:clamp(40px,6vh,60px);border-bottom:1px solid var(--dark-line)}
+.layer{display:grid;grid-template-columns:64px 1fr auto;gap:22px;align-items:baseline;border-top:1px solid var(--dark-line);padding:22px 6px}
+.layer-no{font-family:var(--didot);font-size:15px;letter-spacing:.14em;color:rgba(238,229,207,.35)}
+.layer h4{font-size:18px;font-weight:600;letter-spacing:.12em;color:var(--dark-text)}
+.layer p{margin-top:6px;font-size:13.5px;line-height:1.85;color:var(--dark-mute)}
+.layer-tag{font-family:var(--kai);font-size:11.5px;letter-spacing:.18em;color:rgba(238,229,207,.4);white-space:nowrap}
+.layer.is-core{border-top:1px solid rgba(195,85,64,.5);position:relative;background:linear-gradient(90deg,rgba(195,85,64,.09),transparent 62%)}
+.layer.is-core::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--red-2)}
+.layer.is-core h4,.layer.is-core .layer-no{color:#e0795f}
+.layer.is-core .layer-tag{color:#d0694f}
+.bigquote{margin:clamp(56px,9vh,84px) 0 0;padding:clamp(28px,4vh,44px) 0;border-top:1px solid var(--dark-line);border-bottom:1px solid var(--dark-line);position:relative}
+.bigquote blockquote{font-family:var(--kai);font-size:clamp(19px,2.3vw,26px);line-height:2;letter-spacing:.04em;color:rgba(243,236,220,.92);max-width:920px;position:relative}
+.bigquote blockquote::before{content:"“";position:absolute;left:-.55em;top:-.4em;font-family:var(--serif);font-size:2.4em;color:rgba(195,85,64,.55);line-height:1}
+.bigquote figcaption{margin-top:18px;font-size:12px;letter-spacing:.22em;color:rgba(238,229,207,.45)}
+.cultures{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:clamp(48px,7vh,68px)}
+.culture{border:1px solid var(--dark-line);padding:clamp(24px,3.4vw,34px);background:rgba(255,255,255,.025)}
+.culture.strong{border-top:2px solid var(--gold)}
+.culture.weak{border-top:2px solid rgba(238,229,207,.32)}
+.culture-k{font-family:var(--didot);font-size:10px;letter-spacing:.36em;color:rgba(238,229,207,.4)}
+.culture h3{font-size:24px;font-weight:600;letter-spacing:.1em;margin-top:10px;color:var(--dark-text)}
+.culture.strong h3{color:#e3c48f}
+.culture ul{list-style:none;margin-top:18px}
+.culture li{position:relative;padding:9px 0 9px 22px;font-size:14.5px;line-height:1.85;color:rgba(238,229,207,.8);border-top:1px solid rgba(238,229,207,.08)}
+.culture li::before{content:"—";position:absolute;left:0;color:rgba(192,154,94,.75)}
+.culture.weak li::before{color:rgba(238,229,207,.35)}
+.culture-eg{margin-top:18px;font-family:var(--kai);font-size:12.5px;letter-spacing:.06em;color:rgba(238,229,207,.45)}
+.nuance{margin-top:20px;font-family:var(--kai);font-size:13.5px;line-height:1.95;letter-spacing:.04em;color:rgba(238,229,207,.62);border-left:2px solid rgba(192,154,94,.5);padding-left:16px}
+.editorial{
+  margin-top:clamp(56px,8vh,78px);border:1px solid rgba(238,229,207,.22);
+  background:rgba(255,255,255,.028);padding:clamp(24px,3.6vw,34px) clamp(22px,4vw,40px);
+}
+.ed-label{font-family:var(--kai);font-size:12px;letter-spacing:.3em;color:#d0694f;margin-bottom:14px}
+.editorial p{font-family:var(--kai);font-size:15px;line-height:2.05;letter-spacing:.03em;color:rgba(243,236,220,.82)}
+.editorial p+p{margin-top:12px}
+@media(max-width:860px){
+  .cultures{grid-template-columns:1fr}
+  .layer{grid-template-columns:44px 1fr;gap:14px}
+  .layer-tag{grid-column:2;justify-self:start;margin-top:-4px}
+  .way-ghost{display:none}
+}
+/* ---------- chapter seven : mirror (light) ---------- */
+.mirror{background:var(--paper-3);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.mirror-note{
+  margin-top:clamp(48px,7vh,68px);border:1px solid var(--line);
+  background:var(--paper);padding:clamp(24px,3.6vw,34px) clamp(22px,4vw,40px);
+}
+.mirror-note .ed-label{font-family:var(--kai);font-size:12px;letter-spacing:.3em;color:var(--red);margin-bottom:14px}
+.mirror-note p{font-size:14.5px;line-height:2;color:var(--ink-soft);text-align:justify;text-justify:inter-ideograph}
+.mirror-note p+p{margin-top:10px}
+.mirror-note p b{color:var(--ink);font-weight:600}
+.mirror-note .mn-caveat{margin-top:16px;font-family:var(--kai);font-size:13px;line-height:1.9;color:var(--mute);border-left:2px solid rgba(154,46,30,.45);padding-left:14px}
+.mplan{margin-top:clamp(48px,7vh,68px)}
+.mplan-label{font-family:var(--kai);font-size:12px;letter-spacing:.3em;color:var(--red);margin-bottom:16px}
+/* ---------- chapter eight : playbook ---------- */
+.pb-label{font-family:var(--kai);font-size:12px;letter-spacing:.3em;color:var(--red);margin:clamp(48px,7vh,68px) 0 16px}
+.mtable-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--paper-3)}
+.mtable{width:100%;border-collapse:collapse;font-size:13.5px;min-width:680px}
+.mtable caption{caption-side:top;text-align:left;font-family:var(--kai);font-size:12px;letter-spacing:.16em;color:var(--mute);padding:14px 18px 10px}
+.mtable th{font-family:var(--kai);font-weight:400;font-size:12px;letter-spacing:.18em;color:var(--red);text-align:left;padding:10px 18px;border-bottom:1px solid var(--line);background:rgba(154,46,30,.04);white-space:nowrap}
+.mtable td{padding:12px 18px;border-bottom:1px solid var(--line-soft);line-height:1.8;color:var(--ink-soft);vertical-align:top}
+.mtable tr:last-child td{border-bottom:none}
+.mtable td b{color:var(--ink);font-weight:600}
+.anti{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.anti-item{border:1px solid var(--line);border-left:2px solid rgba(154,46,30,.55);background:var(--paper-3);padding:14px 18px}
+.anti-item b{display:block;font-size:14.5px;font-weight:600;color:var(--ink);letter-spacing:.03em}
+.anti-item span{display:block;margin-top:4px;font-size:12.5px;line-height:1.75;color:var(--mute)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px}
+.metric{border-top:1px solid var(--line);padding:18px 2px 20px}
+.metric h4{font-size:16px;font-weight:600;letter-spacing:.06em;color:var(--red)}
+.metric p{margin-top:6px;font-size:13px;line-height:1.8;color:var(--ink-soft)}
+@media(max-width:860px){.anti{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.metrics{grid-template-columns:1fr}}
+/* ---------- chapter five : coda ---------- */
+.coda{padding-bottom:0}
+.coda .lead{margin-top:22px}
+.closing{
+  margin:clamp(56px,9vh,84px) auto;text-align:center;
+  font-family:var(--kai);font-size:clamp(28px,4.4vw,46px);line-height:1.9;letter-spacing:.12em;color:var(--ink);
+}
+.closing::before,.closing::after{content:"";display:block;width:44px;height:1px;background:var(--red);opacity:.5;margin:0 auto}
+.closing::before{margin-bottom:28px}
+.closing::after{margin-top:28px}
+.editions{border-top:1px solid var(--line)}
+.editions dl{display:grid;gap:0}
+.editions .row{display:grid;grid-template-columns:88px 1fr;gap:20px;border-bottom:1px solid var(--line-soft);padding:18px 4px}
+.editions dt{font-family:var(--kai);font-size:12.5px;letter-spacing:.24em;color:var(--red);padding-top:2px}
+.editions dd{font-size:14px;line-height:1.9;color:var(--ink-soft)}
+.xrefs{margin-top:clamp(40px,6vh,56px)}
+.xrefs-label{font-family:var(--kai);font-size:12px;letter-spacing:.3em;color:var(--red);margin-bottom:16px}
+.xref{
+  display:block;border:1px solid var(--line);background:var(--paper-3);
+  padding:18px 22px;margin-bottom:12px;
+  transition:transform .4s cubic-bezier(.22,1,.36,1),border-color .4s,box-shadow .4s;
+}
+.xref:hover{transform:translateY(-3px);border-color:rgba(154,46,30,.4);box-shadow:0 18px 36px -26px rgba(33,30,23,.3)}
+.xref h4{font-size:15.5px;font-weight:600;letter-spacing:.05em;color:var(--red)}
+.xref h4::after{content:" →";font-family:var(--didot)}
+.xref p{margin-top:6px;font-size:13px;line-height:1.85;color:var(--mute)}
+.page-foot{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:24px;
+  margin-top:clamp(56px,9vh,84px);padding:clamp(24px,4vh,34px) 0 clamp(26px,4vh,40px);
+  border-top:1px solid var(--line);
+}
+.foot-brand{display:flex;align-items:center;gap:18px}
+.foot-brand .seal{transform:rotate(-2deg)}
+.foot-brand p{font-size:13px;letter-spacing:.16em;color:var(--ink-soft)}
+.foot-brand small{display:block;margin-top:6px;font-size:11px;letter-spacing:.08em;color:var(--mute);line-height:1.8}
+.foot-meta{text-align:right;font-size:11px;letter-spacing:.2em;color:var(--mute);line-height:2}
+@media(max-width:640px){
+  .page-foot{flex-direction:column;align-items:flex-start}
+  .foot-meta{text-align:left}
+  .editions .row{grid-template-columns:1fr;gap:4px}
+}
+@media print{
+  .topbar,.grain,.scroll-cue,.hero-rules,.hero-dao{display:none}
+  .hero{min-height:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .chart-wrap{box-shadow:none}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-cn">圈子圈套</span>
+    <span class="brand-sep">/</span>
+    <span class="brand-sub">脉络</span>
+  </a>
+  <nav class="topnav" aria-label="章节导航">
+    <a href="#sanjuan">三卷</a>
+    <a href="#cast">人物</a>
+    <a href="#zhanju">战局</a>
+    <a href="#miju">迷局</a>
+    <a href="#zhongju">终局</a>
+    <a href="#decode">解码</a>
+    <a href="#duijing">对镜</a>
+    <a href="#caopan">操盘</a>
+    <a href="#coda">尾声</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-label="封面">
+    <div class="hero-rules" aria-hidden="true"></div>
+    <div class="hero-dao" aria-hidden="true">圈</div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-head">
+          <p class="hero-kicker">阅读脉络 <span>READING MAP</span></p>
+          <div class="hero-meta">
+            <p>王强 · 职场商战三部曲</p>
+            <p>清华大学出版社 · 长江文艺出版社</p>
+            <p>2006–2007 · 改编剧集《魔方》</p>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <div class="hero-quote">
+            <p class="hero-quote-text">没有纯粹的生意，<br>生意里面<br>一定有政治。</p>
+            <p class="hero-quote-attr">洪钧 · 《终局篇》谈判复盘</p>
+          </div>
+          <div class="hero-seal-wrap">
+            <div class="seal hero-seal" aria-hidden="true"><span>圈</span><span>套</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <p class="title-side" aria-hidden="true">战局 · 迷局 · 终局</p>
+        <h1 class="hero-title" aria-label="圈子圈套">
+          <span style="--i:0">圈</span><span style="--i:1">子</span><span style="--i:2">圈</span><span style="--i:3">套</span>
+        </h1>
+      </div>
+    </div>
+
+    <div class="hero-foot">
+      <nav class="hero-toc" aria-label="目录">
+        <a href="#sanjuan"><i>壹</i>三卷</a>
+        <a href="#cast"><i>贰</i>人物</a>
+        <a href="#zhanju"><i>叁</i>战局</a>
+        <a href="#miju"><i>肆</i>迷局</a>
+        <a href="#zhongju"><i>伍</i>终局</a>
+        <a href="#decode"><i>陆</i>解码</a>
+        <a href="#duijing"><i>柒</i>对镜</a>
+        <a href="#caopan"><i>捌</i>操盘</a>
+        <a href="#coda"><i>玖</i>尾声</a>
+      </nav>
+      <a class="scroll-cue" href="#sanjuan">
+        <span>向下</span>
+        <span class="cue-line"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= 卷一 · 三卷 ================= -->
+  <section class="section overture" id="sanjuan">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷一 · 三卷<span class="ken">THE TRILOGY</span></p>
+        <h2>一个圈子，三重圈套。</h2>
+        <p class="sec-sub">王强自述三部曲的思想层次逐部递进：第一部讲法家的法、术、势，第二部讲儒家的“己所不欲，勿施于人”，第三部讲道家的循环与超脱。三个大项目、三次起落，同一对对手——洪钧与俞威。</p>
+      </header>
+
+      <p class="lead reveal" style="margin-top:36px;--d:.05s">
+        以 IT 行业外企为背景，商场、职场、情场三条线彼此缠绕：商场线是合智、普发、中国第一资源集团三个大单的争夺；职场线是从代理首席代表到总经理、再到被夺权削位的沉浮；情场线是琳达的背叛与菲比的单纯。拆开任何一条，另外两条都会跟着动。
+      </p>
+
+      <div class="threads">
+        <article class="thread reveal" style="--d:.05s">
+          <div class="thread-badge" aria-hidden="true">法</div>
+          <h3>战局篇 <small>2006 · 商战</small></h3>
+          <p>洪钧从底层销售做到 ICE 中国区代理首席代表，扶正在即，却一头栽进俞威设的局：合智集团签约前夜崩盘，职位与未婚妻琳达同时失去。他转身加入对手维西尔，在普发集团项目上打了回来。法、术、势，都在这一卷亮出来。</p>
+          <p class="thread-nodes"><span>合智崩盘</span><span>双重深渊</span><span>普发翻盘</span></p>
+        </article>
+
+        <article class="thread reveal" style="--d:.14s">
+          <div class="thread-badge" aria-hidden="true">儒</div>
+          <h3>迷局篇 <small>2006 · 职场</small></h3>
+          <p>洪钧升任维西尔中国区总经理，打破地域分治、重组组织；大学同学邓汶回国执掌 ICE 研发中心，却因这层渊源成了俞威圈套的靶子。告密、站队、总部暗流——赢了业务，输了位置，第二卷以洪钧被夺权削地收束。</p>
+          <p class="thread-nodes"><span>波士顿到望京</span><span>告密者</span><span>夺权削地</span></p>
+        </article>
+
+        <article class="thread reveal" style="--d:.23s">
+          <div class="thread-badge" aria-hidden="true">道</div>
+          <h3>终局篇 <small>2007 · 对决</small></h3>
+          <p>再次跌入低谷的洪钧不甘消沉：内与上司明争暗斗，外与夙敌俞威争夺“中国第一资源集团”超级大单。商场与职场绞在一起，巅峰对决之后，所有爱恨情仇揭开谜底——而结尾没有绝对的胜利者，只有循环。</p>
+          <p class="thread-nodes"><span>内忧外患</span><span>超级大单</span><span>莫比乌斯环</span></p>
+        </article>
+      </div>
+
+      <figure class="pullquote reveal">
+        <blockquote>虽然没有硝烟，却比战场更血腥；虽然并未战死，却比死亡更痛苦。</blockquote>
+        <figcaption>—— 《战局篇》出版推荐语 · 清华大学出版社 2006 年版</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= 卷二 · 人物 ================= -->
+  <section class="section cast" id="cast">
+    <div class="wrap wide">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷二 · 人物<span class="ken">DRAMATIS PERSONAE</span></p>
+        <h2>圈子里的人，各怀一张底牌。</h2>
+        <p class="sec-sub">洪钧与俞威，一对昔日好友、两家对手公司的中国区掌门。同学、师徒、未婚妻、老板、告密者，全部被编进同一张网。宽屏下，把光标悬停在关系图中任意节点上，可见一句话注解。</p>
+      </header>
+
+      <div class="chart-wrap reveal">
+        <div class="legend" aria-label="图例">
+          <span><i class="ln ln-love"></i>红线 · 情缘与背叛</span>
+          <span><i class="ln"></i>墨线 · 同学 · 师徒 · 雇佣</span>
+          <span><i class="ln ln-red"></i>朱虚线 · 对局与圈套</span>
+          <span><i class="ln ln-gold"></i>金线 · 项目胜负</span>
+          <span><i class="ln ln-dot"></i>灰线 · 利益与同谋</span>
+        </div>
+
+        <svg class="constellation" viewBox="0 0 1120 720" role="img" aria-label="《圈子圈套》三部曲人物关系图">
+          <defs>
+            <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 Z" fill="rgba(238,229,207,.55)"></path>
+            </marker>
+          </defs>
+
+          <!-- edges -->
+          <path class="edge e-red-bold" data-a="hongjun" data-b="yuwei" d="M 442 344 C 530 316, 610 316, 678 344"></path>
+          <path class="edge e-love" data-a="hongjun" data-b="linda" d="M 424 314 C 460 254, 505 196, 538 164"></path>
+          <path class="edge e-love" data-a="yuwei" data-b="linda" d="M 698 314 C 662 254, 618 196, 584 164"></path>
+          <path class="edge e-love" data-a="hongjun" data-b="feibi" d="M 374 320 C 324 268, 272 208, 248 174"></path>
+          <path class="edge e-ink" data-a="hongjun" data-b="dengwen" d="M 434 322 C 560 224, 780 156, 912 142"></path>
+          <path class="edge e-red" data-a="yuwei" data-b="dengwen" d="M 744 318 C 800 262, 868 204, 922 166"></path>
+          <path class="edge e-gray" data-a="yuwei" data-b="susan" d="M 742 382 C 806 416, 874 444, 928 462"></path>
+          <path class="edge e-dash-ink" data-a="peter" data-b="yuwei" d="M 1018 306 C 930 326, 830 338, 758 346"></path>
+          <path class="edge e-thin" data-a="peter" data-b="ice" d="M 1036 322 C 1014 410, 940 510, 884 560"></path>
+          <path class="edge e-gray" data-a="hongjun" data-b="ice" d="M 436 376 C 560 462, 690 520, 790 572"></path>
+          <path class="edge e-ink" data-a="yuwei" data-b="ice" d="M 736 386 C 768 448, 806 512, 836 560"></path>
+          <path class="edge e-dash-ink" data-a="hongjun" data-b="weixier" d="M 398 392 L 388 560" marker-end="url(#arrow-ink)"></path>
+          <path class="edge e-ink" data-a="hongjun" data-b="xiaoxue" d="M 372 380 C 322 432, 272 486, 248 518"></path>
+          <path class="edge e-gray" data-a="hongjun" data-b="fan" d="M 358 350 L 174 350"></path>
+          <path class="edge e-gray" data-a="hongjun" data-b="hezhi" d="M 412 392 C 444 480, 486 580, 514 650"></path>
+          <path class="edge e-gold" data-a="hongjun" data-b="pufa" d="M 434 386 C 506 478, 584 580, 636 650"></path>
+          <path class="edge e-red" data-a="yuwei" data-b="pufa" d="M 716 388 C 700 480, 672 580, 656 650"></path>
+          <path class="edge e-gold" data-a="hongjun" data-b="ziyuan" d="M 428 390 C 520 540, 640 628, 750 650"></path>
+          <path class="edge e-red-bold" data-a="yuwei" data-b="ziyuan" d="M 734 388 C 758 480, 786 580, 800 650"></path>
+
+          <!-- edge labels -->
+          <text class="edge-label red" x="560" y="312" text-anchor="middle">夙敌</text>
+          <text class="edge-label red" x="462" y="240" text-anchor="middle">背叛</text>
+          <text class="edge-label red" x="660" y="240" text-anchor="middle">转投</text>
+          <text class="edge-label red" x="300" y="246" text-anchor="middle">情</text>
+          <text class="edge-label" x="690" y="196" text-anchor="middle">同学</text>
+          <text class="edge-label red" x="846" y="238" text-anchor="middle">圈套</text>
+          <text class="edge-label" x="842" y="436" text-anchor="middle">同谋</text>
+          <text class="edge-label" x="892" y="320" text-anchor="middle">上司</text>
+          <text class="edge-label" x="610" y="486" text-anchor="middle">旧主</text>
+          <text class="edge-label" x="330" y="490" text-anchor="middle">新东家</text>
+          <text class="edge-label" x="286" y="452" text-anchor="middle">师徒</text>
+          <text class="edge-label" x="452" y="540" text-anchor="middle">崩盘</text>
+          <text class="edge-label gold" x="540" y="540" text-anchor="middle">翻盘</text>
+          <text class="edge-label red" x="700" y="540" text-anchor="middle">阻击</text>
+          <text class="edge-label red" x="776" y="540" text-anchor="middle">终局</text>
+
+          <!-- group labels -->
+          <text class="group-label" x="560" y="80" text-anchor="middle">情场 · 职场 · 商场</text>
+          <text class="group-label" x="150" y="668" text-anchor="middle">三个项目 · 三场战争</text>
+
+          <!-- nodes -->
+          <g class="node" data-id="hongjun" tabindex="0" aria-label="洪钧">
+            <title>洪钧</title>
+            <circle class="shape" cx="400" cy="350" r="42"></circle>
+            <text class="nname" x="400" y="358" text-anchor="middle" style="font-size:22px">洪钧</text>
+            <text class="nsub" x="400" y="414" text-anchor="middle">维西尔中国区总经理</text>
+          </g>
+
+          <g class="node" data-id="yuwei" tabindex="0" aria-label="俞威">
+            <title>俞威</title>
+            <circle class="shape" cx="720" cy="350" r="38"></circle>
+            <text class="nname" x="720" y="358" text-anchor="middle" style="font-size:20px">俞威</text>
+            <text class="nsub" x="720" y="412" text-anchor="middle">ICE 中国区首席代表</text>
+          </g>
+
+          <g class="node" data-id="linda" tabindex="0" aria-label="琳达">
+            <title>琳达</title>
+            <circle class="shape" cx="560" cy="140" r="30"></circle>
+            <text class="nname" x="560" y="147" text-anchor="middle" style="font-size:17px">琳达</text>
+            <text class="nsub" x="560" y="190" text-anchor="middle">ICE 市场部 · 洪钧未婚妻</text>
+          </g>
+
+          <g class="node" data-id="feibi" tabindex="0" aria-label="菲比">
+            <title>菲比</title>
+            <circle class="shape" cx="230" cy="150" r="26"></circle>
+            <text class="nname" x="230" y="157" text-anchor="middle" style="font-size:15px">菲比</text>
+            <text class="nsub" x="230" y="196" text-anchor="middle">单纯的销售新人</text>
+          </g>
+
+          <g class="node" data-id="dengwen" tabindex="0" aria-label="邓汶">
+            <title>邓汶</title>
+            <circle class="shape" cx="940" cy="140" r="27"></circle>
+            <text class="nname" x="940" y="147" text-anchor="middle" style="font-size:15px">邓汶</text>
+            <text class="nsub" x="940" y="187" text-anchor="middle">ICE 研发中心负责人</text>
+          </g>
+
+          <g class="node" data-id="peter" tabindex="0" aria-label="皮特·布兰森">
+            <title>皮特·布兰森</title>
+            <circle class="shape" cx="1040" cy="300" r="22"></circle>
+            <text class="nname" x="1040" y="306" text-anchor="middle" style="font-size:13px">皮特</text>
+            <text class="nsub" x="1040" y="340" text-anchor="middle">ICE 亚太区副总裁</text>
+          </g>
+
+          <g class="node" data-id="susan" tabindex="0" aria-label="苏珊">
+            <title>苏珊</title>
+            <circle class="shape" cx="950" cy="470" r="22"></circle>
+            <text class="nname" x="950" y="476" text-anchor="middle" style="font-size:13px">苏珊</text>
+            <text class="nsub" x="950" y="510" text-anchor="middle">ICE 市场经理</text>
+          </g>
+
+          <g class="node" data-id="fan" tabindex="0" aria-label="范宇宙">
+            <title>范宇宙</title>
+            <circle class="shape" cx="150" cy="350" r="24"></circle>
+            <text class="nname" x="150" y="356" text-anchor="middle" style="font-size:14px">范宇宙</text>
+            <text class="nsub" x="150" y="392" text-anchor="middle">笑里藏刀的商场老手</text>
+          </g>
+
+          <g class="node" data-id="xiaoxue" tabindex="0" aria-label="小薛">
+            <title>小薛</title>
+            <circle class="shape" cx="230" cy="540" r="24"></circle>
+            <text class="nname" x="230" y="546" text-anchor="middle" style="font-size:14px">小薛</text>
+            <text class="nsub" x="230" y="582" text-anchor="middle">维西尔销售新人</text>
+          </g>
+
+          <g class="node entity" data-id="ice" tabindex="0" aria-label="ICE 公司">
+            <title>ICE</title>
+            <rect class="shape" x="790" y="560" width="110" height="44" rx="2"></rect>
+            <text class="nname" x="845" y="588" text-anchor="middle" style="font-size:16px">ICE</text>
+            <text class="nsub" x="845" y="624" text-anchor="middle">跨国软件巨头</text>
+          </g>
+
+          <g class="node entity" data-id="weixier" tabindex="0" aria-label="维西尔公司">
+            <title>维西尔</title>
+            <rect class="shape" x="330" y="560" width="110" height="44" rx="2"></rect>
+            <text class="nname" x="385" y="588" text-anchor="middle" style="font-size:16px">维西尔</text>
+            <text class="nsub" x="385" y="624" text-anchor="middle">洪钧的新东家</text>
+          </g>
+
+          <g class="node entity" data-id="hezhi" tabindex="0" aria-label="合智集团">
+            <title>合智集团</title>
+            <rect class="shape" x="470" y="650" width="100" height="40" rx="2"></rect>
+            <text class="nname" x="520" y="676" text-anchor="middle" style="font-size:15px">合智集团</text>
+            <text class="nsub" x="520" y="710" text-anchor="middle">签约前夜崩盘</text>
+          </g>
+
+          <g class="node entity" data-id="pufa" tabindex="0" aria-label="普发集团">
+            <title>普发集团</title>
+            <rect class="shape" x="600" y="650" width="100" height="40" rx="2"></rect>
+            <text class="nname" x="650" y="676" text-anchor="middle" style="font-size:15px">普发集团</text>
+            <text class="nsub" x="650" y="710" text-anchor="middle">洪钧翻盘之战</text>
+          </g>
+
+          <g class="node entity" data-id="ziyuan" tabindex="0" aria-label="中国第一资源集团">
+            <title>中国第一资源集团</title>
+            <rect class="shape" x="730" y="650" width="150" height="40" rx="2"></rect>
+            <text class="nname" x="805" y="676" text-anchor="middle" style="font-size:15px">第一资源</text>
+            <text class="nsub" x="805" y="710" text-anchor="middle">超级大单 · 终局对决</text>
+          </g>
+        </svg>
+
+        <figcaption class="chart-caption" id="nodeCaption">悬停 / 聚焦任一节点，查看一句话注解。</figcaption>
+      </div>
+
+      <p class="chart-mobile-note">关系图请在宽屏查看。人物的关系与结局，见下方小传。</p>
+
+      <div class="cast-grid">
+        <article class="person reveal" data-n="01" style="--d:.02s">
+          <div class="person-head"><h3>洪钧</h3><span class="tag">能屈能伸</span></div>
+          <p class="person-rel">从底层销售做到 ICE 中国区代理首席代表，跌入谷底后加盟维西尔，再做到中国区总经理。性格、从业经历与为人处事的方法，大比例取材于作者王强自身。</p>
+          <p class="person-end"><b>结局</b>赢下“中国第一资源集团”超级大单；尘埃落定，与俞威再度相遇。</p>
+        </article>
+        <article class="person reveal" data-n="02" style="--d:.08s">
+          <div class="person-head"><h3>俞威</h3><span class="tag">设局者</span></div>
+          <p class="person-rel">洪钧昔日好友，ICE 中国区首席代表。精于算计、为达目的不择手段：合智崩盘、琳达转投、邓汶圈套，皆出其手。</p>
+          <p class="person-end"><b>结局</b>终局以失败收场。英雄与枭雄，一样令人心痛。</p>
+        </article>
+        <article class="person reveal" data-n="03" style="--d:.14s">
+          <div class="person-head"><h3>琳达</h3><span class="tag">背叛</span></div>
+          <p class="person-rel">ICE 市场部白领，洪钧未婚妻，与市场经理苏珊摩擦不断。洪钧失势之际，她转投俞威，完成职场与情场的双重背叛。</p>
+          <p class="person-end"><b>结局</b>利益至上，随强者而去<span class="diff">剧版中她为击败俞威再度求助洪钧</span>。</p>
+        </article>
+        <article class="person reveal" data-n="04" style="--d:.02s">
+          <div class="person-head"><h3>菲比</h3><span class="tag">单纯</span></div>
+          <p class="person-rel">单纯、大大咧咧的年轻销售，社会经验浅、防范心理弱。洪钧评价她“还是太单纯”，也对她谈论销售之道。</p>
+          <p class="person-end"><b>结局</b>原著与剧版结局不同：剧版让她罹患癌症，洪钧放弃胜利陪她走完最后一程。</p>
+        </article>
+        <article class="person reveal" data-n="05" style="--d:.08s">
+          <div class="person-head"><h3>邓汶</h3><span class="tag">同学</span></div>
+          <p class="person-rel">洪钧大学同学，旅居海外的成功白领。因 ICE 建设研发机构回国，出任研发中心负责人——这层渊源让他成了俞威圈套的靶子。</p>
+          <p class="person-end"><b>结局</b>初涉国内职场便陷入复杂斗争，后在洪钧帮助下解围。</p>
+        </article>
+        <article class="person reveal" data-n="06" style="--d:.14s">
+          <div class="person-head"><h3>小薛</h3><span class="tag">新人</span></div>
+          <p class="person-rel">初入职场的销售人员，洪钧的部下。木讷、呆滞、不成熟，书中详细写他如何一步步慢慢成长——作者（或洪钧）初涉职场的影子。</p>
+          <p class="person-end"><b>结局</b>从职场新人成长为能独当一面的销售。</p>
+        </article>
+        <article class="person reveal" data-n="07" style="--d:.02s">
+          <div class="person-head"><h3>皮特·布兰森</h3><span class="tag">老板</span></div>
+          <p class="person-rel">ICE 主管亚太区业务的副总裁。他飞抵北京的那天，本是合智签约与洪钧扶正之日——也是圈套收口之时。</p>
+          <p class="person-end"><b>结局</b>公司政治的化身：扶正与免职，都只是总部的一纸决定。</p>
+        </article>
+        <article class="person reveal" data-n="08" style="--d:.08s">
+          <div class="person-head"><h3>苏珊</h3><span class="tag">同谋</span></div>
+          <p class="person-rel">ICE 市场经理，琳达的上司。第二部里与俞威联手，把圈套套向研发中心负责人邓汶。</p>
+          <p class="person-end"><b>结局</b>邓汶圈套的执行者之一，俞威阵营的得力帮手。</p>
+        </article>
+        <article class="person reveal" data-n="09" style="--d:.14s">
+          <div class="person-head"><h3>范宇宙</h3><span class="tag">老手</span></div>
+          <p class="person-rel">笑里藏刀、老谋深算，社会经验丰富。“圈子”的水有多深，看他就知道。</p>
+          <p class="person-end"><b>结局</b>圈子里的另一张底牌，洪钧领教商场人情的活教材。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 卷三 · 战局篇 ================= -->
+  <section class="section story" id="zhanju">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷三 · 战局篇<span class="ken">BOOK ONE · 2006</span></p>
+        <h2>战局：扶正前夜，跌入深渊。</h2>
+        <p class="sec-sub">第一部侧重商战。两个大型项目、一次崩盘、一次翻盘——法家的法、术、势，都在这一卷里亮出来。以下脉络以原著为准。</p>
+      </header>
+
+      <div class="timeline">
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>壹</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第一幕 · 起</p>
+            <h3>八月的北京：太顺了</h3>
+            <p class="act-body">洪钧代理 ICE 中国区首席代表已近一年，每次都听说要把“代理”二字抹掉，每次都只是风声。这次不同：合智集团签约在即，亚太区副总裁皮特·布兰森飞抵北京，签约之后就是新闻发布会，宣布扶正。未婚妻琳达同在 ICE 市场部，一切看似圆满。洪钧脑子里却有个声音挥之不去：太顺了吧，会不会是……</p>
+            <blockquote class="act-quote">这客户也像是雨，一直盼着它来，也好几次都好像是真要来了，却又没了消息。<cite>—— 《战局篇》第一章 · 清华大学出版社 2006 年版</cite></blockquote>
+            <p class="chips"><span>代理首席代表</span><span>合智签约</span><span>皮特进京</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>贰</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第二幕 · 崩</p>
+            <h3>双重深渊</h3>
+            <p class="act-body">合作方临门毁约，合智项目崩盘，洪钧被免职——实为俞威暗中设局，投标泄密的圈套收口。昨日还是扶正热门，今日出局；更冷的一刀来自情场：未婚妻琳达转投俞威。职场与情场同时塌陷，洪钧跌入双重深渊。圈套之所以是圈套，因为它套住的不只是职位，还有人对“圈子”的全部信任。</p>
+            <p class="chips"><span>毁约</span><span>免职</span><span>琳达转投</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>叁</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第三幕 · 蛰</p>
+            <h3>换个圈子，重新做局</h3>
+            <p class="act-body">洪钧没有消沉。他加入 ICE 的对手维西尔，组建新团队，把老东家的打法与新东家的处境重新算了一遍。能屈能伸：从代理首席代表到从头再来，他先认输，再找赢面。昔日好友成了夙敌，同一个圈子，从此两张底牌。</p>
+            <p class="chips"><span>加盟维西尔</span><span>新团队</span><span>能屈能伸</span></p>
+          </div>
+        </article>
+
+        <article class="act act-featured reveal">
+          <div class="act-marker" aria-hidden="true"><span>肆</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第四幕 · 翻 · 高潮</p>
+            <h3>普发集团：打回来</h3>
+            <p class="act-body">普发集团项目竞标，洪钧与坐镇 ICE 的俞威正面相遇。客户政治、客户关系、技术路线、人情温度——销售的全部功夫在一单里使尽。洪钧逐步破解商业圈套，反败为胜，完成东山再起。这一卷的“法、术、势”，以一场翻盘收束；但赢回的是项目，输掉的是信任——这笔账，后两卷慢慢算。</p>
+            <p class="chips"><span>普发项目</span><span>正面对决</span><span>东山再起</span></p>
+          </div>
+        </article>
+
+        <div class="timeline-end reveal">
+          <div class="seal small" aria-hidden="true"><span>战</span></div>
+          <p>第一卷终。商战的胜负易算，人心的账难平。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 卷四 · 迷局篇 ================= -->
+  <section class="section story" id="miju">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷四 · 迷局篇<span class="ken">BOOK TWO · 2006</span></p>
+        <h2>迷局：赢了业务，输了位置。</h2>
+        <p class="sec-sub">第二部多以职场为表述对象。章名即脉络：从波士顿到望京、不破不立、告密者、釜底抽薪……以下幕次以原著章名为锚。</p>
+      </header>
+
+      <div class="timeline">
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>壹</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第一幕 · 从波士顿到望京</p>
+            <h3>两条线，重新缝在一起</h3>
+            <p class="act-body">洪钧升任维西尔中国区总经理。另一头，大学同学邓汶旅美多年、事业有成，因 ICE 建设研发机构回国，出任研发中心负责人。一条同学线，把两家公司、两个阵营重新缝在一起——俞威很快发现，这颗“定时炸弹”与洪钧有某种渊源。</p>
+            <p class="chips"><span>升任总经理</span><span>邓汶回国</span><span>同学线</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>贰</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第二幕 · 不破不立</p>
+            <h3>新官的三把火</h3>
+            <p class="act-body">洪钧知人善任、锐意改革，打破地域分治，以业务特征重组组织架构；同时在维西尔内部进行人事布局，拿下关键盟友劳拉。新气象背后是旧格局的反弹——改革动了谁的奶酪，谁就会在暗处记账。</p>
+            <p class="chips"><span>组织重组</span><span>人事布局</span><span>新气象</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>叁</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第三幕 · 告密者</p>
+            <h3>圈套套向局外人</h3>
+            <p class="act-body">俞威凭借心计说服上司改组 ICE，实行代理商制以坐享其成；得知邓汶与洪钧的渊源后，联手苏珊设计圈套，试图排挤邓汶。同学成了棋子，局外人被卷进局中。洪钧出手解围——“己所不欲，勿施于人”，是这一卷的题眼，也是洪钧与俞威的分界线。</p>
+            <p class="chips"><span>代理商制</span><span>邓汶圈套</span><span>洪钧解围</span></p>
+          </div>
+        </article>
+
+        <article class="act act-featured reveal">
+          <div class="act-marker" aria-hidden="true"><span>肆</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第四幕 · 釜底抽薪</p>
+            <h3>总部暗流，夺权削地</h3>
+            <p class="act-body">一波未平，一波又起：一股来自总部的人事变动的暗流汹汹向洪钧袭来。他受公司上层政治斗争牵连，又遭同事出卖，新上司夺权削地，处境艰难。项目还在赢，位置已经输——第二卷把洪钧再次按进低谷，也把“职场”二字写得比商战更冷：有人的地方就有政治。</p>
+            <p class="chips"><span>总部暗流</span><span>同事出卖</span><span>夺权削地</span></p>
+          </div>
+        </article>
+
+        <div class="timeline-end reveal">
+          <div class="seal small" aria-hidden="true"><span>迷</span></div>
+          <p>第二卷终。迷局迷的不是项目，是人心与位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 卷五 · 终局篇 ================= -->
+  <section class="section story" id="zhongju">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷五 · 终局篇<span class="ken">BOOK THREE · 2007</span></p>
+        <h2>终局：超级大单，巅峰对决。</h2>
+        <p class="sec-sub">第三部把商场与职场绞在一起，全景展示生死厮杀。主人公的命运、项目结局、所有的爱恨情仇，都在这一卷揭开谜底。</p>
+      </header>
+
+      <div class="timeline">
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>壹</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第一幕 · 内忧外患</p>
+            <h3>低谷里的不甘</h3>
+            <p class="act-body">再次陷入低谷的洪钧不甘消沉：职场上与上司明争暗斗，商场上与夙敌俞威短兵相接。俞威那边也不平静——他与同事之间错综复杂的利害关系，同样是圈套。两个销售高手，各自背着内忧，走向外患。</p>
+            <p class="chips"><span>与上司斗</span><span>与俞威斗</span><span>内忧外患</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>贰</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第二幕 · 中国第一资源集团</p>
+            <h3>超级大单，鹿死谁手</h3>
+            <p class="act-body">“中国第一资源集团”超级大单浮出水面，洪钧与俞威的终局博弈就此展开。步步是陷阱，招招含奇谋，处处有玄机——两人都把十数年的功夫押上。商场无情，职场冷酷，成败皆英雄。</p>
+            <p class="chips"><span>超级大单</span><span>巅峰对决</span><span>步步圈套</span></p>
+          </div>
+        </article>
+
+        <article class="act act-featured reveal">
+          <div class="act-marker" aria-hidden="true"><span>叁</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第三幕 · 谈判桌上的政治</p>
+            <h3>源代码与表功</h3>
+            <p class="act-body">客户屡屡索要源代码，洪钧给部下拆解：这不是技术需求，是谈判试探——要么不相信这是咱们的底线，要么根本不在乎谈判破裂。而客户内部的人想向陆总表功，“功”的大前提是与维西尔谈判成功，他们不会为贪额外的便宜搞砸合同。生意里面一定有政治，谈判桌上读的从来不是条款，是人心。</p>
+            <blockquote class="act-quote">没有纯粹的生意，生意里面一定有政治。<cite>—— 洪钧 · 《终局篇》谈判复盘（据在线试读）</cite></blockquote>
+            <p class="chips"><span>源代码底线</span><span>陆总表功</span><span>谈判政治</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>肆</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第四幕 · 尘埃落定</p>
+            <h3>没有绝对的胜利者</h3>
+            <p class="act-body">大单归属揭晓，所有爱恨情仇揭开谜底，俞威以失败收场。当洪钧与俞威再次相遇，连读者都“不那么爱憎分明了”——英雄、枭雄一样令人心痛。作者自述第三部讲道家的循环与超脱：结尾没有绝对的胜利者，莫比乌斯环上，圈子还在转，圈套还在等下一个人。</p>
+            <p class="chips"><span>谜底揭晓</span><span>再相遇</span><span>莫比乌斯环</span></p>
+          </div>
+        </article>
+
+        <div class="timeline-end reveal">
+          <div class="seal small" aria-hidden="true"><span>終</span></div>
+          <p>三卷收束。胜经读到这里，应该读出代价。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 卷六 · 解码 ================= -->
+  <section class="section way" id="decode">
+    <div class="way-ghost" aria-hidden="true">圈套</div>
+    <div class="wrap wide">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷六 · 解码<span class="ken">DECODING</span></p>
+        <h2>职场胜经，还是圈套说明书？</h2>
+        <p class="sec-sub">读者说“有白领处必有《圈子圈套》”，把它当销售培训教材；但三部曲的思想层次逐部递进，恰恰是在拆解“胜经”本身。</p>
+      </header>
+
+      <div class="layers reveal">
+        <div class="layer">
+          <span class="layer-no">01</span>
+          <div>
+            <h4>法 · 术 · 势</h4>
+            <p>战局篇的功夫：规则、手段、位势。销售技巧、客户政治、设局与破局，第一部把“术”写到极致——也写到极致地冷。</p>
+          </div>
+          <span class="layer-tag">可见 · 可学</span>
+        </div>
+        <div class="layer">
+          <span class="layer-no">02</span>
+          <div>
+            <h4>己所不欲，勿施于人</h4>
+            <p>迷局篇的底线：洪钧与俞威的分界，不在谁更聪明，而在谁把别人当人。告密、出卖、夺权——术若无底线，圈子就是绞肉机。</p>
+          </div>
+          <span class="layer-tag">底线 · 分寸</span>
+        </div>
+        <div class="layer is-core">
+          <span class="layer-no">03</span>
+          <div>
+            <h4>循环与超脱</h4>
+            <p>终局篇的收束：是非成败转头空。莫比乌斯环上没有绝对的胜利者，赢了大单的人，也要面对“赢”本身的空心。</p>
+          </div>
+          <span class="layer-tag">循环 · 超脱</span>
+        </div>
+      </div>
+
+      <figure class="bigquote reveal">
+        <blockquote>当洪钧和俞威再次相遇，我突然不那么爱憎分明了，英雄、枭雄一样令人心痛。怪只怪商场无情，职场冷酷；是非成败转头空，徒留余恨！</blockquote>
+        <figcaption>—— 读者评《终局篇》大结局 · 百度百科词条引圈友评论</figcaption>
+      </figure>
+
+      <div class="cultures">
+        <div class="culture strong reveal" style="--d:.05s">
+          <p class="culture-k">READING A</p>
+          <h3>胜经读法</h3>
+          <ul>
+            <li>销售培训教材：客户政治、底线试探、组织重组、人事布局，步步有招。</li>
+            <li>外企生存手册：代理、扶正、免职、夺权，规则写得明明白白。</li>
+            <li>“比所有的教材都好看，比所有的小说都有用。”——读者语。</li>
+          </ul>
+          <p class="culture-eg">这是它畅销百万册的读法，也是它最容易被读浅的读法。</p>
+        </div>
+        <div class="culture weak reveal" style="--d:.14s">
+          <p class="culture-k">READING B</p>
+          <h3>代价读法</h3>
+          <ul>
+            <li>每一次胜利都有账单：合智崩盘赔上职位与未婚妻，普发翻盘赔上信任，终局大单赔上爱憎分明。</li>
+            <li>“朋友是用来出卖的，情人是用来背叛的”——读者冒冷气的地方，正是作者写实的刀口。</li>
+            <li>三部曲从法术势走向循环超脱：写“胜经”的人，最后拆的是“胜”。</li>
+          </ul>
+          <p class="culture-eg">本文的读法：胜经其表，代价其里。</p>
+        </div>
+      </div>
+
+      <p class="nuance reveal">批评论点：《圈子圈套》的深层不是教人赢，而是给“赢”记账。它是一部外企版的“谴责小说”——把职场当黑幕来揭发，把胜利当代价来清算；读者把它当教材，恰恰是作者设置的最大圈套。</p>
+
+      <div class="editorial reveal">
+        <p class="ed-label">学术史坐标 · CRITICAL COORDINATES</p>
+        <p>鲁迅《中国小说史略》第二十八篇《清末之谴责小说》论“揭发伏藏，显其弊恶”而“辞气浮露，笔无藏锋”——《圈子圈套》承的正是这一脉：官场换成了外企，科举换成了 KPI，命意仍在匡世。本页继承这一谱系定位，但强调它与晚清谴责小说的差异：王强的刀口朝向“胜利”本身，而不只是揭发黑幕。</p>
+        <p>苏晓芳《网络职场小说论》（中国作家网，2022-12-06）把职场小说纳入网络文学的类型谱系与生产机制；本文接受其类型定位，同时主张三部曲的哲学递进（法→儒→道）构成对“职场胜经”话语的自我解构。2006–2008 年间，《输赢》《杜拉拉升职记》《浮沉》相继出版，职场小说成为现象级类型——《圈子圈套》是这一波的开山之作。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 卷七 · 对镜 ================= -->
+  <section class="section mirror" id="duijing">
+    <div class="wrap wide">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷七 · 对镜<span class="ken">THE MIRROR · TAM</span></p>
+        <h2>洪钧的局，就是你的局。</h2>
+        <p class="sec-sub">把这套书读成一面镜子：阿里云 TAM 服务平安集团，正是“一个圈子、三重圈套”的当代现场。客户是中国最懂技术、最会采购、组织最复杂的金融客户之一；而你手里没有俞威的权，也没有洪钧的股——唯一的本钱是信任。本卷为对镜按语，是本页作者的解读与应用，非原著内容。</p>
+      </header>
+
+      <p class="lead reveal" style="margin-top:36px;--d:.05s">
+        洪钧的处境就是你的处境：夹在两个“总部”之间——阿里云的考核与平安的诉求；客户内部有拍板的“陆总”，也有想表功的人；你没有定价权、没有研发排期权，却要对“技术信任”负全责。所以法、术、势在这里不是权谋教程，而是弱势位置上的杠杆学：用确定性换信任，用翻译换杠杆，用底线换长期。
+      </p>
+
+      <div class="threads">
+        <article class="thread reveal" style="--d:.05s">
+          <div class="thread-badge" aria-hidden="true">法</div>
+          <h3>确定性机器 <small>SERVICE AS LAW</small></h3>
+          <p>合智崩盘，崩在“太顺了”——没人复核那个即将到手的胜利。TAM 的“法”：SLA、护航 SOP、变更评审、月度服务报告、季度 QBR，把服务做成可预期的机器，而不是靠个人英雄救火。金融客户买的不是响应快，是确定性；坏消息早说是信任，晚说是事故。</p>
+          <p class="thread-nodes"><span>服务节奏</span><span>预案前置</span><span>坏消息早说</span></p>
+        </article>
+
+        <article class="thread reveal" style="--d:.14s">
+          <div class="thread-badge" aria-hidden="true">术</div>
+          <h3>客户政治地图 <small>THE KPI WEB</small></h3>
+          <p>陆总表功那一课：客户不是一个人，是一张 KPI 网络。画出平安的权力地图——集团科技条线、子公司 SRE、采购、合规，每个人要的“功”不同。把每个干系人的胜利设计进你的交付：报告写到他能原样转发给老板，复盘写到他的团队是主角。这不是逢迎，是让客户内部有人愿意为你说话。</p>
+          <p class="thread-nodes"><span>权力地图</span><span>表功设计</span><span>多线程关系</span></p>
+        </article>
+
+        <article class="thread reveal" style="--d:.23s">
+          <div class="thread-badge" aria-hidden="true">势</div>
+          <h3>翻译者的杠杆 <small>THE BILINGUAL</small></h3>
+          <p>洪钧不持股却能做局，靠的是信息与翻译。TAM 的“势”：你是唯一的双语者——把平安的监管语言（RTO、资损、外包风险、业务连续性）翻成阿里内部的语言（工单等级、排期、护航资源），再把阿里的路线图翻成平安的决策依据。信息差与信任差，就是你没有写在合同里的股份。</p>
+          <p class="thread-nodes"><span>双语翻译</span><span>信息前置</span><span>信任复利</span></p>
+        </article>
+      </div>
+
+      <figure class="pullquote reveal">
+        <blockquote>没有纯粹的生意，生意里面一定有政治。</blockquote>
+        <figcaption>—— 洪钧 · 《终局篇》｜对镜按语：没有纯粹的技术服务。政治的解法不是站队，是把每个人的“功”设计进交付。</figcaption>
+      </figure>
+
+      <div class="cast-grid">
+        <article class="person reveal" data-n="01" style="--d:.02s">
+          <div class="person-head"><h3>洪钧</h3><span class="tag">能屈能伸</span></div>
+          <p class="person-rel">从代理首席代表到从头再来，先认输，再找赢面。对镜：故障与投诉面前，先认事实、再谈方案；护航失利不辩解，复盘见真章。TAM 的腰杆不是从不弯腰，是弯得下、挺得起。</p>
+          <p class="person-end"><b>行动</b>每次重大事件后 48 小时内给出无甩锅复盘，整改项带 owner 和期限。</p>
+        </article>
+        <article class="person reveal" data-n="02" style="--d:.08s">
+          <div class="person-head"><h3>俞威</h3><span class="tag">底线警示</span></div>
+          <p class="person-rel">术无底线，圈子就是绞肉机，终局以失败收场。对镜：为续约隐瞒已知风险、为讨好销售过度承诺、在客户派系间传话下注——金融客户一次识破，信任清零，且监管场景下没有第二次机会。</p>
+          <p class="person-end"><b>行动</b>风险台账对客透明；承诺只写能兑现的，宁可少承诺、多交付。</p>
+        </article>
+        <article class="person reveal" data-n="03" style="--d:.14s">
+          <div class="person-head"><h3>邓汶</h3><span class="tag">局外人教训</span></div>
+          <p class="person-rel">技术专家初涉政治即成靶子，因一层渊源被卷入圈套。对镜：平安的技术专家同样会被 vendor 政治波及，你也可能被当枪使——别做告密者的通道，别在书面之外评价客户内部的人事。</p>
+          <p class="person-end"><b>行动</b>关键结论书面留痕；跨团队争议只陈述事实与选项，不输出立场。</p>
+        </article>
+        <article class="person reveal" data-n="04" style="--d:.02s">
+          <div class="person-head"><h3>小薛</h3><span class="tag">长期主义</span></div>
+          <p class="person-rel">新人的成长线是全书最慢、也最值的投资。对镜：今天客户侧的初级 SRE，是明天的“陆总”。赋能不是额外负担，是把信任存进复利账户——你教出来的人，会在你看不见的会议室里替你说话。</p>
+          <p class="person-end"><b>行动</b>每季度为客户团队做一次赋能培训，联合署名，把功劳给他们。</p>
+        </article>
+        <article class="person reveal" data-n="05" style="--d:.08s">
+          <div class="person-head"><h3>琳达</h3><span class="tag">多线程</span></div>
+          <p class="person-rel">利益至上的关系，失势即翻面。对镜：只绑定一个 champion，他一走账户就塌；只走高层路线，执行层的怨气会在续约时集中爆发。关系要像架构一样做冗余。</p>
+          <p class="person-end"><b>行动</b>集团—子公司—执行层三层关系网，每层至少两个接口人，定期轮转拜访。</p>
+        </article>
+        <article class="person reveal" data-n="06" style="--d:.14s">
+          <div class="person-head"><h3>菲比</h3><span class="tag">超脱</span></div>
+          <p class="person-rel">剧版让她病逝、洪钧放弃胜利——代价的极端寓言。对镜：把自我价值押在一个客户、一次续约、一场护航的输赢上，就是洪钧们的莫比乌斯环。账户是循环，人不是耗材。</p>
+          <p class="person-end"><b>行动</b>可持续的节奏与边界；账户之外，保留自己的技术成长与生活。</p>
+        </article>
+      </div>
+
+      <div class="mplan reveal">
+        <p class="mplan-label">九十天落地 · NINETY DAYS</p>
+        <div class="editions">
+          <dl>
+            <div class="row">
+              <dt>第一个月</dt>
+              <dd><b>画图。</b>三张图：客户权力地图（谁拍板、谁考核、谁能否决）、技术资产地图（在阿里云上的 workload、SLA 敞口、历史故障与遗留风险）、内部资源地图（升级阶梯、护航资源池、各产品 POC）。画不出图，说明还在圈子外面。</dd>
+            </div>
+            <div class="row">
+              <dt>第二个月</dt>
+              <dd><b>立节奏。</b>周运维例会、月度服务报告、季度 QBR 叙事；把护航日历对齐平安的业务峰值（开门红、大促）与监管检查节点；每次重大变更前做 pre-mortem——先假设它失败了，倒推原因。合智的教训：越顺，越要复核。</dd>
+            </div>
+            <div class="row">
+              <dt>第三个月</dt>
+              <dd><b>造势。</b>一份能进集团例会的 QBR；一次帮客户把合规证据链做扎实的交付（等保、业务连续性演练、信息科技外包风险监管的审计材料）；一次让客户团队在内部“表功”的联合复盘。势不是要来的，是设计出来的。</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="mirror-note reveal">
+        <p class="ed-label">平安特殊性 · ACCOUNT NOTES</p>
+        <p><b>对手也是客户。</b>平安自有云与技术体系强大，阿里云在其版图里是补充而非替代。姿态上尊重其技术自尊，赢在确定性与深度，不打价格战——洪钧在普发赢的不是报价，是对客户处境的理解。</p>
+        <p><b>监管是最大的杠杆。</b>金融外包风险监管、业务连续性、信创与等保，是平安绕不开的硬约束。帮客户把合规证据链做扎实，比多卖一单更能建立不可替代性——这是“陆总”真正睡不着的事。</p>
+        <p><b>双层组织，多云常态。</b>集团科技治理与子公司预算独立并存：子公司落地、集团叙事，两条线都要有接口人。多云比价是常态，把比较维度从价格引向风险、确定性与合规成本——那是 TAM 的主场，不是销售的主场。</p>
+        <p class="mn-caveat">按语：以上为框架性建议，基于公开可查的岗位与客户常识；具体打法需按你账户的实际阶段（续约期 / 扩张期 / 危机期）与真实权力地图校准。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 卷八 · 操盘 ================= -->
+  <section class="section playbook" id="caopan">
+    <div class="wrap wide">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷八 · 操盘<span class="ken">THE PLAYBOOK</span></p>
+        <h2>把信任做成制度。</h2>
+        <p class="sec-sub">对镜给的是心法，这一卷给的是手法：三张图的画法、战时四幕、QBR 五层叙事、账户三阶段、反模式八诫、信任的度量——全部可以明天上班就用。以下为框架性手法，按你账户的真实权力地图与阶段校准。</p>
+      </header>
+
+      <p class="pb-label reveal">三张图 · MAPS</p>
+      <div class="mtable-wrap reveal">
+        <table class="mtable">
+          <caption>客户权力地图（角色为原型示意，按真实人名与派系替换）——画不出图，说明还在圈子外面。</caption>
+          <thead>
+            <tr><th>角色原型</th><th>拍板与考核</th><th>他要表的“功”</th><th>你的交付</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>集团科技条线负责人</b></td><td>技术选型、集中度风险、集团叙事</td><td>稳定、合规、成本可控，能向集团汇报</td><td>季度 QBR 集团版 + 年度风险地图</td></tr>
+            <tr><td><b>子公司 SRE / 运维负责人</b></td><td>日常运维、变更放行</td><td>不出事；出事有人扛；护航有功劳</td><td>护航联合署名报告 + 月度风险台账</td></tr>
+            <tr><td><b>采购 / 商务</b></td><td>合同、续约、比价</td><td>降本有据、SLA 达标可审计</td><td>成本优化报告 + SLA 达成证据链</td></tr>
+            <tr><td><b>合规 / 审计</b></td><td>监管整改、外包准入</td><td>证据链完整、整改闭环</td><td>等保 / 演练 / 外包风险审计材料包</td></tr>
+            <tr><td><b>一线开发 / DBA</b></td><td>技术口碑（隐形否决权）</td><td>问题解得快、不背锅</td><td>工单绿色通道 + 季度赋能</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="editions reveal" style="margin-top:18px">
+        <dl>
+          <div class="row">
+            <dt>资产图</dt>
+            <dd>技术资产地图：workload 清单与分级（核心 / 非核心）、SLA 敞口与赔付条款、历史故障与遗留风险、容量水位与峰值日历、架构债与单点。每月更新，风险台账对客透明——俞威式隐瞒在金融账户里一次出局。</dd>
+          </div>
+          <div class="row">
+            <dt>资源图</dt>
+            <dd>内部资源地图：升级阶梯（TAM → 产品 POC → 研发值班 → 护航资源池）、关键盟友（SA、客户经理、产品线接口人）、资源申请路径与提前量。画清楚“谁能在几点几分被叫起来”——战时翻通讯录，就是邓汶式的局外人。</dd>
+          </div>
+        </dl>
+      </div>
+
+      <p class="pb-label reveal">战时四幕 · INCIDENT</p>
+      <div class="timeline">
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>壹</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第一幕 · 事前</p>
+            <h3>预演：越顺，越要复核</h3>
+            <p class="act-body">重大变更与业务峰值前做 pre-mortem：先假设它失败了，倒推原因。容量评估与压测、故障注入与切换演练、冻结期管理，预案写到“谁在几点做什么”。合智签约前夜的那个声音——“太顺了吧”——是洪钧用职位换来的教训，你不必再付一次学费。</p>
+            <p class="chips"><span>pre-mortem</span><span>压测与演练</span><span>冻结期</span></p>
+          </div>
+        </article>
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>贰</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第二幕 · 事中</p>
+            <h3>单一声音，节奏通报</h3>
+            <p class="act-body">先恢复、后定位。对客单一接口、统一口径，按 15 / 30 / 60 分钟节奏通报——哪怕内容只是“仍在定位，下一次通报在某时”。不猜测归因，不承诺未验证的恢复时间。客户在故障里最怕的不是慢，是失联与口径打架。</p>
+            <p class="chips"><span>先恢复后定位</span><span>单一口径</span><span>节奏通报</span></p>
+          </div>
+        </article>
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>叁</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第三幕 · 事后</p>
+            <h3>无甩锅复盘，闭环验证</h3>
+            <p class="act-body">48 小时内给出事实时间线复盘，整改项带 owner 与期限；报告联合署名，客户团队是主角。整改闭环后邀请客户验证——用一次演练证明“同样的坑不会再掉”。复盘不是免责文书，是下一次信任的定金。</p>
+            <p class="chips"><span>48 小时</span><span>owner + 期限</span><span>客户验证</span></p>
+          </div>
+        </article>
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>肆</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第四幕 · 平时</p>
+            <h3>信任是平时存的</h3>
+            <p class="act-body">风险台账月度对账，赋能培训季度一场，三层关系轮转拜访，把每次护航写成可复制案例。平时多流汗，战时少流血——洪钧翻盘靠的不是普发一役的灵光，是跌落谷底后重新攒下的每一分确定性。</p>
+            <p class="chips"><span>风险台账</span><span>季度赋能</span><span>案例库</span></p>
+          </div>
+        </article>
+        <div class="timeline-end reveal">
+          <div class="seal small" aria-hidden="true"><span>操</span></div>
+          <p>战时的表现，是平时节奏的利息。</p>
+        </div>
+      </div>
+
+      <p class="pb-label reveal">QBR 五层叙事 · NARRATIVE</p>
+      <div class="editions reveal">
+        <dl>
+          <div class="row">
+            <dt>一层</dt>
+            <dd><b>一页结论。</b>业务语言三句话：本季度稳定性、风险、成本。给的是决策摘要，不是服务流水——“陆总”只读得完一页。</dd>
+          </div>
+          <div class="row">
+            <dt>二层</dt>
+            <dd><b>数字与证据。</b>SLA 达成、事件数与 MTTR、容量水位、成本趋势。每个数字可下钻到证据，经得起审计追问。</dd>
+          </div>
+          <div class="row">
+            <dt>三层</dt>
+            <dd><b>风险与要价。</b>Top 3 风险，加上需要客户配合的资源与决策。敢要价，才是伙伴不是乙方——洪钧谈判的底气来自把对方的处境算得比对方还清。</dd>
+          </div>
+          <div class="row">
+            <dt>四层</dt>
+            <dd><b>客户的功。</b>共建成果、客户团队署名。这一页是写给“陆总”看的，也是你存在客户内部的理由。</dd>
+          </div>
+          <div class="row">
+            <dt>五层</dt>
+            <dd><b>下季路线图。</b>对齐客户业务日历（开门红、大促、监管检查）与阿里路线图。QBR 不是服务汇报，是客户老板的决策文件。</dd>
+          </div>
+        </dl>
+      </div>
+
+      <p class="pb-label reveal">账户三阶段 · CYCLE</p>
+      <div class="threads">
+        <article class="thread reveal" style="--d:.05s">
+          <div class="thread-badge" aria-hidden="true">续</div>
+          <h3>续约期 <small>RENEWAL</small></h3>
+          <p>提前 90 天冻结风险台账；把价值量化成证据——SLA 达成、避免的损失、降本数字；执行层的怨气在续约前消化，别让它最后一刻集中爆发。TAM 不下场砍价，只供价值证据：技术信任别被商务谈判污染。</p>
+          <p class="thread-nodes"><span>证据链</span><span>怨气前置</span><span>角色边界</span></p>
+        </article>
+        <article class="thread reveal" style="--d:.14s">
+          <div class="thread-badge" aria-hidden="true">扩</div>
+          <h3>扩张期 <small>EXPANSION</small></h3>
+          <p>子公司落地、集团叙事，两条线都有接口人；把护航胜仗写成可复制案例，让一个子公司的胜利成为另一个子公司的理由。尊重集团治理，不绕线挖单——俞威式短期主义，在金融客户那里一次出局。</p>
+          <p class="thread-nodes"><span>案例复制</span><span>双线接口</span><span>治理尊重</span></p>
+        </article>
+        <article class="thread reveal" style="--d:.23s">
+          <div class="thread-badge" aria-hidden="true">危</div>
+          <h3>危机期 <small>CRISIS</small></h3>
+          <p>重大故障或信任危机：先恢复、单一声音、无甩锅复盘、整改闭环加客户验证。危机是信任的重置点——洪钧的翻盘从来不是赢回面子，是赢回确定性。处理得好，危机之后的关系比危机之前更硬。</p>
+          <p class="thread-nodes"><span>先恢复</span><span>闭环验证</span><span>信任重置</span></p>
+        </article>
+      </div>
+
+      <p class="pb-label reveal">反模式八诫 · ANTI-PATTERNS</p>
+      <div class="anti reveal">
+        <div class="anti-item"><b>隐瞒已知风险保续约</b><span>金融客户一次识破，信任清零，监管场景没有第二次机会。</span></div>
+        <div class="anti-item"><b>过度承诺换好评</b><span>兑现不了的承诺，是下一期故障的预告。</span></div>
+        <div class="anti-item"><b>在客户派系间传话下注</b><span>邓汶的靶子，往往从传话开始。</span></div>
+        <div class="anti-item"><b>故障归因先指向客户操作</b><span>甩锅赢一时，复盘输全局。</span></div>
+        <div class="anti-item"><b>只维护高层，不维护执行层</b><span>续约时，执行层的怨气会集中爆发。</span></div>
+        <div class="anti-item"><b>报告写成免责文书</b><span>客户要的是决策依据，不是你的护身符。</span></div>
+        <div class="anti-item"><b>用价格战回应多云比价</b><span>把战场让给销售；TAM 的主场是风险与确定性。</span></div>
+        <div class="anti-item"><b>把自己做成单点</b><span>你休假账户就抖，说明信任还没制度化。</span></div>
+      </div>
+
+      <p class="pb-label reveal">信任的度量 · METRICS</p>
+      <div class="metrics reveal">
+        <div class="metric"><h4>主动求助率</h4><p>客户遇事先找你，还是先投诉？这是信任最诚实的温度计。</p></div>
+        <div class="metric"><h4>转发率</h4><p>你的报告被原样转给老板的次数——“表功设计”是否生效的直接证据。</p></div>
+        <div class="metric"><h4>真话率</h4><p>执行层敢不敢对你说坏消息。听不到坏消息的账户，风险正在水下堆积。</p></div>
+        <div class="metric"><h4>续约提前期</h4><p>续约是提前谈定，还是最后一刻救火？节奏感就是确定性。</p></div>
+        <div class="metric"><h4>赋能署名</h4><p>客户团队愿意与你联合署名的场次——小薛们的成长，是你的复利。</p></div>
+        <div class="metric"><h4>离你运转度</h4><p>你休假两周，账户节奏是否照常。信任长在制度上，才算毕业。</p></div>
+      </div>
+
+      <figure class="pullquote reveal">
+        <blockquote>信任要长在制度上，不长在你一个人身上。</blockquote>
+        <figcaption>—— 卷八按语 · 操盘的最高境界，是让账户离开你也能转。这是道家的循环与超脱，在岗位上的解法。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= 卷九 · 尾声 ================= -->
+  <section class="section coda" id="coda">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷九 · 尾声<span class="ken">CODA</span></p>
+        <h2>圈子没有出口，只有下一圈。</h2>
+      </header>
+
+      <p class="lead reveal">书名叫《圈子圈套》。圈子是人际的局，圈套是局里的招。洪钧钻进别人的圈套，学会做自己的圈套，最后发现：圈套的尽头不是赢，是循环。三部曲写完，王强又写《创始人》《螳螂》，继续给中国商场记账；而读者合上书，明天还要上班——这才是这套书真正的读者处境。</p>
+
+      <p class="closing reveal">胜经其表，<br>代价其里。</p>
+
+      <div class="editions reveal">
+        <dl>
+          <div class="row">
+            <dt>原 著</dt>
+            <dd>王强《圈子圈套1·战局篇》，清华大学出版社，2006 年 1 月；《圈子圈套2·迷局篇》，长江文艺出版社，2006 年 8 月；《圈子圈套3·终局篇》，长江文艺出版社，2007 年 10 月。2010 年两社分别推出白金纪念版（百万册典藏）。小说 2005 年起连载于网络。</dd>
+          </div>
+          <div class="row">
+            <dt>解 码</dt>
+            <dd>王强《圈套玄机：职场案例解码》，小凡、志凤绘，清华大学出版社，2006 年 4 月——12 个职场案例加读者互动点评，小说的“说明书”。</dd>
+          </div>
+          <div class="row">
+            <dt>剧 集</dt>
+            <dd>《魔方》，改编自《圈子圈套》，导演陈燕民、高伟峰，陈道明参与剧本策划；马跃饰洪钧，程前饰俞威，孙清饰琳达，高奕饰菲比，李诚儒饰范宇宙。原著第三部终极版与剧本同步创作，小说与剧集是两个结局：剧版让菲比罹患癌症、洪钧放弃胜利陪伴病重的她。本页情节以原著为准，剧版差异随文标注。</dd>
+          </div>
+          <div class="row">
+            <dt>作 者</dt>
+            <dd>王强，清华大学工科硕士，从联想集团基层销售员起步，历 SSA、西门子、Siebel、SAS 等外企，七年间做到两家跨国软件巨头中国区总经理，后创业并涉足风险投资、战略咨询。洪钧的性格与经历大比例取材于其自身；另著《创始人》《螳螂》。</dd>
+          </div>
+          <div class="row">
+            <dt>延 伸</dt>
+            <dd>① 苏晓芳《网络职场小说论》，中国作家网，2022-12-06（研究论文）；② 付遥《输赢》，北京大学出版社，2006 年 7 月——同一波商战小说潮里的银行超级订单之争；③ 崔曼莉《浮沉》，陕西师范大学出版社，2008 年 5 月——外企职场的女性视角。</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="xrefs reveal">
+        <p class="xrefs-label">库内互见 · CROSS-REFERENCES</p>
+        <a class="xref" href="./遥远的救世主_脉络.html">
+          <h4>豆豆《遥远的救世主》· 脉络</h4>
+          <p>同样是“生存之道”的三部曲：强势文化与法术势互为镜像，丁元英的“杀富济贫”与洪钧的“超级大单”，都在问赢的代价。</p>
+        </a>
+        <a class="xref" href="./厚黑学全集（足本典藏版）.md">
+          <h4>李宗吾《厚黑学全集（足本典藏版）》· 划线笔记</h4>
+          <p>圈套的本土理论原型：脸厚心黑，与“法、术、势”对读，看穿俞威们的底牌。</p>
+        </a>
+        <a class="xref" href="../../01-中文/02-现当代文学/02-当代文学/10-网络文学/02_网络文学的类型谱系与平台机制.md">
+          <h4>网络文学的类型谱系与平台机制</h4>
+          <p>职场小说的类型坐标：从网络连载到百万册畅销，平台机制如何塑造了“胜经”话语。</p>
+        </a>
+      </div>
+
+      <footer class="page-foot">
+        <div class="foot-brand">
+          <div class="seal small" aria-hidden="true"><span>讀</span></div>
+          <div>
+            <p>孤独读者 · 阅读脉络</p>
+            <small>据清华大学出版社 2006 年版、长江文艺出版社 2006–2007 年版整理<br>引文出自原著第一章及在线试读 · 读者评论另行标注 · 二〇二六</small>
+          </div>
+        </div>
+        <p class="foot-meta">王强 / 圈子圈套三部曲<br>战局 · 迷局 · 终局</p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function(){
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduced){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  var topbar = document.getElementById('topbar');
+  function onScroll(){
+    if(!topbar) return;
+    topbar.classList.toggle('scrolled', window.scrollY > 24);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var svg = document.querySelector('.constellation');
+  if(svg){
+    var nodes = Array.prototype.slice.call(svg.querySelectorAll('.node'));
+    var edges = Array.prototype.slice.call(svg.querySelectorAll('.edge'));
+    var cap = document.getElementById('nodeCaption');
+    var defaultText = cap ? cap.textContent : '';
+    var info = {
+      hongjun:'洪钧 · 从 ICE 代理首席代表跌入谷底，到维西尔中国区总经理，再到终局对决。性格与经历大比例取材于作者王强自身。',
+      yuwei:'俞威 · 洪钧昔日好友，ICE 中国区首席代表。精于算计、擅长设局，合智崩盘与琳达转投皆出其手；终局以失败收场。',
+      linda:'琳达 · ICE 市场部白领，洪钧未婚妻。洪钧失势时转投俞威，职场与情场的双重背叛由她完成。',
+      feibi:'菲比 · 单纯、大大咧咧的年轻销售，洪钧说她“还是太单纯”。剧版《魔方》里她罹患癌症、洪钧为她放弃胜利——那是剧版的结局。',
+      dengwen:'邓汶 · 洪钧大学同学，旅美成功白领，回国执掌 ICE 研发中心，因与洪钧的渊源成为俞威圈套的靶子，后得洪钧解围。',
+      xiaoxue:'小薛 · 初入职场的销售新人，洪钧的部下。木讷到开窍的成长线，是作者（或洪钧）初涉职场的影子。',
+      peter:'皮特·布兰森 · ICE 主管亚太区业务的副总裁。他飞抵北京的那天，本是洪钧扶正之日——也是圈套收口之时。',
+      susan:'苏珊 · ICE 市场经理，琳达的上司。第二部里与俞威联手，把圈套套向邓汶。',
+      fan:'范宇宙 · 笑里藏刀、老谋深算的商场老手。“圈子”的水有多深，看他就知道。',
+      ice:'ICE · 跨国软件巨头，洪钧的旧主、俞威的靠山。中国区代理首席代表的“代理”二字，是第一部全部焦虑的来源。',
+      weixier:'维西尔 · ICE 的对手公司。洪钧跌落之后加入这里，从普发项目一路做到中国区总经理，又在这里被夺权削地。',
+      hezhi:'合智集团 · 第一部开场的大客户。签约仪式与扶正宣布前夜，合作方突然毁约——洪钧职场生涯的第一次崩盘。',
+      pufa:'普发集团 · 洪钧加盟维西尔后的翻盘之战，对手正是俞威坐镇的 ICE。',
+      ziyuan:'中国第一资源集团 · 第三部的超级大单。洪钧与俞威的终局对决，所有爱恨情仇在此揭开谜底。'
+    };
+    var neighbors = {};
+    nodes.forEach(function(n){ neighbors[n.dataset.id] = new Set([n.dataset.id]); });
+    edges.forEach(function(e){
+      var a = e.dataset.a, b = e.dataset.b;
+      if(neighbors[a]) neighbors[a].add(b);
+      if(neighbors[b]) neighbors[b].add(a);
+    });
+
+    function focusNode(id){
+      var set = neighbors[id] || new Set([id]);
+      svg.classList.add('is-focus');
+      nodes.forEach(function(n){
+        var nid = n.dataset.id;
+        n.classList.toggle('is-active', nid === id);
+        n.classList.toggle('is-neighbor', nid !== id && set.has(nid));
+        n.classList.toggle('is-dim', !set.has(nid));
+      });
+      edges.forEach(function(e){
+        var on = e.dataset.a === id || e.dataset.b === id;
+        e.classList.toggle('is-active', on);
+        e.classList.toggle('is-dim', !on);
+      });
+      if(cap){
+        cap.textContent = info[id] || defaultText;
+        cap.classList.add('is-live');
+      }
+    }
+    function clearNode(){
+      svg.classList.remove('is-focus');
+      nodes.forEach(function(n){ n.classList.remove('is-active','is-neighbor','is-dim'); });
+      edges.forEach(function(e){ e.classList.remove('is-active','is-dim'); });
+      if(cap){
+        cap.textContent = defaultText;
+        cap.classList.remove('is-live');
+      }
+    }
+    nodes.forEach(function(n){
+      n.addEventListener('pointerenter', function(){ focusNode(n.dataset.id); });
+      n.addEventListener('pointerleave', clearNode);
+      n.addEventListener('focus', function(){ focusNode(n.dataset.id); });
+      n.addEventListener('blur', clearNode);
+    });
+  }
+})();
+</script>
+</body>
+</html>

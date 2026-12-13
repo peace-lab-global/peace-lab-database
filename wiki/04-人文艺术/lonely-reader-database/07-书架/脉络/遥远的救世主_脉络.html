@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>遥远的救世主 · 脉络 — 豆豆 | 孤独读者</title>
+<style>
+:root{
+  --paper:#f3ecdc;
+  --paper-2:#ece3cf;
+  --paper-3:#f7f1e3;
+  --ink:#211e17;
+  --ink-soft:#4b463a;
+  --mute:#6f6652;
+  --line:rgba(33,30,23,.16);
+  --line-soft:rgba(33,30,23,.09);
+  --red:#9a2e1e;
+  --red-2:#c35540;
+  --gold:#8c6b3a;
+  --dark:#16130c;
+  --dark-2:#1e1a11;
+  --dark-text:#eee5cf;
+  --dark-mute:rgba(238,229,207,.62);
+  --dark-line:rgba(238,229,207,.16);
+  --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+  --kai:"Kaiti SC","STKaiti","KaiTi","Noto Serif SC","Songti SC",serif;
+  --didot:"Didot","Bodoni 72","Georgia","Times New Roman",serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--serif);
+  font-size:16px;
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+::selection{background:var(--red);color:var(--paper)}
+a{color:inherit;text-decoration:none}
+::focus-visible{outline:2px solid var(--red-2);outline-offset:3px}
+.grain{
+  position:fixed;inset:0;z-index:120;pointer-events:none;
+  opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* ---------- top bar ---------- */
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  height:56px;padding:0 clamp(18px,4vw,46px);
+  background:rgba(243,236,220,.86);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:1px solid transparent;
+  transition:border-color .4s ease;
+}
+.topbar.scrolled{border-bottom-color:var(--line-soft)}
+.brand{display:flex;align-items:baseline;gap:10px;font-size:13.5px;letter-spacing:.14em;white-space:nowrap}
+.brand-cn{font-weight:600}
+.brand-sep{color:var(--mute);font-size:11px}
+.brand-sub{font-family:var(--kai);color:var(--red);letter-spacing:.22em}
+.topnav{display:flex;gap:clamp(16px,2.6vw,34px);font-family:var(--kai);font-size:13px;letter-spacing:.24em;color:var(--ink-soft)}
+.topnav a{position:relative;padding:4px 0;transition:color .3s}
+.topnav a::after{content:"";position:absolute;left:50%;bottom:-1px;width:0;height:1px;background:var(--red);transition:all .35s ease}
+.topnav a:hover{color:var(--red)}
+.topnav a:hover::after{left:0;width:100%}
+@media(max-width:720px){.topnav{display:none}}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:100vh;min-height:100svh;
+  display:flex;flex-direction:column;
+  padding:clamp(88px,12vh,124px) clamp(20px,5vw,64px) clamp(18px,3vh,30px);
+  overflow:hidden;
+}
+.hero-rules{
+  position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/12 - 1px),rgba(33,30,23,.045) calc(100%/12 - 1px),rgba(33,30,23,.045) calc(100%/12));
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 86%,transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 86%,transparent 100%);
+}
+.hero-dao{
+  position:absolute;left:-9vw;top:52%;transform:translateY(-50%);
+  font-family:var(--serif);font-weight:700;font-size:64vmin;line-height:1;
+  color:rgba(33,30,23,.025);-webkit-text-stroke:1px rgba(33,30,23,.07);
+  pointer-events:none;user-select:none;z-index:0;
+}
+.hero-inner{
+  position:relative;z-index:2;flex:1;
+  display:flex;align-items:center;justify-content:space-between;gap:clamp(24px,5vw,80px);
+}
+.hero-left{
+  display:flex;flex-direction:column;justify-content:space-between;
+  align-self:stretch;padding:clamp(4px,1.6vh,18px) 0 clamp(8px,3vh,36px);
+  max-width:330px;
+}
+.hero-kicker{display:flex;align-items:center;gap:12px;font-family:var(--kai);font-size:13px;letter-spacing:.3em;color:var(--ink-soft)}
+.hero-kicker::before{content:"";width:7px;height:7px;background:var(--red);flex:none}
+.hero-kicker span{font-family:var(--didot);font-size:10px;letter-spacing:.32em;color:var(--mute)}
+.hero-meta{margin-top:clamp(18px,3vh,30px);font-size:12.5px;line-height:2.15;letter-spacing:.1em;color:var(--mute)}
+.hero-meta p::before{content:"—";margin-right:10px;color:rgba(154,46,30,.55)}
+.hero-quote{margin-top:auto;padding-top:clamp(28px,6vh,60px)}
+.hero-quote-text{font-family:var(--kai);font-size:clamp(17px,1.55vw,21px);line-height:2.05;letter-spacing:.14em;color:var(--ink-soft)}
+.hero-quote-attr{margin-top:14px;font-size:11.5px;letter-spacing:.16em;color:var(--mute)}
+.hero-quote-attr::before{content:"";display:inline-block;width:26px;height:1px;background:var(--line);margin-right:10px;vertical-align:middle}
+.hero-right{display:flex;align-items:flex-start;gap:clamp(14px,2vw,26px);align-self:stretch;padding-top:clamp(0px,2vh,24px)}
+.title-side{
+  writing-mode:vertical-rl;font-size:11.5px;letter-spacing:.52em;color:var(--mute);
+  padding-top:6px;user-select:none;
+}
+.hero-title{
+  writing-mode:vertical-rl;
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(54px,10.5vh,132px);
+  line-height:1.06;letter-spacing:.02em;color:var(--ink);
+  display:block;
+}
+.hero-title span{display:inline-block;opacity:0;filter:blur(7px);transform:translateY(-14px);animation:inkIn 1.15s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(.18s + var(--i)*.09s)}
+@keyframes inkIn{to{opacity:1;filter:blur(0);transform:none}}
+.hero-seal-wrap{display:flex;align-items:flex-end;gap:18px;margin-top:22px}
+.seal{
+  display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  width:62px;padding:7px 0;background:linear-gradient(150deg,#a4341f,#872415);
+  color:var(--paper);font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.18;
+  border-radius:5px;letter-spacing:.02em;
+  box-shadow:inset 0 0 0 2px rgba(243,236,220,.5),0 3px 10px rgba(33,30,23,.16);
+  transform:rotate(-4deg);user-select:none;
+}
+.seal.small{width:44px;font-size:15px;padding:5px 0;border-radius:4px}
+.hero-seal{opacity:0;animation:stamp .55s ease-out .95s forwards}
+@keyframes stamp{0%{opacity:0;transform:rotate(-4deg) scale(1.7)}60%{opacity:1;transform:rotate(-4deg) scale(.95)}100%{opacity:1;transform:rotate(-4deg) scale(1)}}
+.hero-foot{
+  position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  border-top:1px solid var(--line);margin-top:clamp(18px,3.2vh,36px);padding-top:clamp(14px,2.6vh,22px);
+}
+.hero-toc{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,42px);font-family:var(--kai);font-size:13.5px;letter-spacing:.2em;color:var(--ink-soft)}
+.hero-toc a{display:inline-flex;align-items:baseline;gap:8px;padding:4px 0;border-bottom:1px solid transparent;transition:all .3s}
+.hero-toc a:hover{color:var(--red);border-bottom-color:rgba(154,46,30,.35)}
+.hero-toc i{font-style:normal;font-size:10.5px;color:var(--red);letter-spacing:.1em;font-family:var(--kai)}
+.scroll-cue{display:inline-flex;flex-direction:column;align-items:center;gap:8px;font-size:10.5px;letter-spacing:.3em;color:var(--mute)}
+.cue-line{position:relative;width:1px;height:42px;background:var(--line);overflow:hidden}
+.cue-line::after{content:"";position:absolute;left:0;top:-14px;width:1px;height:14px;background:var(--red);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%{top:-14px}70%{top:42px}100%{top:42px}}
+@media(max-width:820px){
+  .hero{justify-content:flex-start}
+  .hero-inner{display:flex;flex-direction:column}
+  .hero-left{display:contents}
+  .hero-head{order:1;width:100%}
+  .hero-right{order:2;display:flex;align-self:stretch;padding-top:0;margin:clamp(22px,4.5vh,34px) 0 4px}
+  .hero-bottom{order:3;width:100%}
+  .title-side{display:none}
+  .hero-title{
+    writing-mode:horizontal-tb;display:flex;flex-wrap:nowrap;
+    font-size:clamp(38px,12.5vw,68px);letter-spacing:.04em;
+  }
+  .hero-quote{margin-top:clamp(20px,4vh,30px);padding-top:0}
+  .hero-dao{font-size:88vmin;left:-26vw;top:56%;opacity:.8}
+  .hero-toc{gap:14px 22px}
+  .scroll-cue{display:none}
+}
+/* ---------- shared section ---------- */
+.section{padding:clamp(84px,12vh,136px) 0;position:relative}
+.wrap{max-width:1060px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.wide{max-width:1200px}
+.kicker{display:flex;align-items:center;gap:12px;font-family:var(--kai);font-size:13px;letter-spacing:.3em;color:var(--ink-soft)}
+.kdot{width:7px;height:7px;background:var(--red);flex:none}
+.ken{font-family:var(--didot);font-size:10px;letter-spacing:.34em;color:var(--mute);border-left:1px solid var(--line);padding-left:14px;margin-left:4px}
+h2{font-size:clamp(30px,4.2vw,50px);font-weight:600;line-height:1.32;letter-spacing:.02em;margin-top:20px;text-wrap:balance}
+.sec-sub{margin-top:16px;max-width:640px;color:var(--ink-soft);font-size:15px;line-height:1.95}
+.lead{font-size:clamp(17px,1.9vw,21px);line-height:1.95;color:var(--ink-soft);max-width:820px;text-align:justify;text-justify:inter-ideograph}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.22,1,.36,1),transform 1s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero-title span,.hero-seal{animation:none;opacity:1;filter:none;transform:none}.cue-line::after{animation:none}}
+/* ---------- chapter one : overture ---------- */
+.threads{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(40px,6vh,64px)}
+.thread{
+  position:relative;background:var(--paper-3);border:1px solid var(--line);
+  padding:30px 26px 24px;display:flex;flex-direction:column;
+  transition:transform .45s cubic-bezier(.22,1,.36,1),border-color .45s,box-shadow .45s;
+}
+.thread::before,.thread::after{content:"";position:absolute;width:12px;height:12px;pointer-events:none;opacity:.65}
+.thread::before{top:8px;left:8px;border-top:1px solid var(--gold);border-left:1px solid var(--gold)}
+.thread::after{bottom:8px;right:8px;border-bottom:1px solid var(--gold);border-right:1px solid var(--gold)}
+.thread:hover{transform:translateY(-6px);border-color:rgba(154,46,30,.4);box-shadow:0 22px 44px -24px rgba(33,30,23,.28)}
+.thread-badge{
+  width:48px;height:48px;display:grid;place-items:center;margin-bottom:20px;
+  border:1px solid var(--red);color:var(--red);font-family:var(--kai);font-size:22px;
+  transform:rotate(-2deg);background:rgba(154,46,30,.04);
+}
+.thread h3{font-size:19px;font-weight:600;letter-spacing:.04em;display:flex;align-items:baseline;gap:10px}
+.thread h3 small{font-family:var(--kai);font-size:12px;color:var(--mute);letter-spacing:.2em;font-weight:400}
+.thread p{margin-top:12px;font-size:14.5px;line-height:1.95;color:var(--ink-soft);text-align:justify;text-justify:inter-ideograph}
+.thread-nodes{margin-top:auto;padding-top:16px;border-top:1px dashed var(--line);font-family:var(--kai);font-size:12px;letter-spacing:.08em;color:var(--mute)}
+.thread-nodes span+span::before{content:" · ";color:rgba(154,46,30,.55);margin:0 2px}
+.pullquote{
+  margin:clamp(56px,9vh,88px) auto 0;max-width:780px;text-align:center;
+  padding:clamp(24px,4vh,36px) 10px 0;position:relative;
+}
+.pullquote::before{content:"";display:block;width:56px;height:1px;background:var(--line);margin:0 auto 26px}
+.pullquote blockquote{font-family:var(--kai);font-size:clamp(20px,2.5vw,27px);line-height:1.95;letter-spacing:.06em;color:var(--ink);position:relative}
+.pullquote blockquote::before{content:"“";position:absolute;left:-.5em;top:-.35em;font-family:var(--serif);font-size:2.2em;color:rgba(154,46,30,.25);line-height:1}
+.pullquote figcaption{margin-top:16px;font-size:12px;letter-spacing:.22em;color:var(--mute)}
+@media(max-width:900px){.threads{grid-template-columns:1fr}}
+/* ---------- chapter two : cast ---------- */
+.cast{background:var(--paper-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.cast-intro{margin-top:18px;max-width:720px;color:var(--ink-soft);font-size:14.5px;line-height:1.95}
+.chart-wrap{
+  margin-top:clamp(30px,5vh,46px);
+  background:radial-gradient(120% 90% at 50% 0%,#221d12 0%,var(--dark) 58%,#12100a 100%);
+  border:1px solid rgba(33,30,23,.5);
+  padding:clamp(14px,2.6vw,30px) clamp(10px,2.2vw,26px) clamp(10px,1.8vw,16px);
+  position:relative;overflow:hidden;
+  box-shadow:0 30px 70px -40px rgba(22,19,12,.55);
+}
+.legend{display:flex;flex-wrap:wrap;gap:14px 26px;padding:2px 6px 14px;font-family:var(--kai);font-size:11.5px;letter-spacing:.1em;color:rgba(238,229,207,.62)}
+.legend span{display:inline-flex;align-items:center;gap:9px}
+.ln{display:inline-block;width:30px;height:1px;background:rgba(238,229,207,.55)}
+.ln-love{background:#c35540;height:2px}
+.ln-gold{background:#b58f52;height:2px}
+.ln-red{background:repeating-linear-gradient(90deg,#c35540 0 6px,transparent 6px 11px)}
+.ln-dot{background:repeating-linear-gradient(90deg,#b58f52 0 2px,transparent 2px 6px)}
+.constellation{width:100%;height:auto;display:block;font-family:var(--serif)}
+.constellation text{pointer-events:none}
+.edge{fill:none;stroke-linecap:round;transition:opacity .35s ease}
+.e-love{stroke:#c35540;stroke-width:2.2}
+.e-ink{stroke:rgba(238,229,207,.58);stroke-width:1.2}
+.e-thin{stroke:rgba(238,229,207,.34);stroke-width:1}
+.e-gray{stroke:rgba(238,229,207,.2);stroke-width:1}
+.e-gold{stroke:#b58f52;stroke-width:1.5}
+.e-gold-thin{stroke:rgba(181,143,82,.66);stroke-width:1}
+.e-gold-dot{stroke:#b58f52;stroke-width:1.2;stroke-dasharray:2 5}
+.e-red{stroke:#c35540;stroke-width:1.4;stroke-dasharray:6 5;opacity:.85}
+.e-red-bold{stroke:#c35540;stroke-width:1.8;stroke-dasharray:8 5}
+.e-dash-ink{stroke:rgba(238,229,207,.5);stroke-width:1.1;stroke-dasharray:4 5}
+.edge-label{font-family:var(--kai);font-size:12px;letter-spacing:.14em;fill:rgba(238,229,207,.55)}
+.edge-label.red{fill:#d0694f}
+.edge-label.gold{fill:#c09a5e}
+.group-label{font-family:var(--kai);font-size:11px;letter-spacing:.24em;fill:rgba(238,229,207,.4)}
+.node{cursor:pointer;outline:none;transition:opacity .35s ease}
+.node .shape{fill:#1e1a10;stroke:rgba(238,229,207,.72);stroke-width:1.2;transition:fill .28s,stroke .28s,stroke-width .28s}
+.node .nname{fill:#efe7d4;font-weight:600;transition:fill .28s}
+.node .nsub{fill:rgba(238,229,207,.52);font-size:11.5px;letter-spacing:.04em;transition:fill .28s}
+.node.hollow .shape{fill:transparent;stroke:rgba(192,154,94,.85);stroke-dasharray:3 3}
+.node.entity .shape{stroke:rgba(238,229,207,.55)}
+.node:hover .shape,.node:focus-visible .shape{stroke:#d0694f;stroke-width:1.8}
+.node:focus-visible .shape{stroke-width:2.4}
+.constellation.is-focus .node.is-dim{opacity:.16}
+.constellation.is-focus .node.is-neighbor{opacity:.95}
+.constellation.is-focus .edge.is-dim{opacity:.08}
+.constellation.is-focus .edge.is-active{opacity:1}
+.node.is-active .shape{fill:#a43624;stroke:#e07a5f;stroke-width:2.2}
+.node.is-active .nname{fill:#f7efdd}
+.node.is-active .nsub{fill:rgba(247,239,221,.85)}
+.chart-caption{
+  margin-top:6px;padding:12px 8px 2px;border-top:1px solid rgba(238,229,207,.16);
+  font-family:var(--kai);font-size:12.5px;letter-spacing:.06em;line-height:1.8;color:rgba(238,229,207,.6);
+  min-height:56px;transition:color .3s;
+}
+.chart-caption.is-live{color:rgba(247,239,221,.92)}
+.chart-mobile-note{display:none;margin-top:22px;font-family:var(--kai);font-size:13px;color:var(--mute);letter-spacing:.06em;border-left:2px solid rgba(154,46,30,.45);padding-left:14px}
+@media(max-width:900px){
+  .chart-wrap{display:none}
+  .chart-mobile-note{display:block}
+}
+.cast-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px;margin-top:clamp(36px,6vh,56px)}
+.person{
+  position:relative;border-top:1px solid var(--line);padding:24px 2px 26px;
+  transition:background .35s;overflow:hidden;
+}
+.person:hover{background:rgba(255,255,255,.32)}
+.person::after{
+  content:attr(data-n);position:absolute;right:2px;bottom:-6px;
+  font-family:var(--didot);font-size:64px;line-height:1;color:rgba(33,30,23,.055);
+  pointer-events:none;
+}
+.person-head{display:flex;align-items:baseline;gap:12px}
+.person-head h3{font-size:21px;font-weight:600;letter-spacing:.08em}
+.tag{font-family:var(--kai);font-size:11.5px;letter-spacing:.18em;color:var(--red);border:1px solid rgba(154,46,30,.4);padding:2px 8px}
+.person-rel{margin-top:12px;font-size:14px;line-height:1.9;color:var(--ink-soft);text-align:justify;text-justify:inter-ideograph}
+.person-end{margin-top:10px;font-size:13px;line-height:1.85;color:var(--mute)}
+.person-end b{font-family:var(--kai);font-weight:400;color:var(--red);margin-right:8px;letter-spacing:.14em;font-size:12px}
+@media(max-width:960px){.cast-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.cast-grid{grid-template-columns:1fr;gap:0}}
+/* ---------- chapter three : timeline ---------- */
+.timeline{position:relative;margin-top:clamp(48px,7vh,72px);padding-bottom:6px}
+.timeline::before{content:"";position:absolute;top:8px;bottom:120px;left:50%;width:1px;background:var(--line)}
+.act{position:relative;display:grid;grid-template-columns:1fr 120px 1fr;margin-bottom:clamp(56px,8vh,88px)}
+.act:last-of-type{margin-bottom:32px}
+.act-card{grid-column:1;padding-right:56px;text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.act:nth-child(even) .act-card{grid-column:3;padding-right:0;padding-left:56px;text-align:left;align-items:flex-start}
+.act-marker{grid-column:2;grid-row:1;justify-self:center;position:relative;z-index:2}
+.act-marker span{
+  display:grid;place-items:center;width:52px;height:52px;
+  background:var(--paper);border:1px solid var(--ink);color:var(--red);
+  font-family:var(--kai);font-size:21px;transform:rotate(2deg);
+  box-shadow:0 0 0 6px var(--paper);
+}
+.act:nth-child(even) .act-marker span{transform:rotate(-2deg)}
+.act-kicker{font-family:var(--kai);font-size:12px;letter-spacing:.28em;color:var(--red)}
+.act-card h3{font-size:clamp(22px,2.4vw,28px);font-weight:600;line-height:1.4;margin-top:10px;letter-spacing:.03em;text-wrap:balance}
+.act-body{margin-top:14px;font-size:14.5px;line-height:2;color:var(--ink-soft);text-align:justify;text-justify:inter-ideograph;max-width:430px}
+.act-quote{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--kai);font-size:14.5px;line-height:1.9;color:var(--ink);max-width:430px}
+.act-quote::before{content:"「";color:var(--red);margin-right:2px}
+.act-quote cite{display:block;margin-top:8px;font-style:normal;font-family:var(--serif);font-size:11.5px;letter-spacing:.16em;color:var(--mute);text-align:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;justify-content:flex-end;max-width:430px}
+.act:nth-child(even) .chips{justify-content:flex-start}
+.chips span{font-size:11px;letter-spacing:.12em;color:var(--mute);border:1px solid var(--line);padding:3px 10px}
+.act-featured .act-card{
+  position:relative;background:var(--paper-3);border:1px solid var(--line);
+  padding:30px 32px;margin-top:-10px;box-shadow:0 26px 50px -38px rgba(33,30,23,.3);
+}
+.act-featured .act-card::before{content:"";position:absolute;width:12px;height:12px;border-top:1px solid var(--gold);border-left:1px solid var(--gold);top:8px;left:8px;opacity:.6}
+.diff{display:inline-block;font-family:var(--kai);font-size:11.5px;letter-spacing:.08em;color:var(--red);border:1px dashed rgba(154,46,30,.5);padding:1px 8px;margin-left:4px;transform:translateY(-1px)}
+.poem-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px;max-width:460px}
+.act:nth-child(even) .poem-duo{max-width:460px}
+.poem{border:1px solid var(--line);padding:16px 16px 14px;background:rgba(255,255,255,.28)}
+.poem-label{font-family:var(--kai);font-size:11px;letter-spacing:.16em;color:var(--mute);margin-bottom:10px}
+.poem-text{font-family:var(--kai);font-size:13.5px;line-height:2.15;color:var(--ink);letter-spacing:.03em}
+.poem em{font-style:normal;color:var(--red);border-bottom:1px solid rgba(154,46,30,.45);padding-bottom:1px}
+.poem-note{margin-top:12px;font-size:12px;line-height:1.9;color:var(--mute);font-family:var(--kai);letter-spacing:.04em;max-width:460px}
+.timeline-end{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;padding-bottom:10px}
+.timeline-end .seal{transform:rotate(-3deg)}
+.timeline-end p{font-family:var(--kai);font-size:13px;letter-spacing:.16em;color:var(--mute);text-align:center}
+@media(max-width:860px){
+  .timeline::before{left:22px}
+  .act{grid-template-columns:56px 1fr;margin-bottom:52px}
+  .act-card,.act:nth-child(even) .act-card{grid-column:2;padding:0 0 0 22px;text-align:left;align-items:flex-start}
+  .act-marker{grid-column:1;grid-row:1;justify-self:start}
+  .act-marker span{width:44px;height:44px;font-size:18px;box-shadow:0 0 0 5px var(--paper)}
+  .act-card h3{font-size:20px}
+  .chips,.act:nth-child(even) .chips{justify-content:flex-start}
+  .act-featured .act-card{padding:22px 20px}
+  .poem-duo{grid-template-columns:1fr;max-width:none}
+  .act-body,.act-quote,.chips,.poem-note{max-width:none}
+}
+/* ---------- chapter four : the way (dark) ---------- */
+.way{
+  background:radial-gradient(120% 80% at 80% 0%,#201b10 0%,var(--dark) 55%,#100e08 100%);
+  color:var(--dark-text);overflow:hidden;
+}
+.way .kicker{color:rgba(238,229,207,.7)}
+.way .ken{color:rgba(238,229,207,.4);border-color:var(--dark-line)}
+.way h2{color:var(--dark-text)}
+.way .sec-sub{color:var(--dark-mute)}
+.way .lead{color:rgba(238,229,207,.78)}
+.way-ghost{
+  position:absolute;right:-6vw;top:8%;writing-mode:vertical-rl;
+  font-family:var(--serif);font-weight:700;font-size:38vmin;line-height:1.1;
+  color:transparent;-webkit-text-stroke:1px rgba(238,229,207,.045);
+  pointer-events:none;user-select:none;letter-spacing:.02em;
+}
+.layers{margin-top:clamp(40px,6vh,60px);border-bottom:1px solid var(--dark-line)}
+.layer{display:grid;grid-template-columns:64px 1fr auto;gap:22px;align-items:baseline;border-top:1px solid var(--dark-line);padding:22px 6px}
+.layer-no{font-family:var(--didot);font-size:15px;letter-spacing:.14em;color:rgba(238,229,207,.35)}
+.layer h4{font-size:18px;font-weight:600;letter-spacing:.12em;color:var(--dark-text)}
+.layer p{margin-top:6px;font-size:13.5px;line-height:1.85;color:var(--dark-mute)}
+.layer-tag{font-family:var(--kai);font-size:11.5px;letter-spacing:.18em;color:rgba(238,229,207,.4);white-space:nowrap}
+.layer.is-core{border-top:1px solid rgba(195,85,64,.5);position:relative;background:linear-gradient(90deg,rgba(195,85,64,.09),transparent 62%)}
+.layer.is-core::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--red-2)}
+.layer.is-core h4,.layer.is-core .layer-no{color:#e0795f}
+.layer.is-core .layer-tag{color:#d0694f}
+.bigquote{margin:clamp(56px,9vh,84px) 0 0;padding:clamp(28px,4vh,44px) 0;border-top:1px solid var(--dark-line);border-bottom:1px solid var(--dark-line);position:relative}
+.bigquote blockquote{font-family:var(--kai);font-size:clamp(19px,2.3vw,26px);line-height:2;letter-spacing:.04em;color:rgba(243,236,220,.92);max-width:920px;position:relative}
+.bigquote blockquote::before{content:"“";position:absolute;left:-.55em;top:-.4em;font-family:var(--serif);font-size:2.4em;color:rgba(195,85,64,.55);line-height:1}
+.bigquote figcaption{margin-top:18px;font-size:12px;letter-spacing:.22em;color:rgba(238,229,207,.45)}
+.cultures{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:clamp(48px,7vh,68px)}
+.culture{border:1px solid var(--dark-line);padding:clamp(24px,3.4vw,34px);background:rgba(255,255,255,.025)}
+.culture.strong{border-top:2px solid var(--gold)}
+.culture.weak{border-top:2px solid rgba(238,229,207,.32)}
+.culture-k{font-family:var(--didot);font-size:10px;letter-spacing:.36em;color:rgba(238,229,207,.4)}
+.culture h3{font-size:24px;font-weight:600;letter-spacing:.1em;margin-top:10px;color:var(--dark-text)}
+.culture.strong h3{color:#e3c48f}
+.culture ul{list-style:none;margin-top:18px}
+.culture li{position:relative;padding:9px 0 9px 22px;font-size:14.5px;line-height:1.85;color:rgba(238,229,207,.8);border-top:1px solid rgba(238,229,207,.08)}
+.culture li::before{content:"—";position:absolute;left:0;color:rgba(192,154,94,.75)}
+.culture.weak li::before{color:rgba(238,229,207,.35)}
+.culture-eg{margin-top:18px;font-family:var(--kai);font-size:12.5px;letter-spacing:.06em;color:rgba(238,229,207,.45)}
+.nuance{margin-top:20px;font-family:var(--kai);font-size:13.5px;line-height:1.95;letter-spacing:.04em;color:rgba(238,229,207,.62);border-left:2px solid rgba(192,154,94,.5);padding-left:16px}
+.rely{position:relative;margin:clamp(64px,10vh,96px) auto 0;max-width:880px;text-align:center;padding:clamp(30px,5vh,50px) 10px 0;border-top:1px solid var(--dark-line);overflow:visible}
+.rely .ghost{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);font-family:var(--serif);font-weight:700;font-size:clamp(180px,32vmin,340px);line-height:1;color:rgba(195,85,64,.06);pointer-events:none;user-select:none}
+.rely-label{font-family:var(--kai);font-size:11.5px;letter-spacing:.34em;color:rgba(238,229,207,.42);margin-bottom:22px}
+.rely blockquote{position:relative;font-family:var(--kai);font-size:clamp(21px,2.7vw,30px);line-height:2;letter-spacing:.05em;color:rgba(243,236,220,.95)}
+.rely blockquote em{font-style:normal;color:#e0795f;padding:0 .08em}
+.rely figcaption{margin-top:20px;font-size:12px;letter-spacing:.22em;color:rgba(238,229,207,.45)}
+.salvation{margin:clamp(64px,9vh,90px) auto 0;max-width:880px;text-align:center}
+.salv-kicker{font-family:var(--kai);font-size:12px;letter-spacing:.36em;color:rgba(238,229,207,.45)}
+.salv-flow{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:26px}
+.salv-step{border:1px solid rgba(238,229,207,.3);padding:12px 26px;font-family:var(--kai);font-size:16px;letter-spacing:.16em;color:rgba(238,229,207,.78);transition:all .4s}
+.salv-step.is-on{border-color:rgba(195,85,64,.7);background:rgba(195,85,64,.12);color:#f3e6d3}
+.salv-arrow{color:rgba(238,229,207,.3);font-size:14px}
+.salv-note{margin:26px auto 0;max-width:560px;font-family:var(--kai);font-size:13.5px;line-height:1.95;color:rgba(238,229,207,.55)}
+.salv-final{margin:44px auto 0;max-width:820px;font-family:var(--kai);font-size:clamp(17px,2vw,21px);line-height:2;color:rgba(243,236,220,.9)}
+.salv-final cite{display:block;margin-top:12px;font-style:normal;font-family:var(--serif);font-size:11.5px;letter-spacing:.2em;color:rgba(238,229,207,.4)}
+.quotewall{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,4vw,54px);margin-top:clamp(60px,9vh,88px);border-top:1px solid var(--dark-line)}
+.qw{border-bottom:1px solid var(--dark-line);padding:26px 2px 30px}
+.qw blockquote{font-family:var(--kai);font-size:16.5px;line-height:2;letter-spacing:.03em;color:rgba(243,236,220,.85)}
+.qw blockquote::before{content:"「";color:rgba(195,85,64,.6);margin-right:2px}
+.qw figcaption{margin-top:12px;font-size:11px;letter-spacing:.2em;color:rgba(238,229,207,.38)}
+.editorial{
+  margin-top:clamp(56px,8vh,78px);border:1px solid rgba(238,229,207,.22);
+  background:rgba(255,255,255,.028);padding:clamp(24px,3.6vw,34px) clamp(22px,4vw,40px);
+}
+.ed-label{font-family:var(--kai);font-size:12px;letter-spacing:.3em;color:#d0694f;margin-bottom:14px}
+.editorial p{font-family:var(--kai);font-size:15px;line-height:2.05;letter-spacing:.03em;color:rgba(243,236,220,.82)}
+@media(max-width:860px){
+  .cultures,.quotewall{grid-template-columns:1fr}
+  .qw{padding:22px 2px 24px}
+  .layer{grid-template-columns:44px 1fr;gap:14px}
+  .layer-tag{grid-column:2;justify-self:start;margin-top:-4px}
+  .way-ghost{display:none}
+}
+/* ---------- chapter five : coda ---------- */
+.coda{padding-bottom:0}
+.coda .lead{margin-top:22px}
+.closing{
+  margin:clamp(56px,9vh,84px) auto;text-align:center;
+  font-family:var(--kai);font-size:clamp(28px,4.4vw,46px);line-height:1.9;letter-spacing:.12em;color:var(--ink);
+}
+.closing::before,.closing::after{content:"";display:block;width:44px;height:1px;background:var(--red);opacity:.5;margin:0 auto}
+.closing::before{margin-bottom:28px}
+.closing::after{margin-top:28px}
+.editions{border-top:1px solid var(--line)}
+.editions dl{display:grid;gap:0}
+.editions .row{display:grid;grid-template-columns:88px 1fr;gap:20px;border-bottom:1px solid var(--line-soft);padding:18px 4px}
+.editions dt{font-family:var(--kai);font-size:12.5px;letter-spacing:.24em;color:var(--red);padding-top:2px}
+.editions dd{font-size:14px;line-height:1.9;color:var(--ink-soft)}
+.page-foot{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:24px;
+  margin-top:clamp(56px,9vh,84px);padding:clamp(24px,4vh,34px) 0 clamp(26px,4vh,40px);
+  border-top:1px solid var(--line);
+}
+.foot-brand{display:flex;align-items:center;gap:18px}
+.foot-brand .seal{transform:rotate(-2deg)}
+.foot-brand p{font-size:13px;letter-spacing:.16em;color:var(--ink-soft)}
+.foot-brand small{display:block;margin-top:6px;font-size:11px;letter-spacing:.08em;color:var(--mute);line-height:1.8}
+.foot-meta{text-align:right;font-size:11px;letter-spacing:.2em;color:var(--mute);line-height:2}
+@media(max-width:640px){
+  .page-foot{flex-direction:column;align-items:flex-start}
+  .foot-meta{text-align:left}
+  .editions .row{grid-template-columns:1fr;gap:4px}
+}
+@media print{
+  .topbar,.grain,.scroll-cue,.hero-rules,.hero-dao{display:none}
+  .hero{min-height:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .chart-wrap{box-shadow:none}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-cn">遥远的救世主</span>
+    <span class="brand-sep">/</span>
+    <span class="brand-sub">脉络</span>
+  </a>
+  <nav class="topnav" aria-label="章节导航">
+    <a href="#overture">缘起</a>
+    <a href="#cast">人物</a>
+    <a href="#story">情节</a>
+    <a href="#way">天道</a>
+    <a href="#coda">尾声</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-label="封面">
+    <div class="hero-rules" aria-hidden="true"></div>
+    <div class="hero-dao" aria-hidden="true">道</div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-head">
+          <p class="hero-kicker">阅读脉络 <span>READING MAP</span></p>
+          <div class="hero-meta">
+            <p>豆豆 · 长篇小说</p>
+            <p>作家出版社 · 2005</p>
+            <p>改编剧集《天道》 · 2008</p>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <div class="hero-quote">
+            <p class="hero-quote-text">神即道，<br>道法自然，<br>如来。</p>
+            <p class="hero-quote-attr">芮小丹 · 审讯王明阳时语</p>
+          </div>
+          <div class="hero-seal-wrap">
+            <div class="seal hero-seal" aria-hidden="true"><span>天</span><span>道</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <p class="title-side" aria-hidden="true">长篇小说 · 二〇〇五</p>
+        <h1 class="hero-title" aria-label="遥远的救世主">
+          <span style="--i:0">遥</span><span style="--i:1">远</span><span style="--i:2">的</span><span style="--i:3">救</span><span style="--i:4">世</span><span style="--i:5">主</span>
+        </h1>
+      </div>
+    </div>
+
+    <div class="hero-foot">
+      <nav class="hero-toc" aria-label="目录">
+        <a href="#overture"><i>壹</i>缘起</a>
+        <a href="#cast"><i>贰</i>人物</a>
+        <a href="#story"><i>叁</i>情节</a>
+        <a href="#way"><i>肆</i>天道</a>
+        <a href="#coda"><i>伍</i>尾声</a>
+      </nav>
+      <a class="scroll-cue" href="#overture">
+        <span>向下</span>
+        <span class="cue-line"></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= 卷一 · 缘起 ================= -->
+  <section class="section overture" id="overture">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷一 · 缘起<span class="ken">OVERTURE</span></p>
+        <h2>三条线，织成一部书。</h2>
+        <p class="sec-sub">一场爱情，一个扶贫神话，一场关于“文化属性”的论道。故事从柏林开始，在古城展开，最终收束于一场官司、几次死亡与一句“天道”。</p>
+      </header>
+
+      <p class="lead reveal" style="margin-top:36px;--d:.05s">
+        丁元英、芮小丹、王庙村、乐圣公司——所有人与事被编成三条线索：一条是情，一条是局，一条是道。它们彼此缠绕，谁也无法单独拆开来看。
+      </p>
+
+      <div class="threads">
+        <article class="thread reveal" style="--d:.05s">
+          <div class="thread-badge" aria-hidden="true">情</div>
+          <h3>天国之恋 <small>LOVE</small></h3>
+          <p>一套音响、一张《天国的女儿》，让古城刑警芮小丹遇见隐居于市的丁元英。她爱得坦荡，讨要的礼物却是一个“神话”——王庙村的脱贫。她最后死于自己的原则，他则沉默着替所有人背下指责。</p>
+          <p class="thread-nodes"><span>音响结缘</span><span>神话之约</span><span>诀别电话</span></p>
+        </article>
+
+        <article class="thread reveal" style="--d:.14s">
+          <div class="thread-badge" aria-hidden="true">局</div>
+          <h3>杀富济贫 <small>THE GAME</small></h3>
+          <p>格律诗以农户作坊的成本，挑战行业龙头乐圣的价格体系。低价不是倾销，是生产方式的降维；诉讼不是意外，是设计的一部分。退股、接盘、败诉、合作——每一步都写在同一张图纸上。</p>
+          <p class="thread-nodes"><span>格律诗成立</span><span>六百万诉讼</span><span>胜诉与合作</span></p>
+        </article>
+
+        <article class="thread reveal" style="--d:.23s">
+          <div class="thread-badge" aria-hidden="true">道</div>
+          <h3>得救之道 <small>THE WAY</small></h3>
+          <p>强势文化遵循规律，弱势文化等待救主。全书用一场商战把这句话拆开给人看：能救人的不是高人，不是官司，不是奇迹，而是按规律办事的觉悟。书名因此成立——救世主是遥远的。</p>
+          <p class="thread-nodes"><span>文化属性</span><span>五台山论道</span><span>得救在己</span></p>
+        </article>
+      </div>
+
+      <figure class="pullquote reveal">
+        <blockquote>其实世上原本就没什么神话，所谓的神话不过是常人的思维所不易理解的平常事。</blockquote>
+        <figcaption>—— 丁元英</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= 卷二 · 人物 ================= -->
+  <section class="section cast" id="cast">
+    <div class="wrap wide">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷二 · 人物<span class="ken">DRAMATIS PERSONAE</span></p>
+        <h2>每个人，都带着自己的文化属性。</h2>
+        <p class="sec-sub">丁元英布下的是一张网：情缘、股权、官司、问道，线线相扣。宽屏下，把光标悬停在关系图中任意人物或节点上，可见一句话注解。</p>
+      </header>
+
+      <div class="chart-wrap reveal">
+        <div class="legend" aria-label="图例">
+          <span><i class="ln ln-love"></i>红线 · 情缘</span>
+          <span><i class="ln"></i>墨线 · 情义与知遇</span>
+          <span><i class="ln ln-gold"></i>金线 · 资本与股份</span>
+          <span><i class="ln ln-red"></i>朱虚线 · 对局与诉讼</span>
+          <span><i class="ln ln-dot"></i>点线 · 问道</span>
+        </div>
+
+        <svg class="constellation" viewBox="0 0 1120 720" role="img" aria-label="《遥远的救世主》人物关系图">
+          <defs>
+            <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 Z" fill="rgba(238,229,207,.55)"></path>
+            </marker>
+          </defs>
+
+          <!-- edges -->
+          <path class="edge e-love" data-a="xiaodan" data-b="ding" d="M 560 154 C 606 208, 606 244, 560 292"></path>
+          <path class="edge e-ink" data-a="ding" data-b="han" d="M 519 321 C 455 260, 390 190, 337 112"></path>
+          <path class="edge e-ink" data-a="ding" data-b="xiao" d="M 519 330 C 440 318, 330 306, 273 303"></path>
+          <path class="edge e-thin" data-a="xiaodan" data-b="xiao" d="M 533 148 C 430 190, 310 240, 268 282"></path>
+          <path class="edge e-thin" data-a="xiaodan" data-b="ouyang" d="M 536 152 C 450 260, 390 420, 344 490"></path>
+          <path class="edge e-gray" data-a="ding" data-b="jenny" d="M 523 318 C 400 266, 220 232, 112 214"></path>
+          <path class="edge e-gray" data-a="ding" data-b="zheng" d="M 521 340 C 390 332, 220 300, 112 282"></path>
+          <path class="edge e-red" data-a="ding" data-b="lin" d="M 600 322 C 720 294, 830 292, 921 298"></path>
+          <path class="edge e-gold-dot" data-a="ding" data-b="zhixuan" d="M 601 314 C 730 240, 850 158, 929 113"></path>
+          <path class="edge e-ink" data-a="lin" data-b="lesheng" d="M 950 330 L 950 368"></path>
+          <path class="edge e-red-bold" data-a="gelvshi" data-b="lesheng" d="M 650 496 C 760 470, 840 432, 893 412"></path>
+          <path class="edge e-dash-ink" data-a="ding" data-b="gelvshi" d="M 596 364 C 640 402, 650 440, 638 470" marker-end="url(#arrow-ink)"></path>
+          <path class="edge e-dash-ink" data-a="xiao" data-b="gelvshi" d="M 272 318 C 380 392, 470 458, 528 486"></path>
+          <path class="edge e-gold" data-a="ouyang" data-b="gelvshi" d="M 358 512 C 430 508, 486 502, 528 498"></path>
+          <path class="edge e-gold-thin" data-a="ye" data-b="gelvshi" d="M 442 600 C 480 570, 512 540, 535 518"></path>
+          <path class="edge e-gold-thin" data-a="feng" data-b="gelvshi" d="M 560 632 C 566 590, 578 546, 584 524"></path>
+          <path class="edge e-gold-thin" data-a="liu" data-b="gelvshi" d="M 702 604 C 676 570, 652 540, 644 520"></path>
+          <path class="edge e-gold" data-a="feng" data-b="wangmiao" d="M 584 660 C 700 664, 810 628, 872 578"></path>
+
+          <!-- edge labels -->
+          <text class="edge-label red" x="612" y="220" text-anchor="middle">情</text>
+          <text class="edge-label red" x="762" y="280" text-anchor="middle">对局</text>
+          <text class="edge-label red" x="782" y="452" text-anchor="middle">诉讼</text>
+          <text class="edge-label gold" x="770" y="206" text-anchor="middle">问道</text>
+          <text class="edge-label" x="676" y="434" text-anchor="middle">布局</text>
+          <text class="edge-label" x="402" y="424" text-anchor="middle">接盘</text>
+          <text class="edge-label gold" x="806" y="672" text-anchor="middle">守根</text>
+
+          <!-- group labels -->
+          <text class="group-label" x="90" y="158" text-anchor="middle">柏林 · 私募基金</text>
+
+          <!-- nodes -->
+          <g class="node" data-id="xiaodan" tabindex="0" aria-label="芮小丹">
+            <title>芮小丹</title>
+            <circle class="shape" cx="560" cy="118" r="36"></circle>
+            <text class="nname" x="560" y="125" text-anchor="middle" style="font-size:20px">芮小丹</text>
+            <text class="nsub" x="560" y="170" text-anchor="middle">古城刑警</text>
+          </g>
+
+          <g class="node" data-id="ding" tabindex="0" aria-label="丁元英">
+            <title>丁元英</title>
+            <circle class="shape" cx="560" cy="334" r="42"></circle>
+            <text class="nname" x="560" y="342" text-anchor="middle" style="font-size:22px">丁元英</text>
+            <text class="nsub" x="560" y="398" text-anchor="middle">私募操盘手 · 局外人</text>
+          </g>
+
+          <g class="node" data-id="han" tabindex="0" aria-label="韩楚风">
+            <title>韩楚风</title>
+            <circle class="shape" cx="316" cy="92" r="30"></circle>
+            <text class="nname" x="316" y="98" text-anchor="middle" style="font-size:17px">韩楚风</text>
+            <text class="nsub" x="316" y="142" text-anchor="middle">正天集团总裁</text>
+          </g>
+
+          <g class="node hollow" data-id="zhixuan" tabindex="0" aria-label="智玄大师">
+            <title>智玄大师</title>
+            <circle class="shape" cx="950" cy="92" r="27"></circle>
+            <text class="nname" x="950" y="98" text-anchor="middle" style="font-size:14px">智玄</text>
+            <text class="nsub" x="950" y="142" text-anchor="middle">五台山 · 一禅寺</text>
+          </g>
+
+          <g class="node" data-id="jenny" tabindex="0" aria-label="詹妮">
+            <title>詹妮</title>
+            <circle class="shape" cx="90" cy="210" r="21"></circle>
+            <text class="nname" x="90" y="216" text-anchor="middle" style="font-size:14px">詹妮</text>
+          </g>
+
+          <g class="node" data-id="zheng" tabindex="0" aria-label="郑建时">
+            <title>郑建时</title>
+            <circle class="shape" cx="90" cy="276" r="21"></circle>
+            <text class="nname" x="90" y="282" text-anchor="middle" style="font-size:13px">郑建时</text>
+          </g>
+
+          <g class="node" data-id="xiao" tabindex="0" aria-label="肖亚文">
+            <title>肖亚文</title>
+            <circle class="shape" cx="246" cy="302" r="27"></circle>
+            <text class="nname" x="246" y="308" text-anchor="middle" style="font-size:15px">肖亚文</text>
+            <text class="nsub" x="246" y="350" text-anchor="middle">格律诗掌门</text>
+          </g>
+
+          <g class="node" data-id="ouyang" tabindex="0" aria-label="欧阳雪">
+            <title>欧阳雪</title>
+            <circle class="shape" cx="330" cy="512" r="28"></circle>
+            <text class="nname" x="330" y="518" text-anchor="middle" style="font-size:15px">欧阳雪</text>
+            <text class="nsub" x="330" y="562" text-anchor="middle">维纳斯酒店老板</text>
+          </g>
+
+          <g class="node" data-id="lin" tabindex="0" aria-label="林雨峰">
+            <title>林雨峰</title>
+            <circle class="shape" cx="950" cy="302" r="28"></circle>
+            <text class="nname" x="950" y="308" text-anchor="middle" style="font-size:15px">林雨峰</text>
+            <text class="nsub" x="950" y="350" text-anchor="middle">乐圣总裁</text>
+          </g>
+
+          <g class="node entity" data-id="gelvshi" tabindex="0" aria-label="格律诗公司">
+            <title>格律诗</title>
+            <rect class="shape" x="530" y="478" width="120" height="44" rx="2"></rect>
+            <text class="nname" x="590" y="506" text-anchor="middle" style="font-size:16px">格律诗</text>
+            <text class="nsub" x="590" y="542" text-anchor="middle">音响公司</text>
+          </g>
+
+          <g class="node entity" data-id="lesheng" tabindex="0" aria-label="乐圣公司">
+            <title>乐圣</title>
+            <rect class="shape" x="895" y="368" width="110" height="44" rx="2"></rect>
+            <text class="nname" x="950" y="396" text-anchor="middle" style="font-size:16px">乐圣</text>
+            <text class="nsub" x="950" y="432" text-anchor="middle">行业龙头</text>
+          </g>
+
+          <g class="node entity" data-id="wangmiao" tabindex="0" aria-label="王庙村">
+            <title>王庙村</title>
+            <rect class="shape" x="870" y="540" width="120" height="44" rx="2"></rect>
+            <text class="nname" x="930" y="567" text-anchor="middle" style="font-size:15px">王庙村</text>
+            <text class="nsub" x="930" y="604" text-anchor="middle">贫困村</text>
+          </g>
+
+          <g class="node" data-id="ye" tabindex="0" aria-label="叶晓明">
+            <title>叶晓明</title>
+            <circle class="shape" cx="420" cy="612" r="24"></circle>
+            <text class="nname" x="420" y="618" text-anchor="middle" style="font-size:14px">叶晓明</text>
+            <text class="nsub" x="420" y="652" text-anchor="middle">音响店老板</text>
+          </g>
+
+          <g class="node" data-id="feng" tabindex="0" aria-label="冯世杰">
+            <title>冯世杰</title>
+            <circle class="shape" cx="560" cy="656" r="24"></circle>
+            <text class="nname" x="560" y="662" text-anchor="middle" style="font-size:14px">冯世杰</text>
+            <text class="nsub" x="560" y="696" text-anchor="middle">王庙村 · 牵线人</text>
+          </g>
+
+          <g class="node" data-id="liu" tabindex="0" aria-label="刘冰">
+            <title>刘冰</title>
+            <circle class="shape" cx="720" cy="620" r="24"></circle>
+            <text class="nname" x="720" y="626" text-anchor="middle" style="font-size:14px">刘冰</text>
+            <text class="nsub" x="720" y="660" text-anchor="middle">音响发烧友</text>
+          </g>
+        </svg>
+
+        <figcaption class="chart-caption" id="nodeCaption">悬停 / 聚焦任一节点，查看一句话注解。</figcaption>
+      </div>
+
+      <p class="chart-mobile-note">关系图请在宽屏查看。人物的关系与结局，见下方小传。</p>
+
+      <div class="cast-grid">
+        <article class="person reveal" data-n="01" style="--d:.02s">
+          <div class="person-head"><h3>丁元英</h3><span class="tag">执棋者</span></div>
+          <p class="person-rel">为所有人设局，唯独自己不占一股。私募清算后隐居古城，靠方便面度日。</p>
+          <p class="person-end"><b>结局</b>神话落地，爱人远去，独自离开古城。</p>
+        </article>
+        <article class="person reveal" data-n="02" style="--d:.08s">
+          <div class="person-head"><h3>芮小丹</h3><span class="tag">天国的女儿</span></div>
+          <p class="person-rel">让丁元英破例的人，“神话”的委托人。审讯死囚王明阳时，她以“灵魂归宿”叩开对方心防。</p>
+          <p class="person-end"><b>结局</b>重伤毁容后举枪自尽（原著）；剧版改为因公殉职。</p>
+        </article>
+        <article class="person reveal" data-n="03" style="--d:.14s">
+          <div class="person-head"><h3>韩楚风</h3><span class="tag">义</span></div>
+          <p class="person-rel">正天集团总裁，丁元英的挚友。总裁之争中听其“不争”之策而胜出，五台山之行由他陪同。</p>
+          <p class="person-end"><b>结局</b>坐稳正天集团总裁。</p>
+        </article>
+        <article class="person reveal" data-n="04" style="--d:.02s">
+          <div class="person-head"><h3>肖亚文</h3><span class="tag">觉</span></div>
+          <p class="person-rel">从私募秘书到格律诗掌门。诉讼最凶时，她看懂了布局。</p>
+          <p class="person-end"><b>结局</b>在最低点逆势入股，成为最大赢家。</p>
+        </article>
+        <article class="person reveal" data-n="05" style="--d:.08s">
+          <div class="person-head"><h3>欧阳雪</h3><span class="tag">信</span></div>
+          <p class="person-rel">维纳斯酒店老板，芮小丹的闺蜜。格律诗的出资人。</p>
+          <p class="person-end"><b>结局</b>独自扛过诉讼风波，守住了公司。</p>
+        </article>
+        <article class="person reveal" data-n="06" style="--d:.14s">
+          <div class="person-head"><h3>叶晓明</h3><span class="tag">退</span></div>
+          <p class="person-rel">格律诗首任总经理。精明，但格局见顶，一心只想保住自己的那点投入。</p>
+          <p class="person-end"><b>结局</b>诉讼刚起便带头退股，退回音响店，错失暴富。</p>
+        </article>
+        <article class="person reveal" data-n="07" style="--d:.02s">
+          <div class="person-head"><h3>冯世杰</h3><span class="tag">根</span></div>
+          <p class="person-rel">王庙村的牵线人，押上全部家当入股。退股时，他用股份换来村里的设备、扛下村债。</p>
+          <p class="person-end"><b>结局</b>退股不退心；胜诉后成为公司与村庄之间的纽带。</p>
+        </article>
+        <article class="person reveal" data-n="08" style="--d:.08s">
+          <div class="person-head"><h3>刘冰</h3><span class="tag">贪</span></div>
+          <p class="person-rel">股东，退股后仍赖在公司。把“破格获取”当成捷径的人。</p>
+          <p class="person-end"><b>结局</b>拿“内幕文件”要挟，拆开只见白纸，跳楼身亡。</p>
+        </article>
+        <article class="person reveal" data-n="09" style="--d:.14s">
+          <div class="person-head"><h3>林雨峰</h3><span class="tag">执</span></div>
+          <p class="person-rel">乐圣掌门，信奉“只有矛，没有盾”。“杀富”的对象。</p>
+          <p class="person-end"><b>结局</b>败诉后持枪访丁，留下两颗子弹；鸡公山坠崖。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 卷三 · 情节 ================= -->
+  <section class="section story" id="story">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷三 · 情节<span class="ken">THE THREAD</span></p>
+        <h2>六幕，一局，一句天道。</h2>
+        <p class="sec-sub">以下脉络以原著为准，剧版差异随文标注。所有的线最终收拢成一句话：没有救世主。</p>
+      </header>
+
+      <div class="timeline">
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>壹</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第一幕 · 起</p>
+            <h3>归隐：柏林清算，古城落脚</h3>
+            <p class="act-body">私募基金在柏林清算，丁元英的分红被冻结，带着“极品混混”的名声回国，托肖亚文在古城租下一套老房子，靠方便面度日。法兰克福机场，肖亚文把“照应他”这件事托付给正在探亲的警官大学同窗芮小丹——两条命运线，就此交汇。</p>
+            <blockquote class="act-quote">他跟正常人的思维颠倒了……像魔。柏林有个居士说他是极品混混。<cite>—— 肖亚文</cite></blockquote>
+            <p class="chips"><span>柏林清算</span><span>法兰克福托付</span><span>隐居古城</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>贰</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第二幕 · 承</p>
+            <h3>知音：《天国的女儿》</h3>
+            <p class="act-body">一套四十万的音响、一张《天国的女儿》，让芮小丹听见了另一个世界，也走近了丁元英。她爱得坦荡——不要钻戒，不要承诺，只要一个“神话”，当作送给自己的礼物。王庙村，从此进入故事。</p>
+            <blockquote class="act-quote">神即道，道法自然，如来。<cite>—— 芮小丹 · 审讯王明阳时</cite></blockquote>
+            <p class="chips"><span>音响结缘</span><span>王明阳案</span><span>神话之约</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>叁</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第三幕 · 布局</p>
+            <h3>王庙村的成本</h3>
+            <p class="act-body">丁元英走进王庙村，看见的不是贫困户名单，而是可以嵌进产业链的家庭作坊：农户在自家院里给自己打工，成本里没有厂房、没有中间层、没有社保。格律诗音响成立——欧阳雪出资，叶晓明、冯世杰、刘冰入股；丁元英不要股份、不出面，只做局外的高人。</p>
+            <blockquote class="act-quote">其实世上原本就没什么神话，所谓的神话不过是常人的思维所不易理解的平常事。<cite>—— 丁元英</cite></blockquote>
+            <p class="chips"><span>王庙村</span><span>格律诗成立</span><span>农户作坊</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>肆</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第四幕 · 论道</p>
+            <h3>五台山：九个字</h3>
+            <p class="act-body">布局已定，丁元英却先上五台山“讨心安”，韩楚风同行。一禅寺的智玄大师收下他写的《悟》词，只改九个字，便把他的机锋按回了修行；一句“得救之道，岂能是杀富济贫”，也挑明了这场扶贫的底色——救主不是丁元英，得救也不在“杀富”。</p>
+            <div class="poem-duo">
+              <div class="poem">
+                <p class="poem-label">丁元英 · 原词《悟》</p>
+                <p class="poem-text">悟道休言天命，<br>修行勿取真经。<br>一悲一喜一枯荣，<br>哪个前生注定？<br>袈裟本无清净，<br>红尘不染性空。<br>幽幽古刹千年钟，<br>都是痴人说梦。</p>
+              </div>
+              <div class="poem">
+                <p class="poem-label">智玄大师 · 改九字</p>
+                <p class="poem-text">悟道<em>方知</em>天命，<br>修行<em>务</em>取真经。<br>一<em>生</em>一<em>灭</em>一枯荣，<br><em>皆有因缘</em>注定。<br>袈裟本无清净，<br>红尘不染性空。<br>幽幽古刹千年钟，<br>都是痴人说梦。</p>
+              </div>
+            </div>
+            <p class="poem-note">“休言”变“方知”，“勿取”变“务取”，“悲喜”变“生灭”——恰好九个字，句句反转。</p>
+            <blockquote class="act-quote">得救之道，岂能是杀富济贫？<cite>—— 智玄大师</cite></blockquote>
+            <p class="chips"><span>五台山</span><span>一禅寺</span><span>《悟》词九字</span></p>
+          </div>
+        </article>
+
+        <article class="act act-featured reveal">
+          <div class="act-marker" aria-hidden="true"><span>伍</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第五幕 · 转 · 高潮</p>
+            <h3>交锋：展销会、官司与诀别电话</h3>
+            <p class="act-body">北京展销会，格律诗平价销售，乐圣以不正当竞争为由起诉，索赔六百万元。叶晓明、冯世杰、刘冰求和失败，慌忙退股；欧阳雪独自扛下公司，肖亚文却看穿布局，在最低点入股接盘。证据交换之后，乐圣才发现对手是一家“扶贫公司”。就在神话将成之际，芮小丹在归途中遭遇通缉犯黄福海一伙：她打电话告别，丁元英始终沉默。爆炸毁掉了她的双腿和右脸，她击伤歹徒，在增援赶到前把最后一颗子弹留给了自己<span class="diff">剧版改为失血牺牲</span>。法庭上，格律诗胜诉，乐圣败诉。</p>
+            <blockquote class="act-quote">当生则生，当死则死，来去自如。<cite>—— 丁元英评芮小丹</cite></blockquote>
+            <p class="chips"><span>六百万索赔</span><span>三人退股</span><span>肖亚文接盘</span><span>小丹之死</span><span>格律诗胜诉</span></p>
+          </div>
+        </article>
+
+        <article class="act reveal">
+          <div class="act-marker" aria-hidden="true"><span>陆</span></div>
+          <div class="act-card">
+            <p class="act-kicker">第六幕 · 合</p>
+            <h3>收局：枪、白纸与离开</h3>
+            <p class="act-body">败诉之后，林雨峰带着枪走进古城嘉禾园，把枪口抵在丁元英额头上。丁元英答他：“杀富富不去，救贫贫不离。”林雨峰没有开枪，留下两颗子弹，驱车鸡公山，把死亡伪装成一次疲劳驾驶——“人，原来是可以被憋死的。”另一头，刘冰拿着丁元英给的“内幕文件”要挟欧阳雪，当众拆开，只有几张白纸；他喊着“丁元英，你撒谎”，走上高楼，纵身一跃。神话落地：格律诗与乐圣合作，王庙村的机器转了起来。丁元英处理完后事，独自离开古城。</p>
+            <blockquote class="act-quote">你记着，我埋到土里也比你多一口气。<cite>—— 林雨峰</cite></blockquote>
+            <p class="chips"><span>鸡公山坠崖</span><span>空白文件</span><span>离开古城</span></p>
+          </div>
+        </article>
+
+        <div class="timeline-end reveal">
+          <div class="seal small" aria-hidden="true"><span>終</span></div>
+          <p>六幕收束。而“得救”的问题，刚刚开始。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 卷四 · 天道 ================= -->
+  <section class="section way" id="way">
+    <div class="way-ghost" aria-hidden="true">天道</div>
+    <div class="wrap wide">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷四 · 天道<span class="ken">THE WAY</span></p>
+        <h2>杀富济贫，救不了贫。</h2>
+        <p class="sec-sub">小说最锋利的地方，不在商战，而在它给“命运”下了一个定义：文化属性。技术可以学，制度可以改，但一个人遇事时的第一反应，藏着他的文化属性。</p>
+      </header>
+
+      <div class="layers reveal">
+        <div class="layer">
+          <span class="layer-no">01</span>
+          <div>
+            <h4>技术</h4>
+            <p>设备、工艺、话术。最快习得的一层，也最容易被替代。</p>
+          </div>
+          <span class="layer-tag">可见 · 可学</span>
+        </div>
+        <div class="layer">
+          <span class="layer-no">02</span>
+          <div>
+            <h4>制度</h4>
+            <p>法律、契约、公司。可以修订的博弈边界。</p>
+          </div>
+          <span class="layer-tag">可改 · 可博弈</span>
+        </div>
+        <div class="layer is-core">
+          <span class="layer-no">03</span>
+          <div>
+            <h4>文化</h4>
+            <p>遇事找规律，还是找救主？最深的根，最难改。</p>
+          </div>
+          <span class="layer-tag">最深的根</span>
+        </div>
+      </div>
+
+      <figure class="bigquote reveal">
+        <blockquote>透视社会依次有三个层面：技术、制度和文化。小到一个人，大到一个国家、一个民族，任何一种命运归根到底都是那种文化属性的产物。强势文化造就强者，弱势文化造就弱者，这是规律，也可以理解为天道，不以人的意志为转移。</blockquote>
+        <figcaption>—— 丁元英</figcaption>
+      </figure>
+
+      <div class="cultures">
+        <article class="culture strong reveal">
+          <p class="culture-k">THE STRONG</p>
+          <h3>强势文化</h3>
+          <ul>
+            <li>遵循事物规律，按客观条件办事</li>
+            <li>向内求，自己承担选择的后果</li>
+            <li>不等待施舍，不幻想破格获取</li>
+          </ul>
+          <p class="culture-eg">例：丁元英的布局 · 肖亚文的入局 · 芮小丹的选择</p>
+        </article>
+        <article class="culture weak reveal" style="--d:.1s">
+          <p class="culture-k">THE WEAK</p>
+          <h3>弱势文化</h3>
+          <ul>
+            <li>依赖强者的道德期望</li>
+            <li>指望破格获取，等、靠、要</li>
+            <li>把命运的钥匙交给别人</li>
+          </ul>
+          <p class="culture-eg">例：刘冰的贪 · 叶晓明的怕 · 林雨峰的执</p>
+        </article>
+      </div>
+      <p class="nuance reveal">注意：弱势文化不是穷人的专利，强势文化也不等于冷酷无情。豆豆借刘冰与林雨峰同时说明——文化属性与贫富、地位无关。</p>
+
+      <figure class="rely reveal">
+        <span class="ghost" aria-hidden="true">靠</span>
+        <p class="rely-label">传统观念的死结</p>
+        <blockquote>传统观念的死结就在一个“<em>靠</em>”字上，在家靠父母，出门靠朋友，靠上帝、靠菩萨、靠皇恩……总之靠什么都行，就是别靠自己。</blockquote>
+        <figcaption>—— 丁元英 · 五台山论道</figcaption>
+      </figure>
+
+      <div class="salvation reveal">
+        <p class="salv-kicker">得 救 之 道</p>
+        <div class="salv-flow" aria-label="得救的三步">
+          <span class="salv-step">等救主</span>
+          <span class="salv-arrow">→</span>
+          <span class="salv-step">见规律</span>
+          <span class="salv-arrow">→</span>
+          <span class="salv-step is-on">自己站起来</span>
+        </div>
+        <p class="salv-note">丁元英能做的只有一件事：把选择和规则摆到台面上。剩下的，是每个人自己的功课。</p>
+        <blockquote class="salv-final">
+          杀富富不去，救贫贫不离。救主的文化唯救主可说，救主不是人，是道；得救不是破了戒的狼吞虎咽，是觉悟。
+          <cite>—— 丁元英 · 对林雨峰语</cite>
+        </blockquote>
+      </div>
+
+      <div class="quotewall">
+        <figure class="qw reveal">
+          <blockquote>神就是道，道就是规律，规律如来，容不得你思议，按规律办事的人就是神。</blockquote>
+          <figcaption>—— 丁元英</figcaption>
+        </figure>
+        <figure class="qw reveal" style="--d:.08s">
+          <blockquote>只要不是我觉到、悟到的，你给不了我，给了我也拿不住。</blockquote>
+          <figcaption>——《遥远的救世主》</figcaption>
+        </figure>
+        <figure class="qw reveal" style="--d:.02s">
+          <blockquote>你不知道你，所以你是你；如果你知道了你，你就不是你了。</blockquote>
+          <figcaption>—— 丁元英</figcaption>
+        </figure>
+        <figure class="qw reveal" style="--d:.1s">
+          <blockquote>强势文化就是遵循事物规律的文化，弱势文化就是依赖强者的道德期望破格获取的文化，也是期望救主的文化。</blockquote>
+          <figcaption>—— 丁元英</figcaption>
+        </figure>
+      </div>
+
+      <aside class="editorial reveal">
+        <p class="ed-label">按 语 · 读 法</p>
+        <p>把丁元英当成“神”来膜拜，恰恰落入了小说所批判的弱势文化：总盼着一位救主。豆豆写的不是成功学，而是一份文化心理的诊断书——丁元英能做的只是“示道”，替不了任何人走路。读这本书，最好把它当镜子，而不是当梯子。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= 卷五 · 尾声 ================= -->
+  <section class="section coda" id="coda">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kdot"></span>卷五 · 尾声<span class="ken">CODA</span></p>
+        <h2>遥远的，到底是什么？</h2>
+      </header>
+
+      <p class="lead reveal">书名叫《遥远的救世主》。远，不是距离，而是一种拒绝：拒绝以救主的面目降临。肖亚文在最低点入局，冯世杰用退股保住了村里的设备，王庙村的农户在自家院里给自己打工——真正被“救”的人，都是自己伸手的人。</p>
+
+      <p class="lead reveal" style="--d:.08s">而那场神话的代价，也被写得毫不含糊：林雨峰的骄傲、刘冰的贪念、叶晓明的恐惧，以及芮小丹的死。所谓天道，不过是规律从不为任何人的性格买单。</p>
+
+      <p class="closing reveal">远的是救主，<br>近的是规律。</p>
+
+      <div class="editions reveal">
+        <dl>
+          <div class="row">
+            <dt>原 著</dt>
+            <dd>豆豆《遥远的救世主》，作家出版社，2005 年 5 月。</dd>
+          </div>
+          <div class="row">
+            <dt>剧 集</dt>
+            <dd>《天道》，2008；导演张前；王志文饰丁元英，左小青饰芮小丹。</dd>
+          </div>
+          <div class="row">
+            <dt>延 伸</dt>
+            <dd>豆豆三部曲：《背叛》《遥远的救世主》《天幕红尘》。</dd>
+          </div>
+          <div class="row">
+            <dt>改 编</dt>
+            <dd>本页情节以原著为准。剧版最大的改动是芮小丹之死：原著为重伤后自尽，剧版改为因公殉职；其余人物结局大体保留。</dd>
+          </div>
+        </dl>
+      </div>
+
+      <footer class="page-foot">
+        <div class="foot-brand">
+          <div class="seal small" aria-hidden="true"><span>讀</span></div>
+          <div>
+            <p>孤独读者 · 阅读脉络</p>
+            <small>据作家出版社 2005 年版《遥远的救世主》整理<br>引文均出自原著 · 二〇二六</small>
+          </div>
+        </div>
+        <p class="foot-meta">豆豆 / 遥远的救世主<br>一场爱情 · 一个神话 · 一句天道</p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function(){
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduced){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  var topbar = document.getElementById('topbar');
+  function onScroll(){
+    if(!topbar) return;
+    topbar.classList.toggle('scrolled', window.scrollY > 24);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var svg = document.querySelector('.constellation');
+  if(svg){
+    var nodes = Array.prototype.slice.call(svg.querySelectorAll('.node'));
+    var edges = Array.prototype.slice.call(svg.querySelectorAll('.edge'));
+    var cap = document.getElementById('nodeCaption');
+    var defaultText = cap ? cap.textContent : '';
+    var info = {
+      ding:'丁元英 · 柏林私募操盘手，局外人。他布下王庙村与格律诗的整盘棋，却从不持有格律诗一股。',
+      xiaodan:'芮小丹 · 古城刑警，“神话”的委托人。她活得像“天国的女儿”，也死于自己的原则。',
+      han:'韩楚风 · 正天集团总裁，丁元英唯一能托付后背的朋友；五台山之行由他陪同。',
+      zhixuan:'智玄大师 · 五台山一禅寺。一句“得救之道，岂能是杀富济贫”，点破丁元英的心事。',
+      xiao:'肖亚文 · 从私募秘书到格律诗掌门。所有人恐慌退场时，她看懂了局，在最低点入局。',
+      ouyang:'欧阳雪 · 维纳斯酒店老板，芮小丹的闺蜜。格律诗出资人，诉讼期间独自扛下风险。',
+      lin:'林雨峰 · 乐圣掌门，信奉“只有矛，没有盾”。败诉后持枪访丁，最后把死亡伪装成一次意外。',
+      ye:'叶晓明 · 格律诗首任总经理。精明但格局见顶，诉讼一来便带头退股，退回原点。',
+      feng:'冯世杰 · 王庙村的牵线人。退股时用股份换来村里的设备、扛下村债；胜诉后成了公司与村庄的纽带。',
+      liu:'刘冰 · 股东，退股后赖在公司。用一只“内幕文件”袋要挟，拆开却是白纸，最终跳楼。',
+      jenny:'詹妮 · 柏林私募基金伙伴。丁元英“从狼嘴里夹肉”的旧日战场，就在那里。',
+      zheng:'郑建时 · 柏林私募基金伙伴。私募清算的旧事，是丁元英隐居古城的前史。',
+      gelvshi:'格律诗 · 王庙村“神话”的载体。农户作坊加龙头零件，低价的秘密藏在生产方式里。',
+      lesheng:'乐圣 · 行业龙头，被“杀富”的那一方。败诉后与格律诗合作，成为神话的一部分。',
+      wangmiao:'王庙村 · 贫困村。丁元英没有给钱，只给了市场——能救自己的，只有自己。'
+    };
+    var neighbors = {};
+    nodes.forEach(function(n){ neighbors[n.dataset.id] = new Set([n.dataset.id]); });
+    edges.forEach(function(e){
+      var a = e.dataset.a, b = e.dataset.b;
+      if(neighbors[a]) neighbors[a].add(b);
+      if(neighbors[b]) neighbors[b].add(a);
+    });
+
+    function focusNode(id){
+      var set = neighbors[id] || new Set([id]);
+      svg.classList.add('is-focus');
+      nodes.forEach(function(n){
+        var nid = n.dataset.id;
+        n.classList.toggle('is-active', nid === id);
+        n.classList.toggle('is-neighbor', nid !== id && set.has(nid));
+        n.classList.toggle('is-dim', !set.has(nid));
+      });
+      edges.forEach(function(e){
+        var on = e.dataset.a === id || e.dataset.b === id;
+        e.classList.toggle('is-active', on);
+        e.classList.toggle('is-dim', !on);
+      });
+      if(cap){
+        cap.textContent = info[id] || defaultText;
+        cap.classList.add('is-live');
+      }
+    }
+    function clearNode(){
+      svg.classList.remove('is-focus');
+      nodes.forEach(function(n){ n.classList.remove('is-active','is-neighbor','is-dim'); });
+      edges.forEach(function(e){ e.classList.remove('is-active','is-dim'); });
+      if(cap){
+        cap.textContent = defaultText;
+        cap.classList.remove('is-live');
+      }
+    }
+    nodes.forEach(function(n){
+      n.addEventListener('pointerenter', function(){ focusNode(n.dataset.id); });
+      n.addEventListener('pointerleave', clearNode);
+      n.addEventListener('focus', function(){ focusNode(n.dataset.id); });
+      n.addEventListener('blur', clearNode);
+    });
+  }
+})();
+</script>
+</body>
+</html>

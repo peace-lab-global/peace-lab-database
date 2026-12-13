@@ -59,6 +59,11 @@ def main():
         'wiki/04-人文艺术/sit-music-database/',
         'wiki/04-人文艺术/aporia-database/',
         'wiki/04-人文艺术/cinelume-database/',
+        'wiki/04-人文艺术/panna-arts-database/',
+        # fat-looser-database split import (2026-12)
+        'wiki/02-心智心理/减脂与体重管理/',
+        'wiki/03-生命科学/减脂与体重管理/',
+        'wiki/06-临床专题/减脂与体重管理/',
     )
     files = [f for f in files if not f.startswith(imported_prefixes)]
     if not files:
@@ -81,7 +86,10 @@ def main():
             continue
         for m in re.finditer(r'(?!!)\[([^\]]*)\]\(([^)]+)\)', text):
             link = m.group(2).split('#')[0].split(' ')[0].strip()
-            if not link or link.startswith(('http://', 'https://', 'mailto:', 'mailto:')):
+            if link.startswith('<') and link.endswith('>'):
+                link = link[1:-1]
+            # skip anything with a URI scheme (http:, mailto:, weread:, obsidian:, data: ...)
+            if not link or re.match(r'^[A-Za-z][A-Za-z0-9+.\-]*:', link):
                 continue
             # URLs may be percent-encoded (e.g. %E5%BF%83...); decode before resolving
             decoded = unquote(link)

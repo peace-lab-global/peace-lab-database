@@ -1,0 +1,78 @@
+// 《圈子圈套》三部曲 · 人物-公司-客户关系图
+// 布局：TB（关系密集图默认纵向，符合 graphviz skill 的 Canvas 规则）
+// 证据：王强《圈子圈套》三部曲（战局篇 2005 / 迷局篇 2006 / 终局篇 2007）及公开出版资料
+// 本机未安装 dot 二进制，如需渲染：dot -Tsvg 圈子圈套-人物关系.dot -o 圈子圈套-人物关系.svg
+
+digraph "quanzi_quantao" {
+  graph [rankdir=TB, ranksep=0.55, nodesep=0.45, fontname="STSong", fontsize=13, pad=0.3, bgcolor="transparent"];
+  node  [shape=box, style="rounded,filled", fillcolor="#FBF7EC", color="#8A8170", fontname="STSong", fontsize=11, margin="0.16,0.10"];
+  edge  [fontname="STSong", fontsize=9, color="#8A8170", arrowsize=0.7];
+
+  subgraph cluster_hq {
+    label="总部 / 亚太"; color="#8A8172"; style="rounded,dashed"; fontcolor="#8A8172";
+    laola [label="劳拉\n亚太区 · 支持洪钧", color="#4A7A5A"];
+    weien [label="韦恩\n总部高层 · 审查施压", style="rounded,dashed,filled"];
+  }
+
+  subgraph cluster_ice {
+    label="ICE · 美资软件巨头"; color="#3E5A6B"; fontcolor="#3E5A6B";
+    yuwei  [label="俞威\n中国区总经理（原科曼）", color="#3E5A6B", penwidth=1.4];
+    dengwen[label="邓汶\n研发中心负责人（海归）", color="#3E5A6B"];
+    linda  [label="琳达\n市场总监（后转投俞威）", color="#3E5A6B"];
+  }
+
+  subgraph cluster_virs {
+    label="维西尔 · 同场竞品"; color="#9A6A2F"; fontcolor="#9A6A2F";
+    hongjun[label="洪钧\n中国区总经理（原 ICE）", color="#9A6A2F", penwidth=1.4];
+    feibi  [label="菲比\n销售经理 · 恋人", color="#9A6A2F"];
+    luojie [label="罗杰\n高管 · 引路人", color="#9A6A2F"];
+    xiaoxue[label="小薛\n销售新人", color="#9A6A2F"];
+  }
+
+  subgraph cluster_corman {
+    label="科曼 · 俞威发迹地"; color="#6E4A57"; fontcolor="#6E4A57";
+    yuwei_old [label="俞威（前）\n销售总监 · 已跳槽 ICE", style="rounded,dashed,filled", color="#6E4A57"];
+  }
+
+  subgraph cluster_clients {
+    label="客户战场 · 项目即战役"; color="#55603F"; fontcolor="#55603F";
+    hezhi [label="合智集团\n战局篇开局 · 俞威偷单", color="#55603F"];
+    pufa  [label="普发 · 柳总\n战局篇翻盘 · 洪钧夺单", color="#55603F"];
+    first [label="中国第一资源集团\n终局篇决战 · 证据翻盘", color="#55603F"];
+  }
+
+  subgraph cluster_channel {
+    label="渠道 / 代理"; color="#8A3B2C"; fontcolor="#8A3B2C";
+    fanyuzhou [label="范宇宙\n同时代理三家 · 两头下注", color="#8A3B2C"];
+  }
+
+  // ── 对决线（红） ──
+  yuwei  -> hongjun [label="合智设局", color="#A33B2E", penwidth=1.6];
+  hongjun -> yuwei  [label="普发反击", color="#A33B2E", penwidth=1.6, style=dashed];
+  yuwei  -> dengwen[label="利用构陷", color="#A33B2E"];
+
+  // ── 情感线（玫瑰） ──
+  hongjun -> feibi [label="恋人", color="#B0626F", style=dashed];
+  hongjun -> linda [label="旧情 · 后反目", color="#B0626F", style=dashed, constraint=false];
+
+  // ── 同盟/提携线（铜） ──
+  dengwen -> hongjun [label="老同学 · 揭穿与和解", color="#9A6A2F", constraint=false];
+  hongjun -> luojie  [label="提携", color="#9A6A2F"];
+  yuwei_old -> yuwei [label="跳槽夺位", color="#9A6A2F", style=dashed];
+
+  // ── 支持与施压线（绿 / 灰） ──
+  laola -> hongjun [label="支持 · 背书", color="#4A7A5A"];
+  weien -> hongjun [label="审查 · 施压", color="#8A8172", style=dashed];
+
+  // ── 代理线（灰虚线） ──
+  fanyuzhou -> ice   [label="代理投标", style=dashed, constraint=false];
+  fanyuzhou -> virs  [label="代理投标", style=dashed, constraint=false];
+  fanyuzhou -> corman[label="代理投标", style=dashed, constraint=false];
+  fanyuzhou -> pufa  [label="普发扫黄局", color="#A33B2E", style=dashed, constraint=false];
+
+  // ── 战役线 ──
+  hongjun -> hezhi [label="竞标失单", style=dotted, color="#55603F", constraint=false];
+  hongjun -> pufa  [label="竞标夺单", style=dotted, color="#55603F", constraint=false];
+  hongjun -> first [label="终局获胜", style=dotted, color="#55603F", constraint=false];
+  yuwei   -> first [label="终局败北", style=dotted, color="#55603F", constraint=false];
+}
