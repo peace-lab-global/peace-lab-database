@@ -185,16 +185,13 @@ cross_refs: []
 
 ## 项目统计 (Statistics)
 
-> 📊 数据由 `maintaining/Tools/scripts/readme-stats.py` 自动生成（2026-08），请勿手动编辑。
+> 📊 数据由 `maintaining/Tools/scripts/readme-stats.py` 自动生成（2026-12），请勿手动编辑。
 
-- **专题领域**: 398+
-- **专业文档**: 4,922+
-- **核心行数**: 1,160,183+
-- **Agent Skills**: 24
-- **学习路径**: 10
+- **专题领域**: 675+
+- **专业文档**: 10,705+
+- **核心行数**: 1,777,304+
 - **更新频率**: 每日迭代 (Daily Iteration)
 
----
 
 ## 最近更新 (Recent Updates)
 

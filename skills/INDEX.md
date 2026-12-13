@@ -119,3 +119,16 @@ last_updated: "2026-06"
 | 脑科学解读 | [Prompt_Explain.md](02-心智心理/脑科学/AI操作提示词/Prompt_Explain.md) |
 | 自测题 | [Prompt_Quiz.md](02-心智心理/脑科学/AI操作提示词/Prompt_Quiz.md) |
 | system-prompt | [Prompt_SystemPrompt.md](02-心智心理/脑科学/AI操作提示词/Prompt_SystemPrompt.md) |
+
+---
+
+## 健康管理模块（fat-looser-database 导入，2026-12）
+
+**路径**: `skills/05-实践成长/健康管理/yeye/`
+
+| 技能 | 文件 |
+|:-----|:-----|
+| yeye（爷爷）健康叮嘱 | [SKILL.md](05-实践成长/健康管理/yeye/SKILL.md) |
+
+- 设计文档：[DESIGN.md](05-实践成长/健康管理/yeye/DESIGN.md)
+- 知识库归属：[wiki/03-生命科学/减脂与体重管理](../wiki/03-生命科学/减脂与体重管理/INDEX.md)（原 fat-looser-database，已关闭独立维护）
