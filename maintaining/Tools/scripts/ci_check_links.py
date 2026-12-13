@@ -57,6 +57,7 @@ def main():
     # their legacy broken links are baselined at import time
     imported_prefixes = (
         'wiki/04-人文艺术/sit-music-database/',
+        'wiki/04-人文艺术/cinelume-database/',
     )
     files = [f for f in files if not f.startswith(imported_prefixes)]
     if not files:

@@ -193,6 +193,11 @@ cross_refs:
 - [完整文档索引](sit-music-database/INDEX.md) — 基本乐理、视唱练耳、音乐表演、作曲理论、音乐学、音乐教育、音乐科技、音乐产业、指挥、音乐治疗、歌单分类、脑波科学、爵士/摇滚学院、音乐院校（1,400+ 篇）
 - [项目自述与学习路径](sit-music-database/README.md)
 
+### 9. 🎥 电影知识库与研究台 (cinelume-database，导入)
+- [并入说明与目录结构](cinelume-database/并入说明.md) — 来源、内容清单、CI 豁免与关闭说明（原独立仓库全量并入）
+- [项目索引](cinelume-database/INDEX.md) — 电影基础、九大制作工种、影评、影片信息卡、视频论文、剧集专题、电影理论等 21 门类 1,410 篇
+- [项目总导航](cinelume-database/README.md) · [目录地图](cinelume-database/目录地图.md) · [研究台 Console](cinelume-database/console/README.md)
+
 ---
 
 ## 🗺️ 知识图谱
