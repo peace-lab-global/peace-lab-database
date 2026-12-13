@@ -1,0 +1,81 @@
+{
+  "domains": [
+    {
+      "domain": "fundamentals",
+      "name": "大脑基础",
+      "nameEn": "Brain Basics",
+      "icon": "🧠",
+      "cardCount": 25
+    },
+    {
+      "domain": "attention",
+      "name": "注意力管理",
+      "nameEn": "Attention",
+      "icon": "🎯",
+      "cardCount": 5
+    },
+    {
+      "domain": "memory",
+      "name": "记忆技巧",
+      "nameEn": "Memory",
+      "icon": "💾",
+      "cardCount": 5
+    },
+    {
+      "domain": "decision",
+      "name": "决策优化",
+      "nameEn": "Decision",
+      "icon": "⚖️",
+      "cardCount": 5
+    },
+    {
+      "domain": "creativity",
+      "name": "创造力激发",
+      "nameEn": "Creativity",
+      "icon": "💡",
+      "cardCount": 4
+    },
+    {
+      "domain": "emotion",
+      "name": "情绪管理",
+      "nameEn": "Emotion",
+      "icon": "💚",
+      "cardCount": 4
+    },
+    {
+      "domain": "stress",
+      "name": "压力管理",
+      "nameEn": "Stress",
+      "icon": "🌊",
+      "cardCount": 4
+    },
+    {
+      "domain": "sleep",
+      "name": "睡眠与大脑",
+      "nameEn": "Sleep",
+      "icon": "🌙",
+      "cardCount": 4
+    },
+    {
+      "domain": "learning",
+      "name": "学习科学",
+      "nameEn": "Learning",
+      "icon": "📖",
+      "cardCount": 5
+    },
+    {
+      "domain": "collaboration",
+      "name": "团队脑科学",
+      "nameEn": "Team Brain",
+      "icon": "🤝",
+      "cardCount": 5
+    },
+    {
+      "domain": "pathology",
+      "name": "神经病理锚点",
+      "nameEn": "Clinical Anchors",
+      "icon": "🏥",
+      "cardCount": 3
+    }
+  ]
+}

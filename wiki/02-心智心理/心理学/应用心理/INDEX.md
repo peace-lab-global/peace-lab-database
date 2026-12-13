@@ -388,3 +388,14 @@ FDA/NMPA/CE 监管对照 → 跨境合规
 *归档时间: 2026-08-05（第四轮补强）*
 *下次补强: 2027-Q1（跟踪 25 部委落地 + 心理师法草案 + ICD-12 草案）*
 *返回 02-心智心理 上级: [INDEX](../../INDEX.md)*
+
+## 🧠 学习科学（brain-database 导入，2026-12）
+
+> 源仓库已全量并入并封存；卡片保留原文与引用。
+
+- [AI辅助学习：记忆巩固的重塑与风险](./Learn_AI_Augmented_Learning.md)
+- [刻意练习：10000小时的真相](./Learn_Deliberate_Practice.md)
+- [生成效应：自己产生的记得最牢](./Learn_Generation.md)
+- [交错练习：反直觉的高效学习法](./Learn_Interleaving.md)
+- [元认知：学会学习](./Learn_Metacognition.md)
+- [测试效应：考试是最好的学习](./Learn_Testing_Effect.md)

@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "description": "AI 操作类型定义，包含通用操作和脑科学专属操作",
+  "actions": [
+    {
+      "key": "expand",
+      "label": "展开子节点",
+      "labelEn": "Expand",
+      "description": "AI 为当前节点生成子主题",
+      "descriptionEn": "Generate sub-topics for this node",
+      "icon": "GitBranch",
+      "category": "general"
+    },
+    {
+      "key": "refine",
+      "label": "精炼内容",
+      "labelEn": "Refine",
+      "description": "优化当前节点的文字表述",
+      "descriptionEn": "Improve wording of this node",
+      "icon": "Sparkles",
+      "category": "general"
+    },
+    {
+      "key": "reorganize",
+      "label": "重新整理",
+      "labelEn": "Reorganize",
+      "description": "对子节点进行分类、合并、排序",
+      "descriptionEn": "Reclassify, merge, and sort children",
+      "icon": "RefreshCw",
+      "category": "general"
+    },
+    {
+      "key": "summarize",
+      "label": "总结归纳",
+      "labelEn": "Summarize",
+      "description": "将子树压缩为精炼摘要",
+      "descriptionEn": "Compress subtree into a summary",
+      "icon": "Minimize2",
+      "category": "general"
+    },
+    {
+      "key": "brainstorm",
+      "label": "自由发散",
+      "labelEn": "Brainstorm",
+      "description": "自由联想式创意扩展",
+      "descriptionEn": "Free-association creative expansion",
+      "icon": "Zap",
+      "category": "general"
+    },
+    {
+      "key": "explain",
+      "label": "脑科学解读",
+      "labelEn": "Brain Science",
+      "description": "从脑科学角度解读当前主题",
+      "descriptionEn": "Explain from brain science perspective",
+      "icon": "Brain",
+      "category": "brain-science"
+    },
+    {
+      "key": "apply",
+      "label": "实践建议",
+      "labelEn": "Apply Tips",
+      "description": "生成脑科学实践建议",
+      "descriptionEn": "Generate brain science practice tips",
+      "icon": "Lightbulb",
+      "category": "brain-science"
+    },
+    {
+      "key": "quiz",
+      "label": "自测题",
+      "labelEn": "Quiz",
+      "description": "生成脑科学自测题巩固知识",
+      "descriptionEn": "Generate brain science quiz questions",
+      "icon": "HelpCircle",
+      "category": "brain-science"
+    }
+  ]
+}

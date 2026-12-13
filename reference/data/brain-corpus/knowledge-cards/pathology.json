@@ -1,0 +1,52 @@
+{
+  "domain": "pathology",
+  "cardCount": 3,
+  "cards": [
+    {
+      "id": "path-adhd",
+      "domain": "pathology",
+      "title": "ADHD：神经发育而非性格缺陷",
+      "titleEn": "ADHD: A Neurodevelopmental Condition, Not a Character Flaw",
+      "difficulty": "intermediate",
+      "icon": "🎯",
+      "relatedCards": [
+        "fund-dopamine",
+        "fund-norepinephrine",
+        "fund-triple-network",
+        "att-selective",
+        "mem-working-memory"
+      ]
+    },
+    {
+      "id": "path-alzheimers-early",
+      "domain": "pathology",
+      "title": "阿尔茨海默病：病理早于症状 15-20 年",
+      "titleEn": "Alzheimer's Disease: Pathology Begins 15-20 Years Before Symptoms",
+      "difficulty": "advanced",
+      "icon": "🧠",
+      "relatedCards": [
+        "fund-neurogenesis",
+        "fund-neuroinflammation",
+        "fund-blood-brain-barrier",
+        "fund-nutrition-brain",
+        "fund-exercise-brain",
+        "fund-glia"
+      ]
+    },
+    {
+      "id": "path-ptsd",
+      "domain": "pathology",
+      "title": "PTSD：创伤的神经生物学足迹",
+      "titleEn": "PTSD: The Neurobiological Footprint of Trauma",
+      "difficulty": "advanced",
+      "icon": "💔",
+      "relatedCards": [
+        "fund-amygdala",
+        "fund-hpa-axis",
+        "fund-prefrontal",
+        "fund-circadian-clock",
+        "stress-chronic"
+      ]
+    }
+  ]
+}

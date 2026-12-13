@@ -28,3 +28,12 @@ disclaimer: true
 
 
 *自动生成于 2026-07-17 22:31*
+
+## 🧠 情绪科学（brain-database 导入，2026-12）
+
+> 源仓库已全量并入并封存；卡片保留原文与引用。
+
+- [认知重评：改变想法改变情绪](./Emo_Cognitive_Reappraisal.md)
+- [情绪智力：职场成功的隐藏变量](./Emo_EI.md)
+- [正念与情绪：8周改变大脑](./Emo_Mindfulness.md)
+- [情绪调节策略](./Emo_Regulation.md)

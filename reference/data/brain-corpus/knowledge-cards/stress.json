@@ -1,0 +1,58 @@
+{
+  "domain": "stress",
+  "cardCount": 4,
+  "cards": [
+    {
+      "id": "stress-chronic",
+      "domain": "stress",
+      "title": "慢性压力的危害",
+      "titleEn": "Chronic Stress Damage",
+      "difficulty": "beginner",
+      "icon": "⚠️",
+      "relatedCards": [
+        "stress-response",
+        "stress-recovery",
+        "fund-hippocampus"
+      ]
+    },
+    {
+      "id": "stress-inoculation",
+      "domain": "stress",
+      "title": "压力接种训练",
+      "titleEn": "Stress Inoculation Training",
+      "difficulty": "advanced",
+      "icon": "🛡️",
+      "relatedCards": [
+        "stress-response",
+        "stress-recovery",
+        "emo-cognitive-reappraisal"
+      ]
+    },
+    {
+      "id": "stress-recovery",
+      "domain": "stress",
+      "title": "恢复策略：激活副交感神经",
+      "titleEn": "Recovery: Activating Parasympathetic Nervous System",
+      "difficulty": "beginner",
+      "icon": "🌱",
+      "relatedCards": [
+        "stress-response",
+        "stress-chronic",
+        "att-restore"
+      ]
+    },
+    {
+      "id": "stress-response",
+      "domain": "stress",
+      "title": "压力反应机制：战斗或逃跑",
+      "titleEn": "Stress Response: Fight or Flight",
+      "difficulty": "beginner",
+      "icon": "⚡",
+      "relatedCards": [
+        "stress-chronic",
+        "stress-inoculation",
+        "fund-amygdala"
+      ]
+    }
+  ]
+}

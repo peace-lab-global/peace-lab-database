@@ -1,0 +1,47 @@
+{
+  "totalTemplates": 6,
+  "templates": [
+    {
+      "id": "brain-daily",
+      "name": "每日脑力规划",
+      "nameEn": "Daily Brain Plan",
+      "icon": "🧠",
+      "category": "brain"
+    },
+    {
+      "id": "creativity-boost",
+      "name": "创造力激发",
+      "nameEn": "Creativity Boost",
+      "icon": "💡",
+      "category": "brain"
+    },
+    {
+      "id": "decision-brain",
+      "name": "脑科学决策",
+      "nameEn": "Brain-Based Decision",
+      "icon": "⚡",
+      "category": "brain"
+    },
+    {
+      "id": "focus-session",
+      "name": "专注力训练",
+      "nameEn": "Focus Session",
+      "icon": "🎯",
+      "category": "brain"
+    },
+    {
+      "id": "learning-plan",
+      "name": "科学学习计划",
+      "nameEn": "Scientific Learning Plan",
+      "icon": "📖",
+      "category": "brain"
+    },
+    {
+      "id": "stress-audit",
+      "name": "压力审计",
+      "nameEn": "Stress Audit",
+      "icon": "🌊",
+      "category": "brain"
+    }
+  ]
+}

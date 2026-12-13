@@ -116,3 +116,9 @@ disclaimer: true
 ---
 
 *上级：[05-实践成长/](../INDEX.md) | 目录规范：[DIRECTORY_CONVENTIONS.md](../../../maintaining/规范/DIRECTORY_CONVENTIONS.md)*
+
+## 🧠 创造力（brain-database 导入，2026-12）
+
+> 源仓库已全量并入并封存；卡片保留原文与引用。
+
+- [创造力（4 张卡片）](./创造力/INDEX.md)

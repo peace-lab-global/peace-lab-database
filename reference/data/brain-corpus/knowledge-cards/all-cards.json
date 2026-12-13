@@ -1,0 +1,985 @@
+{
+  "totalCards": 72,
+  "cards": [
+    {
+      "id": "fund-acetylcholine",
+      "domain": "fundamentals",
+      "title": "乙酰胆碱：学习记忆的点火器",
+      "titleEn": "Acetylcholine: The Ignition Key for Learning and Memory",
+      "difficulty": "intermediate",
+      "icon": "🗝️",
+      "relatedCards": [
+        "fund-neurotransmitters-overview",
+        "mem-working-memory",
+        "att-flow",
+        "att-selective"
+      ]
+    },
+    {
+      "id": "fund-amygdala",
+      "domain": "fundamentals",
+      "title": "杏仁核：情绪警报器",
+      "titleEn": "Amygdala: Your Emotional Alarm System",
+      "difficulty": "beginner",
+      "icon": "🚨",
+      "relatedCards": [
+        "fund-prefrontal",
+        "stress-response",
+        "emo-regulation"
+      ]
+    },
+    {
+      "id": "fund-blood-brain-barrier",
+      "domain": "fundamentals",
+      "title": "血脑屏障：大脑的安检系统",
+      "titleEn": "Blood-Brain Barrier: The Brain's Security System",
+      "difficulty": "intermediate",
+      "icon": "🛡️",
+      "relatedCards": [
+        "fund-glia",
+        "fund-neuroinflammation",
+        "fund-gut-brain-axis",
+        "fund-nutrition-brain"
+      ]
+    },
+    {
+      "id": "fund-circadian-clock",
+      "domain": "fundamentals",
+      "title": "昼夜节律：24小时的大脑时钟",
+      "titleEn": "Circadian Rhythms: The Brain's 24-Hour Clock",
+      "difficulty": "intermediate",
+      "icon": "🕐",
+      "relatedCards": [
+        "fund-hpa-axis",
+        "sleep-cycles",
+        "fund-dopamine",
+        "fund-neuroinflammation",
+        "fund-neurogenesis"
+      ]
+    },
+    {
+      "id": "fund-dmn",
+      "domain": "fundamentals",
+      "title": "默认模式网络：走神的科学",
+      "titleEn": "Default Mode Network: The Science of Mind-Wandering",
+      "difficulty": "intermediate",
+      "icon": "💭",
+      "relatedCards": [
+        "att-flow",
+        "cre-incubation",
+        "cre-divergent"
+      ]
+    },
+    {
+      "id": "fund-dopamine",
+      "domain": "fundamentals",
+      "title": "多巴胺系统：动机与奖赏",
+      "titleEn": "Dopamine System: Motivation & Reward",
+      "difficulty": "intermediate",
+      "icon": "⚡",
+      "relatedCards": [
+        "att-flow",
+        "cre-divergent",
+        "learn-deliberate-practice"
+      ]
+    },
+    {
+      "id": "fund-exercise-brain",
+      "domain": "fundamentals",
+      "title": "运动与脑：最被低估的神经保护药",
+      "titleEn": "Exercise and the Brain: The Most Underrated Neuroprotective Drug",
+      "difficulty": "beginner",
+      "icon": "🏃",
+      "relatedCards": [
+        "fund-neurogenesis",
+        "fund-neuroinflammation",
+        "fund-neuroplasticity",
+        "sleep-deprivation",
+        "fund-hpa-axis"
+      ]
+    },
+    {
+      "id": "fund-gaba",
+      "domain": "fundamentals",
+      "title": "GABA：抑制主力与镇静科学",
+      "titleEn": "GABA: The Brain's Main Inhibitory Neurotransmitter",
+      "difficulty": "intermediate",
+      "icon": "🛑",
+      "relatedCards": [
+        "fund-glutamate",
+        "fund-neurotransmitters-overview",
+        "emo-mindfulness",
+        "att-selective"
+      ]
+    },
+    {
+      "id": "fund-glia",
+      "domain": "fundamentals",
+      "title": "神经胶质：被低估的另一半大脑",
+      "titleEn": "Glia: The Underestimated Other Half of the Brain",
+      "difficulty": "intermediate",
+      "icon": "🌐",
+      "relatedCards": [
+        "fund-neurotransmitters-overview",
+        "fund-neurogenesis",
+        "fund-neuroinflammation",
+        "fund-blood-brain-barrier"
+      ]
+    },
+    {
+      "id": "fund-glutamate",
+      "domain": "fundamentals",
+      "title": "谷氨酸：兴奋主力与记忆分子",
+      "titleEn": "Glutamate: The Brain's Main Excitatory Neurotransmitter",
+      "difficulty": "intermediate",
+      "icon": "⚡",
+      "relatedCards": [
+        "fund-gaba",
+        "fund-neurotransmitters-overview",
+        "fund-neuroplasticity",
+        "mem-working-memory"
+      ]
+    },
+    {
+      "id": "fund-gut-brain-axis",
+      "domain": "fundamentals",
+      "title": "肠脑轴：你的第二个大脑",
+      "titleEn": "Gut-Brain Axis: Your Second Brain and Cognitive Performance",
+      "difficulty": "intermediate",
+      "icon": "🦠",
+      "relatedCards": [
+        "stress-response",
+        "emo-regulation",
+        "stress-chronic",
+        "fund-neuroplasticity"
+      ]
+    },
+    {
+      "id": "fund-hippocampus",
+      "domain": "fundamentals",
+      "title": "海马体：记忆的门户",
+      "titleEn": "Hippocampus: Gateway to Memory",
+      "difficulty": "beginner",
+      "icon": "🏛️",
+      "relatedCards": [
+        "mem-working-memory",
+        "mem-spaced-repetition",
+        "sleep-consolidation"
+      ]
+    },
+    {
+      "id": "fund-hpa-axis",
+      "domain": "fundamentals",
+      "title": "HPA 轴：应激反应的总指挥部",
+      "titleEn": "HPA Axis: The Command Center of Stress Response",
+      "difficulty": "intermediate",
+      "icon": "🌀",
+      "relatedCards": [
+        "fund-amygdala",
+        "fund-norepinephrine",
+        "stress-chronic",
+        "fund-neuroinflammation",
+        "sleep-circadian"
+      ]
+    },
+    {
+      "id": "fund-neuro-myths",
+      "domain": "fundamentals",
+      "title": "神经神话破除：10 个最常见的脑科学错误",
+      "titleEn": "Neuro-Myths Busted: 10 Common Brain Science Errors",
+      "difficulty": "beginner",
+      "icon": "🚫",
+      "relatedCards": [
+        "fund-neuroimaging",
+        "fund-neuroplasticity",
+        "att-attention-bottleneck",
+        "fund-predictive-processing"
+      ]
+    },
+    {
+      "id": "fund-neurogenesis",
+      "domain": "fundamentals",
+      "title": "成人神经发生：终身可塑性的细胞基础",
+      "titleEn": "Adult Neurogenesis: The Cellular Basis of Lifelong Plasticity",
+      "difficulty": "intermediate",
+      "icon": "🌱",
+      "relatedCards": [
+        "fund-hippocampus",
+        "fund-hpa-axis",
+        "fund-exercise-brain",
+        "fund-neuroplasticity",
+        "fund-neuroinflammation"
+      ]
+    },
+    {
+      "id": "fund-neuroimaging",
+      "domain": "fundamentals",
+      "title": "神经成像：如何\"看\"一个活的大脑",
+      "titleEn": "Neuroimaging: How We See a Living Brain",
+      "difficulty": "intermediate",
+      "icon": "🔬",
+      "relatedCards": [
+        "fund-triple-network",
+        "fund-predictive-processing",
+        "fund-neuroplasticity",
+        "fund-dmn"
+      ]
+    },
+    {
+      "id": "fund-neuroinflammation",
+      "domain": "fundamentals",
+      "title": "神经炎症：从急性保护到慢性损伤",
+      "titleEn": "Neuroinflammation: From Acute Protection to Chronic Damage",
+      "difficulty": "intermediate",
+      "icon": "🔥",
+      "relatedCards": [
+        "fund-glia",
+        "fund-hpa-axis",
+        "fund-neurogenesis",
+        "fund-gut-brain-axis",
+        "fund-blood-brain-barrier"
+      ]
+    },
+    {
+      "id": "fund-neuroplasticity",
+      "domain": "fundamentals",
+      "title": "神经可塑性：大脑的重塑能力",
+      "titleEn": "Neuroplasticity: Brain's Remodeling Power",
+      "difficulty": "beginner",
+      "icon": "🔄",
+      "relatedCards": [
+        "fund-hippocampus",
+        "learn-deliberate-practice",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "fund-neurotransmitters-overview",
+      "domain": "fundamentals",
+      "title": "神经递质全景：从分子到系统的化学语言",
+      "titleEn": "Neurotransmitters: The Brain's Chemical Language from Molecules to Systems",
+      "difficulty": "intermediate",
+      "icon": "🧪",
+      "relatedCards": [
+        "fund-dopamine",
+        "fund-gaba",
+        "fund-glutamate",
+        "fund-serotonin",
+        "fund-acetylcholine",
+        "fund-norepinephrine"
+      ]
+    },
+    {
+      "id": "fund-norepinephrine",
+      "domain": "fundamentals",
+      "title": "去甲肾上腺素：警觉与应激的调音师",
+      "titleEn": "Norepinephrine: The Tuner of Alertness and Stress",
+      "difficulty": "intermediate",
+      "icon": "🔔",
+      "relatedCards": [
+        "fund-dopamine",
+        "fund-acetylcholine",
+        "fund-neurotransmitters-overview",
+        "att-flow",
+        "fund-predictive-processing"
+      ]
+    },
+    {
+      "id": "fund-nutrition-brain",
+      "domain": "fundamentals",
+      "title": "营养与脑：吃什么塑造什么样的头脑",
+      "titleEn": "Nutrition and the Brain: Eat Your Way to Better Cognition",
+      "difficulty": "beginner",
+      "icon": "🥗",
+      "relatedCards": [
+        "fund-gut-brain-axis",
+        "fund-exercise-brain",
+        "fund-neuroinflammation",
+        "fund-blood-brain-barrier",
+        "fund-neurogenesis"
+      ]
+    },
+    {
+      "id": "fund-predictive-processing",
+      "domain": "fundamentals",
+      "title": "预测处理：大脑是一台预测机器",
+      "titleEn": "Predictive Processing: The Brain as a Prediction Machine",
+      "difficulty": "advanced",
+      "icon": "🔮",
+      "relatedCards": [
+        "fund-dmn",
+        "dec-dual-system",
+        "emo-cognitive-reappraisal",
+        "att-flow"
+      ]
+    },
+    {
+      "id": "fund-prefrontal",
+      "domain": "fundamentals",
+      "title": "前额叶皮层：你的CEO",
+      "titleEn": "Prefrontal Cortex: Your Inner CEO",
+      "difficulty": "beginner",
+      "icon": "🎓",
+      "relatedCards": [
+        "fund-amygdala",
+        "stress-response",
+        "emo-cognitive-reappraisal"
+      ]
+    },
+    {
+      "id": "fund-serotonin",
+      "domain": "fundamentals",
+      "title": "血清素：情绪调节的化学调音师",
+      "titleEn": "Serotonin: The Chemical Tuner of Mood",
+      "difficulty": "intermediate",
+      "icon": "🌤️",
+      "relatedCards": [
+        "fund-dopamine",
+        "fund-neurotransmitters-overview",
+        "emo-cognitive-reappraisal",
+        "emo-regulation"
+      ]
+    },
+    {
+      "id": "fund-triple-network",
+      "domain": "fundamentals",
+      "title": "三网络模型：大脑的操作系统",
+      "titleEn": "Triple Network Model: The Brain's Operating System",
+      "difficulty": "advanced",
+      "icon": "🕸️",
+      "relatedCards": [
+        "fund-dmn",
+        "att-attention-bottleneck",
+        "dec-dual-system",
+        "fund-norepinephrine",
+        "emo-mindfulness"
+      ]
+    },
+    {
+      "id": "att-attention-bottleneck",
+      "domain": "attention",
+      "title": "注意力瓶颈：大脑的带宽限制",
+      "titleEn": "Attention Bottleneck: Brain's Bandwidth Limit",
+      "difficulty": "beginner",
+      "icon": "🔴",
+      "relatedCards": [
+        "att-multitasking",
+        "mem-working-memory",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "att-flow",
+      "domain": "attention",
+      "title": "心流状态：最优体验的科学",
+      "titleEn": "Flow State: Science of Optimal Experience",
+      "difficulty": "intermediate",
+      "icon": "🌊",
+      "relatedCards": [
+        "att-attention-bottleneck",
+        "fund-dmn",
+        "fund-dopamine"
+      ]
+    },
+    {
+      "id": "att-multitasking",
+      "domain": "attention",
+      "title": "多任务的代价：切换成本",
+      "titleEn": "Cost of Multitasking: Switching Penalty",
+      "difficulty": "beginner",
+      "icon": "🔀",
+      "relatedCards": [
+        "att-attention-bottleneck",
+        "att-flow",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "att-restore",
+      "domain": "attention",
+      "title": "注意力恢复理论：科学休息",
+      "titleEn": "Attention Restoration Theory: Science of Rest",
+      "difficulty": "intermediate",
+      "icon": "🌿",
+      "relatedCards": [
+        "att-attention-bottleneck",
+        "att-multitasking",
+        "stress-recovery"
+      ]
+    },
+    {
+      "id": "att-selective",
+      "domain": "attention",
+      "title": "选择性注意：信息过滤器",
+      "titleEn": "Selective Attention: Information Filter",
+      "difficulty": "intermediate",
+      "icon": "🎯",
+      "relatedCards": [
+        "att-attention-bottleneck",
+        "att-multitasking",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "mem-context",
+      "domain": "memory",
+      "title": "情境依赖记忆",
+      "titleEn": "Context-Dependent Memory",
+      "difficulty": "intermediate",
+      "icon": "🏠",
+      "relatedCards": [
+        "mem-spaced-repetition",
+        "mem-elaboration",
+        "learn-testing-effect"
+      ]
+    },
+    {
+      "id": "mem-elaboration",
+      "domain": "memory",
+      "title": "精细加工：深度编码的秘密",
+      "titleEn": "Elaboration: Deep Encoding Secrets",
+      "difficulty": "intermediate",
+      "icon": "🔗",
+      "relatedCards": [
+        "mem-spaced-repetition",
+        "mem-working-memory",
+        "learn-generation"
+      ]
+    },
+    {
+      "id": "mem-palace",
+      "domain": "memory",
+      "title": "记忆宫殿：古老而强大的记忆术",
+      "titleEn": "Memory Palace: Ancient & Powerful Mnemonics",
+      "difficulty": "advanced",
+      "icon": "🏰",
+      "relatedCards": [
+        "mem-elaboration",
+        "mem-working-memory",
+        "fund-hippocampus"
+      ]
+    },
+    {
+      "id": "mem-spaced-repetition",
+      "domain": "memory",
+      "title": "间隔重复：对抗遗忘曲线",
+      "titleEn": "Spaced Repetition: Beating the Forgetting Curve",
+      "difficulty": "beginner",
+      "icon": "📅",
+      "relatedCards": [
+        "mem-elaboration",
+        "learn-testing-effect",
+        "sleep-consolidation"
+      ]
+    },
+    {
+      "id": "mem-working-memory",
+      "domain": "memory",
+      "title": "工作记忆：大脑的便签纸",
+      "titleEn": "Working Memory: Brain's Scratchpad",
+      "difficulty": "beginner",
+      "icon": "📝",
+      "relatedCards": [
+        "mem-elaboration",
+        "att-attention-bottleneck",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "dec-anchoring",
+      "domain": "decision",
+      "title": "锚定效应：第一印象的力量",
+      "titleEn": "Anchoring Effect: Power of First Impressions",
+      "difficulty": "intermediate",
+      "icon": "⚓",
+      "relatedCards": [
+        "dec-biases",
+        "dec-dual-system",
+        "dec-prospect"
+      ]
+    },
+    {
+      "id": "dec-biases",
+      "domain": "decision",
+      "title": "认知偏差：决策的隐形陷阱",
+      "titleEn": "Cognitive Biases: Decision Traps",
+      "difficulty": "beginner",
+      "icon": "🪤",
+      "relatedCards": [
+        "dec-dual-system",
+        "dec-anchoring",
+        "dec-fatigue"
+      ]
+    },
+    {
+      "id": "dec-dual-system",
+      "domain": "decision",
+      "title": "双系统理论：快思考与慢思考",
+      "titleEn": "Dual Process Theory: Fast & Slow Thinking",
+      "difficulty": "beginner",
+      "icon": "🧩",
+      "relatedCards": [
+        "dec-biases",
+        "dec-fatigue",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "dec-fatigue",
+      "domain": "decision",
+      "title": "决策疲劳：选择的隐形成本",
+      "titleEn": "Decision Fatigue: Hidden Cost of Choices",
+      "difficulty": "beginner",
+      "icon": "🔋",
+      "relatedCards": [
+        "dec-dual-system",
+        "fund-prefrontal",
+        "fund-dopamine"
+      ]
+    },
+    {
+      "id": "dec-interoception",
+      "domain": "decision",
+      "title": "内感受：身体信号如何塑造决策",
+      "titleEn": "Interoception: How Body Signals Shape Decision-Making",
+      "difficulty": "advanced",
+      "icon": "💓",
+      "relatedCards": [
+        "dec-dual-system",
+        "emo-cognitive-reappraisal",
+        "stress-response",
+        "dec-biases"
+      ]
+    },
+    {
+      "id": "dec-prospect",
+      "domain": "decision",
+      "title": "前景理论：损失的痛是收益的两倍",
+      "titleEn": "Prospect Theory: Loss Hurts 2x More",
+      "difficulty": "intermediate",
+      "icon": "📉",
+      "relatedCards": [
+        "dec-biases",
+        "dec-dual-system",
+        "dec-anchoring"
+      ]
+    },
+    {
+      "id": "cre-cross-domain",
+      "domain": "creativity",
+      "title": "跨领域迁移：创新的源泉",
+      "titleEn": "Cross-Domain Transfer: Innovation Source",
+      "difficulty": "intermediate",
+      "icon": "🌉",
+      "relatedCards": [
+        "cre-remote-assoc",
+        "cre-divergent",
+        "collab-collective"
+      ]
+    },
+    {
+      "id": "cre-divergent",
+      "domain": "creativity",
+      "title": "发散思维：创意的起点",
+      "titleEn": "Divergent Thinking: Where Creativity Begins",
+      "difficulty": "beginner",
+      "icon": "🌟",
+      "relatedCards": [
+        "cre-remote-assoc",
+        "cre-incubation",
+        "fund-dmn"
+      ]
+    },
+    {
+      "id": "cre-incubation",
+      "domain": "creativity",
+      "title": "孵化效应：放下的智慧",
+      "titleEn": "Incubation Effect: Wisdom of Stepping Away",
+      "difficulty": "intermediate",
+      "icon": "🥚",
+      "relatedCards": [
+        "cre-divergent",
+        "fund-dmn",
+        "sleep-consolidation"
+      ]
+    },
+    {
+      "id": "cre-remote-assoc",
+      "domain": "creativity",
+      "title": "远距离联想：创意的本质",
+      "titleEn": "Remote Association: Essence of Creativity",
+      "difficulty": "intermediate",
+      "icon": "🔮",
+      "relatedCards": [
+        "cre-divergent",
+        "cre-cross-domain",
+        "fund-dopamine"
+      ]
+    },
+    {
+      "id": "emo-cognitive-reappraisal",
+      "domain": "emotion",
+      "title": "认知重评：改变想法改变情绪",
+      "titleEn": "Cognitive Reappraisal: Change Thoughts, Change Emotions",
+      "difficulty": "intermediate",
+      "icon": "🔄",
+      "relatedCards": [
+        "emo-regulation",
+        "fund-prefrontal",
+        "fund-amygdala"
+      ]
+    },
+    {
+      "id": "emo-ei",
+      "domain": "emotion",
+      "title": "情绪智力：职场成功的隐藏变量",
+      "titleEn": "Emotional Intelligence: Hidden Success Factor",
+      "difficulty": "beginner",
+      "icon": "💎",
+      "relatedCards": [
+        "emo-regulation",
+        "emo-mindfulness",
+        "collab-mirror-neurons"
+      ]
+    },
+    {
+      "id": "emo-mindfulness",
+      "domain": "emotion",
+      "title": "正念与情绪：8周改变大脑",
+      "titleEn": "Mindfulness & Emotion: 8 Weeks to Brain Change",
+      "difficulty": "beginner",
+      "icon": "🧘",
+      "relatedCards": [
+        "emo-ei",
+        "emo-regulation",
+        "stress-recovery"
+      ]
+    },
+    {
+      "id": "emo-regulation",
+      "domain": "emotion",
+      "title": "情绪调节策略",
+      "titleEn": "Emotion Regulation Strategies",
+      "difficulty": "beginner",
+      "icon": "🎛️",
+      "relatedCards": [
+        "emo-cognitive-reappraisal",
+        "emo-ei",
+        "fund-amygdala"
+      ]
+    },
+    {
+      "id": "stress-chronic",
+      "domain": "stress",
+      "title": "慢性压力的危害",
+      "titleEn": "Chronic Stress Damage",
+      "difficulty": "beginner",
+      "icon": "⚠️",
+      "relatedCards": [
+        "stress-response",
+        "stress-recovery",
+        "fund-hippocampus"
+      ]
+    },
+    {
+      "id": "stress-inoculation",
+      "domain": "stress",
+      "title": "压力接种训练",
+      "titleEn": "Stress Inoculation Training",
+      "difficulty": "advanced",
+      "icon": "🛡️",
+      "relatedCards": [
+        "stress-response",
+        "stress-recovery",
+        "emo-cognitive-reappraisal"
+      ]
+    },
+    {
+      "id": "stress-recovery",
+      "domain": "stress",
+      "title": "恢复策略：激活副交感神经",
+      "titleEn": "Recovery: Activating Parasympathetic Nervous System",
+      "difficulty": "beginner",
+      "icon": "🌱",
+      "relatedCards": [
+        "stress-response",
+        "stress-chronic",
+        "att-restore"
+      ]
+    },
+    {
+      "id": "stress-response",
+      "domain": "stress",
+      "title": "压力反应机制：战斗或逃跑",
+      "titleEn": "Stress Response: Fight or Flight",
+      "difficulty": "beginner",
+      "icon": "⚡",
+      "relatedCards": [
+        "stress-chronic",
+        "stress-inoculation",
+        "fund-amygdala"
+      ]
+    },
+    {
+      "id": "sleep-consolidation",
+      "domain": "sleep",
+      "title": "睡眠与记忆巩固",
+      "titleEn": "Sleep & Memory Consolidation",
+      "difficulty": "intermediate",
+      "icon": "💤",
+      "relatedCards": [
+        "sleep-cycles",
+        "mem-spaced-repetition",
+        "fund-hippocampus"
+      ]
+    },
+    {
+      "id": "sleep-cycles",
+      "domain": "sleep",
+      "title": "睡眠周期：90分钟的奥秘",
+      "titleEn": "Sleep Cycles: The 90-Minute Mystery",
+      "difficulty": "beginner",
+      "icon": "🔄",
+      "relatedCards": [
+        "sleep-consolidation",
+        "sleep-deprivation",
+        "sleep-hygiene"
+      ]
+    },
+    {
+      "id": "sleep-deprivation",
+      "domain": "sleep",
+      "title": "睡眠剥夺的认知代价",
+      "titleEn": "Cognitive Cost of Sleep Deprivation",
+      "difficulty": "beginner",
+      "icon": "🚫",
+      "relatedCards": [
+        "sleep-cycles",
+        "sleep-hygiene",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "sleep-hygiene",
+      "domain": "sleep",
+      "title": "睡眠卫生：科学入睡指南",
+      "titleEn": "Sleep Hygiene: Scientific Sleep Guide",
+      "difficulty": "beginner",
+      "icon": "🛏️",
+      "relatedCards": [
+        "sleep-cycles",
+        "sleep-deprivation",
+        "stress-recovery"
+      ]
+    },
+    {
+      "id": "learn-ai-augmented-learning",
+      "domain": "learning",
+      "title": "AI辅助学习：记忆巩固的重塑与风险",
+      "titleEn": "AI-Augmented Learning: Memory Consolidation Reshaped",
+      "difficulty": "intermediate",
+      "icon": "🤖",
+      "relatedCards": [
+        "learn-testing-effect",
+        "learn-deliberate-practice",
+        "mem-elaboration",
+        "fund-neuroplasticity"
+      ]
+    },
+    {
+      "id": "learn-deliberate-practice",
+      "domain": "learning",
+      "title": "刻意练习：10000小时的真相",
+      "titleEn": "Deliberate Practice: Truth About 10,000 Hours",
+      "difficulty": "beginner",
+      "icon": "🎯",
+      "relatedCards": [
+        "learn-testing-effect",
+        "learn-interleaving",
+        "fund-neuroplasticity"
+      ]
+    },
+    {
+      "id": "learn-generation",
+      "domain": "learning",
+      "title": "生成效应：自己产生的记得最牢",
+      "titleEn": "Generation Effect: Self-Generated = Best Remembered",
+      "difficulty": "intermediate",
+      "icon": "✍️",
+      "relatedCards": [
+        "learn-testing-effect",
+        "mem-elaboration",
+        "learn-interleaving"
+      ]
+    },
+    {
+      "id": "learn-interleaving",
+      "domain": "learning",
+      "title": "交错练习：反直觉的高效学习法",
+      "titleEn": "Interleaving: Counterintuitive High-Efficiency Learning",
+      "difficulty": "intermediate",
+      "icon": "🔀",
+      "relatedCards": [
+        "mem-spaced-repetition",
+        "learn-testing-effect",
+        "learn-generation"
+      ]
+    },
+    {
+      "id": "learn-metacognition",
+      "domain": "learning",
+      "title": "元认知：学会学习",
+      "titleEn": "Metacognition: Learning to Learn",
+      "difficulty": "intermediate",
+      "icon": "🪞",
+      "relatedCards": [
+        "learn-testing-effect",
+        "learn-deliberate-practice",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "learn-testing-effect",
+      "domain": "learning",
+      "title": "测试效应：考试是最好的学习",
+      "titleEn": "Testing Effect: Exams Are the Best Learning",
+      "difficulty": "beginner",
+      "icon": "✅",
+      "relatedCards": [
+        "mem-spaced-repetition",
+        "learn-generation",
+        "learn-deliberate-practice"
+      ]
+    },
+    {
+      "id": "collab-collective",
+      "domain": "collaboration",
+      "title": "群体智慧：团队如何超越个人",
+      "titleEn": "Collective Intelligence: Teams Beyond Individuals",
+      "difficulty": "intermediate",
+      "icon": "🐝",
+      "relatedCards": [
+        "collab-psychological-safety",
+        "emo-ei",
+        "collab-social-brain",
+        "collab-mirror-neurons"
+      ]
+    },
+    {
+      "id": "collab-hyperscanning",
+      "domain": "collaboration",
+      "title": "脑间耦合：当两个人的大脑\"同步\"时",
+      "titleEn": "Brain-to-Brain Coupling: When Two Brains Synchronize",
+      "difficulty": "advanced",
+      "icon": "🔗",
+      "relatedCards": [
+        "collab-psychological-safety",
+        "collab-mirror-neurons",
+        "collab-collective",
+        "collab-social-brain"
+      ]
+    },
+    {
+      "id": "collab-mirror-neurons",
+      "domain": "collaboration",
+      "title": "镜像神经元：共情的基础",
+      "titleEn": "Mirror Neurons: Foundation of Empathy",
+      "difficulty": "intermediate",
+      "icon": "🪞",
+      "relatedCards": [
+        "collab-social-brain",
+        "emo-ei",
+        "collab-psychological-safety",
+        "emo-cognitive-reappraisal"
+      ]
+    },
+    {
+      "id": "collab-psychological-safety",
+      "domain": "collaboration",
+      "title": "心理安全：Google的团队协作发现",
+      "titleEn": "Psychological Safety: Google's Team Discovery",
+      "difficulty": "beginner",
+      "icon": "🛡️",
+      "relatedCards": [
+        "collab-collective",
+        "collab-mirror-neurons",
+        "fund-amygdala",
+        "emo-cognitive-reappraisal"
+      ]
+    },
+    {
+      "id": "collab-social-baseline",
+      "domain": "collaboration",
+      "title": "社会基线理论：远程工作的认知代价",
+      "titleEn": "Social Baseline Theory: The Hidden Cognitive Cost of Remote Work",
+      "difficulty": "intermediate",
+      "icon": "🌐",
+      "relatedCards": [
+        "collab-social-brain",
+        "collab-psychological-safety",
+        "stress-chronic",
+        "emo-regulation"
+      ]
+    },
+    {
+      "id": "collab-social-brain",
+      "domain": "collaboration",
+      "title": "社会脑假说",
+      "titleEn": "Social Brain Hypothesis",
+      "difficulty": "beginner",
+      "icon": "🧬",
+      "relatedCards": [
+        "collab-mirror-neurons",
+        "collab-psychological-safety",
+        "emo-ei",
+        "collab-collective"
+      ]
+    },
+    {
+      "id": "path-adhd",
+      "domain": "pathology",
+      "title": "ADHD：神经发育而非性格缺陷",
+      "titleEn": "ADHD: A Neurodevelopmental Condition, Not a Character Flaw",
+      "difficulty": "intermediate",
+      "icon": "🎯",
+      "relatedCards": [
+        "fund-dopamine",
+        "fund-norepinephrine",
+        "fund-triple-network",
+        "att-selective",
+        "mem-working-memory"
+      ]
+    },
+    {
+      "id": "path-alzheimers-early",
+      "domain": "pathology",
+      "title": "阿尔茨海默病：病理早于症状 15-20 年",
+      "titleEn": "Alzheimer's Disease: Pathology Begins 15-20 Years Before Symptoms",
+      "difficulty": "advanced",
+      "icon": "🧠",
+      "relatedCards": [
+        "fund-neurogenesis",
+        "fund-neuroinflammation",
+        "fund-blood-brain-barrier",
+        "fund-nutrition-brain",
+        "fund-exercise-brain",
+        "fund-glia"
+      ]
+    },
+    {
+      "id": "path-ptsd",
+      "domain": "pathology",
+      "title": "PTSD：创伤的神经生物学足迹",
+      "titleEn": "PTSD: The Neurobiological Footprint of Trauma",
+      "difficulty": "advanced",
+      "icon": "💔",
+      "relatedCards": [
+        "fund-amygdala",
+        "fund-hpa-axis",
+        "fund-prefrontal",
+        "fund-circadian-clock",
+        "stress-chronic"
+      ]
+    }
+  ]
+}

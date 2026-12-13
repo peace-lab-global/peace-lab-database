@@ -398,6 +398,41 @@
 | 宠物丧失与老年心理 | `wiki/03-生命科学/death/Death_Pet_Loss.md` ↔ `wiki/02-心智心理/心理学/发展心理/衰老心理学/` | 老年社会孤立与宠物陪伴 |
 | 宠物丧失与哀伤 | `wiki/03-生命科学/death/Death_Pet_Loss.md` ↔ `wiki/02-心智心理/心理学/特殊专题/哀伤/` | 宠物哀伤与丧恸专题 |
 
+## brain-database 导入交叉引用 (2026-12)
+
+> 原独立仓库 brain-database 全量并入 `wiki/` 各支柱后，与既有同主题内容并存的两版来源；按「新增 + INDEX 交叉引用」策略保留双方，暂不合并正文。
+
+| 导入内容 | 既有重叠内容 | 关联说明 |
+|---|---|---|
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_DMN.md` | `wiki/03-生命科学/生物学/脑科学/脑科学-脑默认模式网络默认模式网络.md` | 默认模式网络两版并存（导入卡片偏机制综述） |
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_Neurotransmitters_Overview.md` | `wiki/02-心智心理/心理学/基础/神经科学/基础-神经科学-Neurotransmitters研究.md` | 神经递质总览 |
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_Hippocampus.md` | `wiki/02-心智心理/心理学/基础/基础-脑科学-脑海马体Function.md` | 海马体功能与记忆 |
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_HPA_Axis.md` | `wiki/03-生命科学/生物学/HPA轴/HPA轴-HPA轴Axis总览.md` | HPA 轴与压力反应 |
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_Gut_Brain_Axis.md` | `wiki/03-生命科学/生物学/肠道微生物/肠道微生物-肠道BrainAxis.md` | 肠脑轴 |
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_Circadian_Clock.md` | `wiki/03-生命科学/生物学/睡眠科学/睡眠科学-睡眠HygieneChronobiology.md` | 昼夜节律与睡眠卫生 |
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_Neuroinflammation.md` | `wiki/03-生命科学/生物学/免疫炎症/免疫炎症-心理神经免疫学.md` | 神经炎症与心理神经免疫 |
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_Exercise_Brain.md` | `wiki/03-生命科学/生物学/运动科学/运动科学-运动心理健康.md` | 运动与脑健康 |
+| `wiki/03-生命科学/生物学/脑科学/神经科学基础/Fund_Nutrition_Brain.md` | `wiki/03-生命科学/食物/营养学/营养学-营养心理健康.md` | 营养与心理健康 |
+| `wiki/05-实践成长/个人发展/专注/注意力科学/Att_Bottleneck.md` | `wiki/05-实践成长/个人发展/专注/专注-专注核心.md` | 注意力瓶颈与专注策略 |
+| `wiki/05-实践成长/个人发展/专注/注意力科学/Att_Flow.md` | `wiki/05-实践成长/个人发展/心流/心流-FlowState核心.md` | 心流状态科学 |
+| `wiki/05-实践成长/个人发展/元学习/记忆科学/Mem_Spaced_Repetition.md` | `wiki/05-实践成长/个人发展/元学习/元学习-间隔重复检索.md` | 间隔重复与检索练习 |
+| `wiki/02-心智心理/心理学/应用心理/教育心理学/Learn_Generation.md` | `wiki/05-实践成长/个人发展/元学习/元学习-Meta学习总览.md` | 生成效应、交错练习 |
+| `wiki/02-心智心理/心理学/应用心理/教育心理学/Learn_Deliberate_Practice.md` | `wiki/05-实践成长/个人发展/元学习/元学习-Deliberate实践.md` | 刻意练习 |
+| `wiki/02-心智心理/心理学/应用心理/教育心理学/Learn_AI_Augmented_Learning.md` | `wiki/02-心智心理/心理学/应用心理/AI心理产品/` | AI 辅助学习与 AI 心理产品 |
+| `wiki/02-心智心理/心理学/躯体身心/情绪/Emo_Regulation.md` | `wiki/02-心智心理/心理学/躯体身心/情绪/躯体身心-情绪-情绪RegulationMethods.md` | 情绪调节策略 |
+| `wiki/02-心智心理/心理学/躯体身心/情绪/Emo_Cognitive_Reappraisal.md` | `wiki/02-心智心理/心理学/自我调节/韧性脆弱自我/自我调节-韧性脆弱自我-Cognitive_Restructuring.md` | 认知重评与认知重构 |
+| `wiki/02-心智心理/心理学/躯体身心/情绪/Emo_EI.md` | `wiki/05-实践成长/个人发展/情商/情商-EI总览.md` | 情绪智力 |
+| `wiki/02-心智心理/心理学/压力与HPA轴/压力科学/Stress_Chronic.md` | `wiki/02-心智心理/心理学/压力与HPA轴/慢性压力/` | 慢性压力机制与干预 |
+| `wiki/03-生命科学/生物学/睡眠科学/睡眠与脑科学/Sleep_Hygiene.md` | `wiki/03-生命科学/生物学/睡眠科学/睡眠科学-睡眠HygieneChronobiology.md` | 睡眠卫生两版并存 |
+| `wiki/03-生命科学/生物学/睡眠科学/睡眠与脑科学/Sleep_Consolidation.md` | `wiki/02-心智心理/心理学/躯体身心/睡眠/躯体身心-睡眠-Bio_Sleep_Science.md` | 睡眠与记忆巩固 |
+| `wiki/05-实践成长/个人发展/决策制定/决策科学/Dec_Biases.md` | `wiki/05-实践成长/个人发展/决策制定/决策制定-决策BiasCorrection.md` | 决策偏差 |
+| `wiki/05-实践成长/个人发展/决策制定/决策科学/Dec_Fatigue.md` | `wiki/05-实践成长/个人发展/决策制定/决策制定-决策疲劳.md` | 决策疲劳两版并存 |
+| `wiki/02-心智心理/心理学/社会心理/团体与协作/Collab_Mirror_Neurons.md` | `wiki/02-心智心理/心理学/基础/神经科学/基础-神经科学-MirrorNeurons研究.md` | 镜像神经元 |
+| `wiki/06-临床专题/创伤后应激/Patho_PTSD.md` | `wiki/06-临床专题/创伤后应激/诊断-创伤创伤后应激诊断andDifferential.md` | PTSD 神经生物学与诊断学 |
+| `wiki/02-心智心理/心理学/临床/障碍/注意缺陷多动/Patho_ADHD.md` | `wiki/02-心智心理/心理学/临床/障碍/注意缺陷多动/临床-障碍-注意缺陷多动-注意缺陷多动总览.md` | ADHD 总览 |
+| `wiki/02-心智心理/心理学/发展心理/衰老心理学/Patho_Alzheimers_Early.md` | `wiki/02-心智心理/心理学/发展心理/衰老心理学/发展心理-衰老心理学-Aging_Cognitive_Decline.md` | 认知衰退与早期阿尔茨海默 |
+| `reference/学习路径/brain/` | `reference/学习路径/` 既有 11 条路径 | 压力/睡眠/身心整合等主题两套路径并存 |
+
 *覆盖: 10/10 支柱组合 + 3 组内部关联 + 孤独/独处专题跨支柱网络 + 死亡冥想专题跨支柱网络 + 死亡哲学P0-P3扩展网络 + 案例与实操工具网络 + 最终补全网络 + 工作生活场景网络*
 *最近更新: 2026-05-06*
 *最近更新: 2026-05-06*

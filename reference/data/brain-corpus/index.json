@@ -1,0 +1,23 @@
+{
+  "name": "Brain DB 脑科学语料库",
+  "version": "1.0.0",
+  "generated": "2026-09-09T04:40:31.865Z",
+  "source": "markdown frontmatter",
+  "stats": {
+    "totalCards": 72,
+    "totalDomains": 11,
+    "totalLearningPaths": 9,
+    "totalTemplates": 6,
+    "totalPrompts": 6
+  },
+  "structure": {
+    "corpus/": "JSON 索引（自动从 .md 生成）",
+    "corpus/knowledge-cards/": "按领域拆分的知识卡片 JSON",
+    "*/": "根目录下各领域 .md 文件（主数据源）",
+    "learning-paths/": "学习路径 .md 文件",
+    "templates/": "模板 .md 文件",
+    "prompts/": "AI Prompt .md 文件",
+    "schema.md": "数据模型说明",
+    "web/": "Web UI 前端应用（web/src/data/brainKnowledge.ts 由本脚本生成）"
+  }
+}

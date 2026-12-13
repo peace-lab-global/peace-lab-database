@@ -1,0 +1,85 @@
+{
+  "domain": "decision",
+  "cardCount": 6,
+  "cards": [
+    {
+      "id": "dec-anchoring",
+      "domain": "decision",
+      "title": "锚定效应：第一印象的力量",
+      "titleEn": "Anchoring Effect: Power of First Impressions",
+      "difficulty": "intermediate",
+      "icon": "⚓",
+      "relatedCards": [
+        "dec-biases",
+        "dec-dual-system",
+        "dec-prospect"
+      ]
+    },
+    {
+      "id": "dec-biases",
+      "domain": "decision",
+      "title": "认知偏差：决策的隐形陷阱",
+      "titleEn": "Cognitive Biases: Decision Traps",
+      "difficulty": "beginner",
+      "icon": "🪤",
+      "relatedCards": [
+        "dec-dual-system",
+        "dec-anchoring",
+        "dec-fatigue"
+      ]
+    },
+    {
+      "id": "dec-dual-system",
+      "domain": "decision",
+      "title": "双系统理论：快思考与慢思考",
+      "titleEn": "Dual Process Theory: Fast & Slow Thinking",
+      "difficulty": "beginner",
+      "icon": "🧩",
+      "relatedCards": [
+        "dec-biases",
+        "dec-fatigue",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "dec-fatigue",
+      "domain": "decision",
+      "title": "决策疲劳：选择的隐形成本",
+      "titleEn": "Decision Fatigue: Hidden Cost of Choices",
+      "difficulty": "beginner",
+      "icon": "🔋",
+      "relatedCards": [
+        "dec-dual-system",
+        "fund-prefrontal",
+        "fund-dopamine"
+      ]
+    },
+    {
+      "id": "dec-interoception",
+      "domain": "decision",
+      "title": "内感受：身体信号如何塑造决策",
+      "titleEn": "Interoception: How Body Signals Shape Decision-Making",
+      "difficulty": "advanced",
+      "icon": "💓",
+      "relatedCards": [
+        "dec-dual-system",
+        "emo-cognitive-reappraisal",
+        "stress-response",
+        "dec-biases"
+      ]
+    },
+    {
+      "id": "dec-prospect",
+      "domain": "decision",
+      "title": "前景理论：损失的痛是收益的两倍",
+      "titleEn": "Prospect Theory: Loss Hurts 2x More",
+      "difficulty": "intermediate",
+      "icon": "📉",
+      "relatedCards": [
+        "dec-biases",
+        "dec-dual-system",
+        "dec-anchoring"
+      ]
+    }
+  ]
+}

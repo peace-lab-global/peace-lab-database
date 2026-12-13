@@ -1,0 +1,85 @@
+{
+  "domain": "learning",
+  "cardCount": 6,
+  "cards": [
+    {
+      "id": "learn-ai-augmented-learning",
+      "domain": "learning",
+      "title": "AI辅助学习：记忆巩固的重塑与风险",
+      "titleEn": "AI-Augmented Learning: Memory Consolidation Reshaped",
+      "difficulty": "intermediate",
+      "icon": "🤖",
+      "relatedCards": [
+        "learn-testing-effect",
+        "learn-deliberate-practice",
+        "mem-elaboration",
+        "fund-neuroplasticity"
+      ]
+    },
+    {
+      "id": "learn-deliberate-practice",
+      "domain": "learning",
+      "title": "刻意练习：10000小时的真相",
+      "titleEn": "Deliberate Practice: Truth About 10,000 Hours",
+      "difficulty": "beginner",
+      "icon": "🎯",
+      "relatedCards": [
+        "learn-testing-effect",
+        "learn-interleaving",
+        "fund-neuroplasticity"
+      ]
+    },
+    {
+      "id": "learn-generation",
+      "domain": "learning",
+      "title": "生成效应：自己产生的记得最牢",
+      "titleEn": "Generation Effect: Self-Generated = Best Remembered",
+      "difficulty": "intermediate",
+      "icon": "✍️",
+      "relatedCards": [
+        "learn-testing-effect",
+        "mem-elaboration",
+        "learn-interleaving"
+      ]
+    },
+    {
+      "id": "learn-interleaving",
+      "domain": "learning",
+      "title": "交错练习：反直觉的高效学习法",
+      "titleEn": "Interleaving: Counterintuitive High-Efficiency Learning",
+      "difficulty": "intermediate",
+      "icon": "🔀",
+      "relatedCards": [
+        "mem-spaced-repetition",
+        "learn-testing-effect",
+        "learn-generation"
+      ]
+    },
+    {
+      "id": "learn-metacognition",
+      "domain": "learning",
+      "title": "元认知：学会学习",
+      "titleEn": "Metacognition: Learning to Learn",
+      "difficulty": "intermediate",
+      "icon": "🪞",
+      "relatedCards": [
+        "learn-testing-effect",
+        "learn-deliberate-practice",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "learn-testing-effect",
+      "domain": "learning",
+      "title": "测试效应：考试是最好的学习",
+      "titleEn": "Testing Effect: Exams Are the Best Learning",
+      "difficulty": "beginner",
+      "icon": "✅",
+      "relatedCards": [
+        "mem-spaced-repetition",
+        "learn-generation",
+        "learn-deliberate-practice"
+      ]
+    }
+  ]
+}

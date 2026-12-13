@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Brain DB Brain Science Corpus Schema",
+  "description": "数据模型定义，描述脑科学知识库的结构",
+  "version": "1.0.0",
+  "types": {
+    "BrainDomain": {
+      "type": "string",
+      "enum": [
+        "fundamentals",
+        "attention",
+        "memory",
+        "decision",
+        "creativity",
+        "emotion",
+        "stress",
+        "sleep",
+        "learning",
+        "collaboration",
+        "pathology"
+      ],
+      "description": "脑科学知识领域分类"
+    },
+    "BrainKnowledgeCard": {
+      "type": "object",
+      "description": "脑科学知识卡片",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "唯一标识符"
+        },
+        "domain": {
+          "$ref": "#/types/BrainDomain"
+        },
+        "title": {
+          "type": "string",
+          "description": "中文标题"
+        },
+        "titleEn": {
+          "type": "string",
+          "description": "英文标题"
+        },
+        "summary": {
+          "type": "string",
+          "description": "中文精炼概述（用于导图节点）"
+        },
+        "summaryEn": {
+          "type": "string",
+          "description": "英文精炼概述"
+        },
+        "detail": {
+          "type": "string",
+          "description": "中文详细内容（用于侧边栏展示）"
+        },
+        "detailEn": {
+          "type": "string",
+          "description": "英文详细内容"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "科学依据来源"
+        },
+        "tips": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "中文实用建议"
+        },
+        "tipsEn": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "英文实用建议"
+        },
+        "relatedCards": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "关联知识卡片ID"
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced"
+          ]
+        },
+        "icon": {
+          "type": "string",
+          "description": "图标 emoji"
+        }
+      },
+      "required": [
+        "id",
+        "domain",
+        "title",
+        "titleEn",
+        "summary",
+        "summaryEn",
+        "detail",
+        "detailEn",
+        "references",
+        "tips",
+        "tipsEn",
+        "relatedCards",
+        "difficulty",
+        "icon"
+      ]
+    },
+    "LearningPath": {
+      "type": "object",
+      "description": "学习路径",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "nameEn": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "descriptionEn": {
+          "type": "string"
+        },
+        "icon": {
+          "type": "string"
+        },
+        "cardIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "按顺序排列的知识卡片ID"
+        },
+        "estimatedMinutes": {
+          "type": "number",
+          "description": "预计学习时长（分钟）"
+        }
+      }
+    },
+    "PlatformMode": {
+      "type": "string",
+      "enum": [
+        "brainpedia",
+        "mindmap",
+        "focus",
+        "assess"
+      ],
+      "description": "平台运行模式"
+    },
+    "AIAction": {
+      "type": "string",
+      "enum": [
+        "expand",
+        "refine",
+        "reorganize",
+        "summarize",
+        "brainstorm",
+        "explain",
+        "apply",
+        "quiz"
+      ],
+      "description": "AI 操作类型（后三项为脑科学专属）"
+    }
+  }
+}

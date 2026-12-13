@@ -104,3 +104,18 @@ last_updated: "2026-06"
 - **覆盖支柱**: 02-心智心理, 05-实践成长, 06-临床专题
 - **存放位置**: `skills/`（按原支柱路径分模块）
 - **新增技能请更新本索引**
+
+---
+
+## 脑科学模块（brain-database 导入，2026-12）
+
+**路径**: `skills/02-心智心理/脑科学/AI操作提示词/`
+
+| 技能 | 文件 |
+|:-----|:-----|
+| 实践建议 | [Prompt_Apply.md](02-心智心理/脑科学/AI操作提示词/Prompt_Apply.md) |
+| 自由发散 | [Prompt_Brainstorm.md](02-心智心理/脑科学/AI操作提示词/Prompt_Brainstorm.md) |
+| 展开子节点 | [Prompt_Expand.md](02-心智心理/脑科学/AI操作提示词/Prompt_Expand.md) |
+| 脑科学解读 | [Prompt_Explain.md](02-心智心理/脑科学/AI操作提示词/Prompt_Explain.md) |
+| 自测题 | [Prompt_Quiz.md](02-心智心理/脑科学/AI操作提示词/Prompt_Quiz.md) |
+| system-prompt | [Prompt_SystemPrompt.md](02-心智心理/脑科学/AI操作提示词/Prompt_SystemPrompt.md) |

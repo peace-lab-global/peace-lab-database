@@ -24,3 +24,7 @@ disclaimer: true
 - [临床-障碍-注意缺陷多动-注意缺陷多动治疗Interventions.md](临床-障碍-注意缺陷多动-注意缺陷多动治疗Interventions.md)
 
 *自动生成于 2026-07-18 07:39*
+
+## 🧠 神经病理锚点（brain-database 导入，2026-12）
+
+- [ADHD：神经发育而非性格缺陷](./Patho_ADHD.md)

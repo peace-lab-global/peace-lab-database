@@ -1,0 +1,19 @@
+{
+  "name": "braindb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Brain DB - Brain science corpus and web application platform",
+  "workspaces": ["web"],
+  "engines": {
+    "node": ">=22.12.0 <23.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
+  },
+  "scripts": {
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "build:corpus": "tsx scripts/build-corpus.ts",
+    "preview": "npm run preview -w web"
+  }
+}

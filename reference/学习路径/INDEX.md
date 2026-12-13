@@ -22,3 +22,6 @@ cross_refs: []
 - [Stress Resilience Path](./Stress_Resilience_Path.md)
 - [Trauma Healing Journey](./Trauma_Healing_Journey.md)
 
+## 🧠 脑科学学习路径（brain-database 导入，2026-12）
+
+- [脑科学学习路径（9 条）](./brain/INDEX.md)

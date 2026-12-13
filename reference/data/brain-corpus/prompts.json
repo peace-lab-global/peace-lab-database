@@ -1,0 +1,45 @@
+{
+  "totalPrompts": 6,
+  "prompts": [
+    {
+      "key": "apply",
+      "label": "实践建议",
+      "labelEn": "Apply Tips",
+      "category": "brain-science",
+      "filename": "apply"
+    },
+    {
+      "key": "brainstorm",
+      "label": "自由发散",
+      "labelEn": "Brainstorm",
+      "category": "general",
+      "filename": "brainstorm"
+    },
+    {
+      "key": "expand",
+      "label": "展开子节点",
+      "labelEn": "Expand",
+      "category": "general",
+      "filename": "expand"
+    },
+    {
+      "key": "explain",
+      "label": "脑科学解读",
+      "labelEn": "Brain Science",
+      "category": "brain-science",
+      "filename": "explain"
+    },
+    {
+      "key": "quiz",
+      "label": "自测题",
+      "labelEn": "Quiz",
+      "category": "brain-science",
+      "filename": "quiz"
+    },
+    {
+      "type": "system-prompt",
+      "description": "AI 系统角色设定",
+      "filename": "system-prompt"
+    }
+  ]
+}

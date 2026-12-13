@@ -1,0 +1,71 @@
+{
+  "domain": "attention",
+  "cardCount": 5,
+  "cards": [
+    {
+      "id": "att-attention-bottleneck",
+      "domain": "attention",
+      "title": "注意力瓶颈：大脑的带宽限制",
+      "titleEn": "Attention Bottleneck: Brain's Bandwidth Limit",
+      "difficulty": "beginner",
+      "icon": "🔴",
+      "relatedCards": [
+        "att-multitasking",
+        "mem-working-memory",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "att-flow",
+      "domain": "attention",
+      "title": "心流状态：最优体验的科学",
+      "titleEn": "Flow State: Science of Optimal Experience",
+      "difficulty": "intermediate",
+      "icon": "🌊",
+      "relatedCards": [
+        "att-attention-bottleneck",
+        "fund-dmn",
+        "fund-dopamine"
+      ]
+    },
+    {
+      "id": "att-multitasking",
+      "domain": "attention",
+      "title": "多任务的代价：切换成本",
+      "titleEn": "Cost of Multitasking: Switching Penalty",
+      "difficulty": "beginner",
+      "icon": "🔀",
+      "relatedCards": [
+        "att-attention-bottleneck",
+        "att-flow",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "att-restore",
+      "domain": "attention",
+      "title": "注意力恢复理论：科学休息",
+      "titleEn": "Attention Restoration Theory: Science of Rest",
+      "difficulty": "intermediate",
+      "icon": "🌿",
+      "relatedCards": [
+        "att-attention-bottleneck",
+        "att-multitasking",
+        "stress-recovery"
+      ]
+    },
+    {
+      "id": "att-selective",
+      "domain": "attention",
+      "title": "选择性注意：信息过滤器",
+      "titleEn": "Selective Attention: Information Filter",
+      "difficulty": "intermediate",
+      "icon": "🎯",
+      "relatedCards": [
+        "att-attention-bottleneck",
+        "att-multitasking",
+        "fund-prefrontal"
+      ]
+    }
+  ]
+}

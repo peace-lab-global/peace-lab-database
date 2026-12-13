@@ -1,0 +1,71 @@
+{
+  "domain": "memory",
+  "cardCount": 5,
+  "cards": [
+    {
+      "id": "mem-context",
+      "domain": "memory",
+      "title": "情境依赖记忆",
+      "titleEn": "Context-Dependent Memory",
+      "difficulty": "intermediate",
+      "icon": "🏠",
+      "relatedCards": [
+        "mem-spaced-repetition",
+        "mem-elaboration",
+        "learn-testing-effect"
+      ]
+    },
+    {
+      "id": "mem-elaboration",
+      "domain": "memory",
+      "title": "精细加工：深度编码的秘密",
+      "titleEn": "Elaboration: Deep Encoding Secrets",
+      "difficulty": "intermediate",
+      "icon": "🔗",
+      "relatedCards": [
+        "mem-spaced-repetition",
+        "mem-working-memory",
+        "learn-generation"
+      ]
+    },
+    {
+      "id": "mem-palace",
+      "domain": "memory",
+      "title": "记忆宫殿：古老而强大的记忆术",
+      "titleEn": "Memory Palace: Ancient & Powerful Mnemonics",
+      "difficulty": "advanced",
+      "icon": "🏰",
+      "relatedCards": [
+        "mem-elaboration",
+        "mem-working-memory",
+        "fund-hippocampus"
+      ]
+    },
+    {
+      "id": "mem-spaced-repetition",
+      "domain": "memory",
+      "title": "间隔重复：对抗遗忘曲线",
+      "titleEn": "Spaced Repetition: Beating the Forgetting Curve",
+      "difficulty": "beginner",
+      "icon": "📅",
+      "relatedCards": [
+        "mem-elaboration",
+        "learn-testing-effect",
+        "sleep-consolidation"
+      ]
+    },
+    {
+      "id": "mem-working-memory",
+      "domain": "memory",
+      "title": "工作记忆：大脑的便签纸",
+      "titleEn": "Working Memory: Brain's Scratchpad",
+      "difficulty": "beginner",
+      "icon": "📝",
+      "relatedCards": [
+        "mem-elaboration",
+        "att-attention-bottleneck",
+        "fund-prefrontal"
+      ]
+    }
+  ]
+}

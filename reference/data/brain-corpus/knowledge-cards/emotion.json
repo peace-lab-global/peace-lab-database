@@ -1,0 +1,58 @@
+{
+  "domain": "emotion",
+  "cardCount": 4,
+  "cards": [
+    {
+      "id": "emo-cognitive-reappraisal",
+      "domain": "emotion",
+      "title": "认知重评：改变想法改变情绪",
+      "titleEn": "Cognitive Reappraisal: Change Thoughts, Change Emotions",
+      "difficulty": "intermediate",
+      "icon": "🔄",
+      "relatedCards": [
+        "emo-regulation",
+        "fund-prefrontal",
+        "fund-amygdala"
+      ]
+    },
+    {
+      "id": "emo-ei",
+      "domain": "emotion",
+      "title": "情绪智力：职场成功的隐藏变量",
+      "titleEn": "Emotional Intelligence: Hidden Success Factor",
+      "difficulty": "beginner",
+      "icon": "💎",
+      "relatedCards": [
+        "emo-regulation",
+        "emo-mindfulness",
+        "collab-mirror-neurons"
+      ]
+    },
+    {
+      "id": "emo-mindfulness",
+      "domain": "emotion",
+      "title": "正念与情绪：8周改变大脑",
+      "titleEn": "Mindfulness & Emotion: 8 Weeks to Brain Change",
+      "difficulty": "beginner",
+      "icon": "🧘",
+      "relatedCards": [
+        "emo-ei",
+        "emo-regulation",
+        "stress-recovery"
+      ]
+    },
+    {
+      "id": "emo-regulation",
+      "domain": "emotion",
+      "title": "情绪调节策略",
+      "titleEn": "Emotion Regulation Strategies",
+      "difficulty": "beginner",
+      "icon": "🎛️",
+      "relatedCards": [
+        "emo-cognitive-reappraisal",
+        "emo-ei",
+        "fund-amygdala"
+      ]
+    }
+  ]
+}

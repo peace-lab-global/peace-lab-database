@@ -1,0 +1,58 @@
+{
+  "domain": "creativity",
+  "cardCount": 4,
+  "cards": [
+    {
+      "id": "cre-cross-domain",
+      "domain": "creativity",
+      "title": "跨领域迁移：创新的源泉",
+      "titleEn": "Cross-Domain Transfer: Innovation Source",
+      "difficulty": "intermediate",
+      "icon": "🌉",
+      "relatedCards": [
+        "cre-remote-assoc",
+        "cre-divergent",
+        "collab-collective"
+      ]
+    },
+    {
+      "id": "cre-divergent",
+      "domain": "creativity",
+      "title": "发散思维：创意的起点",
+      "titleEn": "Divergent Thinking: Where Creativity Begins",
+      "difficulty": "beginner",
+      "icon": "🌟",
+      "relatedCards": [
+        "cre-remote-assoc",
+        "cre-incubation",
+        "fund-dmn"
+      ]
+    },
+    {
+      "id": "cre-incubation",
+      "domain": "creativity",
+      "title": "孵化效应：放下的智慧",
+      "titleEn": "Incubation Effect: Wisdom of Stepping Away",
+      "difficulty": "intermediate",
+      "icon": "🥚",
+      "relatedCards": [
+        "cre-divergent",
+        "fund-dmn",
+        "sleep-consolidation"
+      ]
+    },
+    {
+      "id": "cre-remote-assoc",
+      "domain": "creativity",
+      "title": "远距离联想：创意的本质",
+      "titleEn": "Remote Association: Essence of Creativity",
+      "difficulty": "intermediate",
+      "icon": "🔮",
+      "relatedCards": [
+        "cre-divergent",
+        "cre-cross-domain",
+        "fund-dopamine"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "domain": "sleep",
+  "cardCount": 4,
+  "cards": [
+    {
+      "id": "sleep-consolidation",
+      "domain": "sleep",
+      "title": "睡眠与记忆巩固",
+      "titleEn": "Sleep & Memory Consolidation",
+      "difficulty": "intermediate",
+      "icon": "💤",
+      "relatedCards": [
+        "sleep-cycles",
+        "mem-spaced-repetition",
+        "fund-hippocampus"
+      ]
+    },
+    {
+      "id": "sleep-cycles",
+      "domain": "sleep",
+      "title": "睡眠周期：90分钟的奥秘",
+      "titleEn": "Sleep Cycles: The 90-Minute Mystery",
+      "difficulty": "beginner",
+      "icon": "🔄",
+      "relatedCards": [
+        "sleep-consolidation",
+        "sleep-deprivation",
+        "sleep-hygiene"
+      ]
+    },
+    {
+      "id": "sleep-deprivation",
+      "domain": "sleep",
+      "title": "睡眠剥夺的认知代价",
+      "titleEn": "Cognitive Cost of Sleep Deprivation",
+      "difficulty": "beginner",
+      "icon": "🚫",
+      "relatedCards": [
+        "sleep-cycles",
+        "sleep-hygiene",
+        "fund-prefrontal"
+      ]
+    },
+    {
+      "id": "sleep-hygiene",
+      "domain": "sleep",
+      "title": "睡眠卫生：科学入睡指南",
+      "titleEn": "Sleep Hygiene: Scientific Sleep Guide",
+      "difficulty": "beginner",
+      "icon": "🛏️",
+      "relatedCards": [
+        "sleep-cycles",
+        "sleep-deprivation",
+        "stress-recovery"
+      ]
+    }
+  ]
+}
