@@ -41,6 +41,7 @@ def main():
     # imported standalone projects keep their own frontmatter conventions
     imported_prefixes = (
         'wiki/04-人文艺术/sit-music-database/',
+        'wiki/04-人文艺术/aporia-database/',
         'wiki/04-人文艺术/cinelume-database/',
     )
     files = [f for f in files if not f.startswith(imported_prefixes)]
